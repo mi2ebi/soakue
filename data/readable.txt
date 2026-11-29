@@ -9652,7 +9652,7 @@ cueı @jiqci 2024-07-12 #AoewUlfxg $en ±
 [t]predicate: ▯ is a side / party to affair ▯.
   jiqci (2024-07-12): **cuoı** + **eı**
 
-cuejoaq @Laqme 2022-10-09 #xOMz4qmUV $en ±
+cuejoaq [(c) (d) hó sI] @Laqme 2022-10-09 #xOMz4qmUV $en ±
 [t]predicate: [g]‘ruler’; ▯ is a ruler / governor / political leader.
 
 cuekoe @Laqme 2022-10-09 #0Iy6uJXEM $en ±
@@ -27813,7 +27813,7 @@ guseaq @seaqtaq 2021-08-02 #xVdHT2UxG $en ±
 gusıa @uakci 2018-09-29 #bYko14N5B $en ±
 [t]predicate: [g]‘neither’; ▯ is neither of ▯ or ▯.
 
-⚠ gusıeme @Ilmen 2019-01-07 #_y5V78V4- $en ± %mathematics
+⚠ gusıeme [(c) (d) hóq sI] @Ilmen 2019-01-07 #_y5V78V4- $en ± %mathematics
 [t]predicate: [g]‘ordered pair’; ▯ is an ordered pair; ▯ is the ordered pair ⟨▯, ▯⟩.
 
 gusıoq [(c) (d) máq sI] @official 2026-11-23 #XizM9lZNGOW $en ± %artifact,vehicle
@@ -31334,7 +31334,7 @@ hoeshoem @Laqme 2024-06-26 #Pe2RLguX3 $en ±
 hoetıaq @uakci 2022-05-17 #NDuO_Kp8Q $en ±
 [t]predicate: [g]‘suntanned skin’; ▯ is suntanned skin.
 
-hoetıe @uakci 2022-02-08 #GMlSzrhmL $en ±
+hoetıe [(c) (d) máq sI] @uakci 2022-02-08 #GMlSzrhmL $en ±
 [t]predicate: [g]‘shade’; ▯ is a darkened screen (wearable, adhesive…) or spread(able) cloth (blinds, beach/patio/wall-attached umbrella/parasol/sunshade…).
   uakci (2022-02-08): basically anything that impedes the sun’s reach
   uakci (2022-02-08): metaphorically, leaders of [insert provisional toaq lore] rebellious movements whose role was to overshadow the sun monarchy's excellence with populist rhetoric
@@ -41998,6 +41998,7 @@ keo @el 2022-07-10 #utABlrtkH $tok -1
 
 kéo @official 2026-11-23 #apCwf90UO7V $en ±
 [t]conjunction: [g]‘but’; but, however
+  Ilmen (2026-11-28): sememe: cozire
 
 kéo @SuperSpaceNiM 2024-08-11 #s8VEABmMD $ru ±
 [t]союз: [g]‘но’; но, однако
@@ -43373,7 +43374,7 @@ kırısochuaqkue [(c) (d) máq sI] @mimiaoganhaqpy 2022-12-02 #duFCAhpUu $en ±
 kıro @robintown 2022-12-18 #iBi9fgB_P $en ±
 [t]predicate: [g]‘jerk’; ▯ is a jerk/asshole.
 
-kısıeme @fagri 2019-01-26 #OOb-Hg8Xa $en ±
+kısıeme [(c c 2ij) (d d d) hóq sI] @fagri 2019-01-26 #OOb-Hg8Xa $en ±
 [t]predicate: [g]‘sequence’; ▯ is a sequence (ordering) of the members of ▯ (roi) in which each non-final member is related to the next by the relation ▯
 
 Kısımasa [(c) (d) hóq sI] @Laqme 2023-10-01 #aY5ET2aaa $en ±
@@ -47173,7 +47174,7 @@ leache @jiqci 2023-07-31 #jKopCZCB3n $pl ± %profession
 leachue @uakci 2021-11-07 #SYRiXSwim $en ±
 [t]predicate: [g]‘serialized’; ▯ is serialized (e.g., a weekly comic strip).
 
-leade @uakci 2020-03-11 #1aCM99NWi $en +1
+leade [(c) (d) tá sI] @uakci 2020-03-11 #1aCM99NWi $en +1
 [t]predicate: [g]‘nice’; ▯ is aesthetically pleasing.
 
 leadoe @uakci 2022-11-16 #ScHmacbmM $en ±
@@ -50211,7 +50212,7 @@ luaqjaqkeq [(c) (d) hóq sF] @Laqme 2019-02-14 #82fW3wtaY $en +2
 [t]predicate: [g]‘rock-paper-scissors’; ▯ is the game of rock-paper-sciccors.
   Laqme (2019-02-14): from Japanese じゃんけん
 
-luaqjoaq @Machy 2020-07-01 #KwOYEWCe- $en ±
+luaqjoaq [(c c) (d d) hó sI] @Machy 2020-07-01 #KwOYEWCe- $en ±
 [t]predicate: [g]‘dealer’; ▯ is a dealer, or other type of leader in game ▯; the person disproportionally setting conditions for the other players.
   Machy (2020-07-01): For example: the person who's "it" in tag, the hangman in hangman, possibly even the pitcher or batter in a game of baseball.
   Machy (2020-07-01): used by ntsekees, formalized by me
@@ -58801,8 +58802,9 @@ neu @Ilmen 2019-01-16 #ZFDSK8r9e $en ± %mathematics,arithmetics
   uakci (2019-01-24): see: #neu (+), #reu (*), #teu (^), #roateu (exp); + go / cu
   uakci (2019-01-24): -> #neugo
 
-neu @el 2022-07-08 #Zx7YxNRKl $en ± %mathematics,arithmetics
+neu [(c c) (d d) hóq sI] @el 2022-07-08 #Zx7YxNRKl $en ± %mathematics,arithmetics
 [t]predicate: [g]‘sum’; ▯ is the sum of ▯ (roı of peıs)
+  Ilmen (2026-11-28): Unfortunately, róı plurals are fairly unsuitable for this, because they discard duplicate referents: {1, 1, 2} becomes the same as {1, 2}, and thus the resulting sum is 3, instead of the wished for value of 4. You would need instead a multiset (bag) type, which maintains duplicate members.
 
 neu @uakci 2019-01-27 #NSZYYgg8o $toa -1 %mathematics,arithmetics
 tu dójeq pěı dógu hóa na tu dóheo pěı dósaq hóa bı, peı dóshı tu lú tu dó bı jeojeq mêa dó hóa na mêa dó dójeq ra dóheo ceı jèojeq mêa sıa ráı dójeq ru dóheo da
@@ -75348,10 +75350,10 @@ sıelu @Ilmen 2019-05-24 #o4FA2JNEu $en ±
 sıelua [(c) (d) hóq sI] @Dembim 2026-06-04 #meDQApSNR $en ±
 [t]predicate: [g]‘sequel’; ▯ is a sequel (book, movie, comic, etc).
 
-síem @Ilmen 2025-12-04 #CEz66Khrj $en -1
+síem @Ilmen 2025-12-04 #CEz66Khrj $en ±
 [t]sequence coordinator: ⟪X síem Y⟫ = the sequence ⟨X, Y⟩.
 
-sıemaq @Ilmen 2020-01-12 #MyyN9bLCk $en ±
+sıemaq [(c) (d) tá sF] @Ilmen 2020-01-12 #MyyN9bLCk $en ±
 [t]predicate: [g]‘following’; ▯ is/are the following / subsequently mentioned inanimate thing(s).
 
 sıeme [(c) (d) tá sF] @Ilmen 2019-01-07 #3xtw_2R4z $en +1 %mathematics,sequences
@@ -75365,19 +75367,19 @@ sıeme @fagri 2019-01-05 #5X4DiXPDJ $en -1 %mathematics,sequences
   fagri (2019-01-23): )
   fagri (2019-01-23): *second slot
 
-sıemea @Ilmen 2019-01-25 #B8a_HsJU2 $en ± %mathematics,sequences
+sıemea [(c c) (d d) tá sF] @Ilmen 2019-01-25 #B8a_HsJU2 $en ± %mathematics,sequences
 [t]predicate: [g]‘member of’; ▯ is a member of the sequence ▯.
 
-sıemekuq @Ilmen 2019-12-26 #3u4FvTLc8 $en ±
+sıemekuq [(c c) (d d) hó sI] @Ilmen 2019-12-26 #3u4FvTLc8 $en ±
 [t]predicate: [g]‘list off’; ▯ sequentially says every element in the sequence ▯.
 
 sıememe @Ilmen 2019-01-07 #poFshYjGZ $en -1
 [t]predicate: ▯ is the concatenation of the sequences ▯ and ▯ (and ▯ …).
 
-sıemenuoq @Ilmen 2019-01-31 #KZDCFuwvt $en ±
+sıemenuoq [(c c) (d d) hóq sI] @Ilmen 2019-01-31 #KZDCFuwvt $en ±
 [t]predicate: [g]‘reverse’; ▯ is the mirrored/reversed version of the sequence ▯.
 
-sıemepaq @Ilmen 2019-01-23 #NNAt6j92W $en ± %mathematics,sequences
+sıemepaq [(c c c) (d d d) hóq sI] @Ilmen 2019-01-23 #NNAt6j92W $en ± %mathematics,sequences
 [t]predicate: [g]‘subsequence’; The sequence ▯ is part of the sequence ▯ (occurring at the offset number ▯, counting from the beginning/left direction, the first element of the sequence having 1 as its index).
 
 sıena @Laqme 2023-11-12 #yh45v4jeu $en ±
