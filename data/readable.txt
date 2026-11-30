@@ -1391,7 +1391,7 @@ apıteı @fagri 2025-01-18 #4W0xgn64z $en ±
 [t]predicate: ▯ is a hexagon
 
 aq- @seaqtaq 2024-10-07 #JQE0iaiNQ $en ±
-[t]prefix: [g]‘incorporate’; incorporate áq object
+[t]prefix: [g]‘of:REFL’; incorporate áq object
 
 aq @Ilmen 2020-01-04 #Lny3e0gOM $en ±
 [g]‘self’; reflexive personal reference predicate 'myself/yourself/themselves': refers to the referents in the first argument place of the current statement.
@@ -9341,7 +9341,7 @@ cuam @kazoo 2025-10-22 #hu1gCOYqd $en ±
 cuamgıq @kazoo 2025-10-22 #uyyT3ZgwC $en ±
 [t]tense: [g]‘only until now’; is true in past and now, but not in the future
 
-cuamoe @uakci 2022-02-08 #4jcKLOFaK $en ±
+cuamoe [(c c) (d d) hó sI] @uakci 2022-02-08 #4jcKLOFaK $en ±
 [t]predicate: [g]‘relate to’; ▯ relates to / sympathizes with / vibes with ▯ (stimulus).
 
 cuana @Laqme 2023-11-01 #xHzAz87UA $en ±
@@ -11079,7 +11079,7 @@ chepo @Machy 2022-09-19 #fFj57DXxe $en ±
 [t]predicate: [g]‘square’; ▯ is a square, yard, courtyard, or similar.
 
 cheq- @seaqtaq 2024-10-07 #29hbD9D0B $en ±
-[t]prefix: [g]‘incorporate’; incorporate chéq object
+[t]prefix: [g]‘of:RECP’; incorporate chéq object
 
 cheq @Ilmen 2020-01-04 #TD7qAW6qA $en -1
 reciprocal personal reference predicate 'each other': creates reciprocal claims between the first argument place and this place.
@@ -28403,7 +28403,7 @@ hapıa @robintown 2022-12-13 #yf7B8lN6H $en ±
 [t]predicate: [g]‘harpy’; ▯ is a harpy (mythological creature).
 
 haq- @evie 2024-11-10 #sxXu98E67 $en +1
-[t]prefix: [g]‘of one’; incorporate **há** object
+[t]prefix: [g]‘of:IMPRS’; incorporate **há** object
 
 haq [(c) (d) máq sI] @official 2026-11-23 #ABpq7fVdpm8 $en ±
 [t]predicate: [g]‘food’; ▯ is food.
@@ -29716,7 +29716,7 @@ hezo @el 2022-09-25 #WcblfJ6j4 $toa -1
 Suku [ja aqnhy] [ja bunhy], ru bı ıq áqnhy ru búnhy [ja shıja]
 
 hı- @evie 2024-10-08 #iL9Au1Ve6 $en +1
-[t]prefix: [g]‘what’; incorporate **hí raı** object
+[t]prefix: [g]‘of:WH’; incorporate **hí raı** object
 
 hı @el 2022-07-10 #8hp3X4vxJ $tok ±
 "hı X" li sama "X seme"
@@ -30797,7 +30797,7 @@ hıꝡasaı @jiqci 2026-02-12 #c6AR4Aetf $en ±
 [t]predicate: ▯ is an enzyme.
 
 ho- @Laqme 2025-04-26 #UMJeBxPFI $en ±
-[t]prefix: [g]‘incorporate’; incorporate **hó** object
+[t]prefix: [g]‘of:ANIM’; incorporate **hó** object
 
 ho @Laqme 2021-10-03 #2lD8QSJB5 $jbo ±
 .i sumka'i lo pu se skicu poi danlu ja jmive ja prenu
@@ -31492,7 +31492,7 @@ hopa @Laqme 2018-12-08 #CpfLIsrhn $en ±
   fagri (2019-01-24): +1
 
 hoq- @Laqme 2025-04-26 #P-r8qZd1H $en ±
-[t]prefix: [g]‘incorporate’; incorporate **hóq** object
+[t]prefix: [g]‘of:ABST’; incorporate **hóq** object
 
 hoq @Laqme 2021-10-03 #ccCRbOkw9 $jbo -1
 .i sumka'i lo pu se skicu poi mucti
@@ -31695,7 +31695,7 @@ hóꝡa @Laqme 2024-09-30 #hDqV3vHx2 $en +2
   Laqme (2024-04-27): Captures a certain kind of relaxed, uncareful speech: it sounds something like [çɾaj], with falling tone. Also spelled h'raı.
 
 hu- @robintown 2025-04-26 #1P1C_vUkS $en +1
-[t]prefix: [g]‘it’; incorporate **hú** object
+[t]prefix: [g]‘of:ENDO’; incorporate **hú** object
   robintown (2025-04-26): This prefix can coexist with the prefix **hụ-** used for head variables since they attach to different parts of speech.
 
 hu- @official 2026-11-23 #s0vW-ygg3vx $en ±
@@ -32028,9 +32028,6 @@ bu huaq
 huche [(c 0) (d d) hó sI] @seaqtaq 2025-02-02 #uFCpXtFMq $en ±
 [t]predicate: [g]‘anticipation letdown’; ▯, after great anticipation of ▯, which seemed to be just on the verge of happening, is sharply let down as it comes to happen that that event won't be happening
   seaqtaq (2025-02-02): Kw: zakaı
-
-hue- @seaqtaq 2024-10-16 #DOhg1HCmK $en -1
-[t]prefix: incorporate hú object
 
 hue [(c) (d) máq sI] @official 2026-11-23 #lpDMOqN8N4J $en ± %body_part
 [t]predicate: [g]‘feather’; ▯ is a feather.
@@ -35931,7 +35928,7 @@ jéu @uakci 2025-02-14 #oLmxaSnzS $en ±
 [t]determiner: [g]‘same in all cases’; the same X or X-s in all cases (under all possible choices of scoping **rú**, **tú**, etc.)
 
 jı- @Laqme 2024-04-24 #dd4W5mkqR $en ±
-[t]prefix: [g]‘incorporate me’; incorporate **jí** object
+[t]prefix: [g]‘of:me’; incorporate **jí** object
 
 jı @Ilmen 2020-01-24 #BKfMDbgaM $toa ±
 ⚙ [X] Muıbo ní toa cúaq jeı lú kuq hóa kúqtoaı päq ní toa hóa da.
@@ -42721,7 +42718,7 @@ kıcıe [(c) (d) hó sI] @uakci 2023-10-22 #1MeMCfeE5 $en +2
 kıcım @Laqme 2025-05-05 #NvQy7KuWB $en ±
 [t]predicate: [g]‘slithy’; ▯ is slithy.
 
-kıcıo [(c) (d) máq sI] @robintown 2023-02-06 #XNSBMVYv_ $en ±
+kıcıo [(c) (d) máq sI] @robintown 2023-02-06 #XNSBMVYv_ $en +1
 [t]predicate: [g]‘slime’; ▯ is slime/goo.
   uakci (2023-10-22): this used to be **kocy**, from toki pona ‘ko’
 
@@ -44206,7 +44203,7 @@ koluqbao [(c) (d) hó sI] @Hoemai 2019-04-03 #ZwTCjNuA4 $en ±
 [t]predicate: [g]‘dove’; ▯ is a member of genus Columba (containing some doves and pigeons, the typical pigeons).
 
 kom- @seaqtaq 2024-10-03 #AH12i1oGc $en ±
-[t]prefix: [g]‘incorporate’; incorporate kóm object
+[t]prefix: [g]‘of:kom’; incorporate kóm object
 
 kóm @Laqme 2023-02-14 #GxY0OW3nq $en +2
 [t]exophoric pronoun: [g]‘it’; inanimate tangible, 'it'
@@ -48860,7 +48857,7 @@ lızıam @Laqme 2024-07-15 #No8fZk0rc $en ±
 [t]predicate: [g]‘incompatible’; Property ▯ is incompatible with property ▯ (nothing satisfies both).
 
 lo- @evie 2024-10-08 #C6gwvMl7F $en +1
-[t]prefix: [g]‘something’; incorporate **ráı** (*ló raı) object
+[t]prefix: [g]‘of:the’; incorporate **ráı** (*ló raı) object
   evie (2024-10-08): from mím « hıa tóaqzu? » teo
 
 lo @fagri 2019-03-20 #ykZS9ALeG $en -1
@@ -50756,9 +50753,6 @@ lulu @seaqtaq 2022-02-20 #km4S242OnT $en -1
 lululemoq @seaqtaq 2026-04-13 #JX5-5eBdZ $en ±
 [t]predicate: ▯ is a toy lemon
 
-lum- @seaqtaq 2024-11-05 #GoRnDMKhJ $en -1
-[t]prefix: incorporate **lúm** object
-
 lum @uakci 2026-02-14 #sHqnfGZL8 $en -1
 [t]predicate: ▯ is a grammatical subject; ▯ is S.
   Dembim (2026-02-15): see <um>, <nhum>
@@ -51059,7 +51053,7 @@ ma'ıpaı @Machy 2020-07-04 #cnGck-QNv $en ±
 maba @robintown 2025-04-24 #HCaP8OI7w $en ±
 [t]polarity: [g]‘did you say’; did you say … (yes/no)?
 
-mabala @robintown 2024-02-03 #Ju1-MySBR $en ±
+mabala @robintown 2024-02-03 #Ju1-MySBR $en +1
 [t]predicate: [g]‘horrible’; ▯ is horrible/terrible/awful/wretched.
   robintown (2024-02-03): From Lojban 'mabla'
 
@@ -51811,7 +51805,7 @@ mapıubıa @jiqci 2023-05-17 #iJW2ODpci $en ±
   jiqci (2023-05-17): from MC 麻風
 
 maq- @magnap 2024-10-06 #LdtQATDo5 $en +1
-[t]prefix: [g]‘of it’; incorporate **máq** object
+[t]prefix: [g]‘of:INAN’; incorporate **máq** object
 
 maq- @magnap 2024-10-06 #KuLj_GOo3 $en -1
 [t]experimental: apply inquisitive semantics *?* (P or not P) to the result of ("outside") this quantifier or predicate
@@ -63475,9 +63469,6 @@ nhukı @Machy 2022-04-12 #HoY8AI7WI $en ±
   Machy (2022-04-12): This word is slightly weaker than **nho** in connotation.
   Machy (2022-04-12): connotes a *feeling* of agreement or acceptance
 
-nhum- @seaqtaq 2024-11-05 #xAp7Dz5Zc $en -1
-[t]prefix: incorporate **nhúm** object
-
 nhum @uakci 2026-02-14 #U23VQit4f $en -1
 [t]predicate: ▯ is a grammatical indirect object; ▯ is IO.
   Dembim (2026-02-15): see <um>, <lum>
@@ -69289,7 +69280,7 @@ raꝡom @uakci 2023-05-20 #yAMn5sO_P $en ±
   Laqme (2025-04-28): meow, mrow, cat sound
 
 re- @Ilmen 2025-10-22 #1MVEIzAES $en ±
-[t]prefix: [g]‘it.INCORP’; incorporate “ré” object
+[t]prefix: [g]‘of:re’; incorporate “ré” object
 
 re @uakci 2018-09-22 #LTgiQ14_9 $en +1
 [t]conjunction: [g]‘iff’; if and only if (IFF, ⇔)
@@ -73101,7 +73092,7 @@ sakura @Amo 2021-09-12 #Z8KVkOcod $en ±
 sakurazeo [(c) (d) máq sI] @Amo 2021-09-12 #b8b6eNSQ6 $en ±
 [t]predicate: [g]‘cherry’; ▯ is a cherry (berry of a cherry tree).
 
-sala [(c) (d) tá sI] @uakci 2021-11-07 #JAQha5oZf $en +3
+sala [(c) (d) tá sI] @uakci 2021-11-07 #JAQha5oZf $en +4
 [t]predicate: [g]‘expand’; ▯ expands/unwinds.
   uakci (2021-11-07): as a flower bud, a button-up shirt, a handheld fan
   Laqme (2023-10-25): unfolds, blooms
@@ -78463,7 +78454,7 @@ supukeala [(c c) (d d) máq sI] @Laqme 2024-04-26 #2Z-sSGf4- $en ±
 [t]predicate: [g]‘vacuum’; ▯ vacuums / cleans with a vacuum cleaner ▯.
 
 suq- @Laqme 2024-04-27 #fd4xKyrL_ $en +1
-[t]prefix: [g]‘you’; incorporate **súq** object
+[t]prefix: [g]‘of:you’; incorporate **súq** object
 
 suq @Ilmen 2020-01-25 #Ds9mn6jQW $toa ±
 [t]predicate: = naı deoq jí ▯.
@@ -79389,7 +79380,7 @@ sheam @eednb 2023-06-30 #5dAgeEked $en ±
 [t]predicate: [g]‘shelled egg’; ▯ is a shelled egg.
   eednb (2023-06-30): specifically for reptilian and bird eggs, not amphibian eggs or egg cells
 
-sheamchao @jiqci 2025-04-10 #dPeXQ0DFp $en ±
+sheamchao @jiqci 2025-04-10 #dPeXQ0DFp $en +1
 [t]predicate: ▯ is a spaceship.
 
 sheamche [(c) (d) hó sI] @Dembim 2026-01-18 #VoEA7eOCt $en ±
@@ -82330,7 +82321,7 @@ ta- @uakci 2023-01-15 #Zz0S8bSiW $en +2
   uakci (2023-01-15): = **tua**
 
 ta- @Laqme 2025-04-26 #KwD8Ywxyz $en ±
-[t]prefix: [g]‘of:it.IV’; incorporate **tá** object
+[t]prefix: [g]‘of:DESC’; incorporate **tá** object
 
 tá @official 2026-11-23 #4YRoXa9u4A- $en ±
 [t]pronoun: [g]‘it.IV’; anaphoric pronoun for adjective DPs (class IV)
@@ -88652,9 +88643,6 @@ ulaq @kazoo 2025-03-06 #uNq9EB9Qi $en ±
 [t]predicate: [g]‘hubbub’; ▯ is a noise of multiple people talking at the same time, resulting in a blob of noise that is unintelligible and possibly annoying
   kazoo (2025-03-06): turkish "uğultu" + toaq "laq"
 
-um- @seaqtaq 2024-11-05 #HqPufJV_e $en -1
-[t]prefix: incorporate **úm** object
-
 um @uakci 2026-02-14 #8b9TVPU_1 $en -1
 [t]predicate: ▯ is a grammatical direct object; ▯ is DO.
   Dembim (2026-02-15): see <lum>, <nhum>
@@ -90109,7 +90097,7 @@ zepaguetu @jiqci 2025-04-20 #Qk6iljcZ0 $en ±
 zepahokuzu [(c) (d) hóq sF] @jiqci 2023-06-12 #uysG1bHaa $en ±
 [t]predicate: [g]‘lossy compression format’; ▯ is a lossy compression format.
 
-zeq [(c) (d) hó sI] @lassc 2025-03-14 #aQQtGZy4d $en +3
+zeq [(c) (d) hó sI] @lassc 2025-03-14 #aQQtGZy4d $en +4
 [t]predicate: [g]‘non-binary’; ▯ is non-binary / third-gender.
   lassc (2025-03-14): didn't like the current options for expressing this as they felt othering relative to the words **lıq** and **naq**
 
