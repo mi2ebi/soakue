@@ -1725,8 +1725,9 @@ asaı [(c) (d) máq sI] @Machy 2022-10-15 #-bvqHnEeC $en +3
   Machy (2022-10-15): Shortening of **guaqsaı**
   Dembim (2026-02-08): earth
 
-asaıdashı @robintown 2022-10-16 #p68CRe26j $en ±
+asaıdashı [(c) (d) máq sI] @robintown 2022-10-16 #p68CRe26j $en ±
 [t]predicate: [g]‘mud’; ▯ is mud.
+  Ilmen (2026-12-01): sememe: gutipo
 
 asaımeaı [(c) (d) máq sI] @mimiaoganhaqpy 2023-02-06 #zRLRB9WrB $en ±
 [t]predicate: [g]‘Saturn’; ▯ is the planet Saturn.
@@ -1734,6 +1735,10 @@ asaımeaı [(c) (d) máq sI] @mimiaoganhaqpy 2023-02-06 #zRLRB9WrB $en ±
 
 asaısuhu @jiqci 2023-09-17 #VNJjEk5C8 $en ±
 [t]predicate: [g]‘aardvark’; ▯ is an aardvark.
+
+asaısham @Ilmen 2026-12-01 #FqXZjyjXD $en ±
+[t]predicate: ▯ is mud.
+  Ilmen (2026-12-01): sememe: gutipo
 
 asaızeo [(c) (d) máq sI] @Machy 2022-10-15 #cvf8mUK7e $en ±
 [t]predicate: [g]‘vegetable’; ▯ is a vegetable.
@@ -1822,6 +1827,7 @@ asurıaq @seaqtaq 2025-05-03 #0AjjVE-nN $en ±
 asham [(c) (d) máq sI] @jiqci 2023-09-24 #dCTWQXl-w $en +1
 [t]predicate: [g]‘mud’; ▯ is mud.
   jiqci (2025-07-30): like **asaı** but **sham**
+  Ilmen (2026-12-01): sememe: gutipo
 
 ashampıo [(c) (d) máq sI] @Snow 2024-03-21 #NGWf23_DH $en ±
 [t]predicate: [g]‘mudrock’; ▯ is mudrock.
@@ -3264,7 +3270,7 @@ beoja @Ilmen 2025-12-25 #lYH6vRrH8 $en -1
 [t]predicate: What has the property ▯ changes.
   mimiaoganhaqpy (2025-12-26): discriminator: 2
 
-beojaqmı @Aburn 2026-10-14 #LuTIiKnRW $en ±
+beojaqmı [(c) (d) hó sI] @Aburn 2026-10-14 #LuTIiKnRW $en ±
 [t]predicate: [g]‘abrosexual’; ▯ is abrosexual
   Aburn (2026-10-14): Gender to which one is attracted changes, similar to genderfluidity, but for the attracted gender instead of one’s own.
 
@@ -5629,14 +5635,14 @@ buaıduoı [(c) (d) hó sA] @uakci 2021-11-07 #U6ddSPH5R $en +1
 ⚠ buaıfa @uakci 2020-05-16 #Gmq4Pna-z $en +1
 [t]predicate: [g]‘journey’; ▯ journeys/travels; ▯ makes a journey to ▯ from ▯.
 
-buaıhosı @Ilmen 2025-02-04 #TP1ANhctY $en ±
+buaıhosı [(c) (d) hó sI] @Ilmen 2025-02-04 #TP1ANhctY $en ±
 [t]predicate: [g]‘Dolichotis’; ▯ is a cavy of the Dolichotis genus.
   Ilmen (2025-02-04): Etymology: Calque of the Ancient Greek ⟪δολιχός⟫ ⟪dolichotis⟫, corresponding to the English ⟪long-eared⟫.
 
 buaıhuao @Laqme 2020-01-11 #uf4YleBTt $en ±
 [t]predicate: [g]‘loose’; ▯ is loose / slack.
 
-buaıhuohua @Ilmen 2025-02-04 #Q9bS1TqDa $en ±
+buaıhuohua [(c) (d) hó sI] @Ilmen 2025-02-04 #Q9bS1TqDa $en ±
 [t]predicate: [g]‘Dolichotis’; ▯ is a cavy of the Dolichotis genus.
   Ilmen (2025-02-04): Etymology: Calque of the Ancient Greek ⟪δολιχός⟫ ⟪dolichotis⟫, corresponding to the English ⟪long-eared⟫.
 
@@ -6832,7 +6838,7 @@ bushu [(c) (d) tá sF] @Hoemai 2022-08-04 #_rqrvYLc- $en +3
 [t]predicate: [g]‘holy’; ▯ is holy/divine.
   Hoemai (2022-08-04):  a priori
 
-bushudoı @uakci 2023-01-05 #QF0as11rP $en ±
+bushudoı [(c c) (d d) hó sI] @uakci 2023-01-05 #QF0as11rP $en ±
 [t]predicate: [g]‘worship’; ▯ worships/idolizes/reveres/sanctifies ▯.
 
 bushuha @TheAndSys 2023-02-03 #8c61Bvw3M $en ±
@@ -7823,7 +7829,7 @@ ceao @robintown 2023-10-17 #zv7xZRfQ7 $en ±
   robintown (2023-10-17): The surface would typically be specified with nêo
   Dembim (2026-01-21): <@Laqme pâm> could also work to specify surface
 
-ceaose @jiqci 2024-02-05 #9VF_98ql_ $en +1
+ceaose [(c) (d) máq sI] @jiqci 2024-02-05 #9VF_98ql_ $en +1
 [t]predicate: [g]‘streak’; ▯ is a streak/smear/smudge.
 
 ceaosheq @jiqci 2023-12-26 #LWbjm1cMX $en ±
@@ -11004,7 +11010,7 @@ cheomhuı @Laqme 2025-01-06 #ofOn_7ILi $en ±
 cheomse @Laqme 2025-01-06 #0830aWCa8 $en ±
 [t]predicate: ▯ is (some) evil/cruelty.
 
-cheomudaı @uakci 2020-04-07 #itzNp_tY1 $en ±
+cheomudaı [(c) (d) hóq sI] @uakci 2020-04-07 #itzNp_tY1 $en ±
 [t]predicate: [g]‘relation’; ▯ is a relation.
 
 cheonu [(c) (d) hóq sF] @uakci 2022-02-28 #mXonMBbxJ $en ±
@@ -15329,7 +15335,7 @@ daqnuı @uakci 2021-09-27 #J_kwCE2i8 $en +1 %time
 daqnuı @el 2022-07-10 #Jn1fsYENj $tok ± %time
 [t]predicate: tenpo lili la ▯
 
-daqpaq @Ilmen 2019-02-10 #E9DdfqgD9 $en ± %time
+daqpaq [(c c) (d d) máq sI] @Ilmen 2019-02-10 #E9DdfqgD9 $en ± %time
 [t]predicate: [g]‘temporal slice’; ▯ is a temporal slice of ▯.
 
 daqpoaq @kazoo 2026-01-17 #vLH5yHRc6 $en ±
@@ -15454,7 +15460,7 @@ daru @jiqci 2023-06-08 #YLY3oa83N $en +1
 daruma @uakci 2020-05-18 #I05XbexkC $en -1
 [t]predicate: ▯ is a snowman.
 
-dashı @Ilmen 2021-10-04 #nZRp4TZmG $en ±
+dashı [(c) (d) máq sI] @Ilmen 2021-10-04 #nZRp4TZmG $en ±
 [t]predicate: [g]‘rheological paste’; ▯ is a rheological paste.
 
 dashı @jiqci 2023-01-09 #glOQmgdob $tok ±
@@ -17322,7 +17328,7 @@ doezua [(c c) (d d) hó sA] @uakci 2022-06-24 #VE9Dv2RLG $en +1
 dogı @Ilmen 2024-11-18 #USV_5jEZ8 $en +1
 [t]predicate: [g]‘generous’; ▯ is generous.
 
-dohe @uakci 2022-02-16 #S5xJI9l8R $en ±
+dohe [(c c c) (d d d) máq sI] @uakci 2022-02-16 #S5xJI9l8R $en ±
 [t]predicate: [g]‘replace’; ▯ replaces ▯ in fulfilling function ▯.
   uakci (2022-02-16): < **doe****hey**
 
@@ -18207,7 +18213,7 @@ duehea @Ilmen 2025-12-31 #l41bJZO3C $en ±
   Ilmen (2026-04-13): Fixed, thanks.
   Ilmen (2026-04-13): It seems I had just forked Nozz's definition without noticing that the box characters were wrong.
 
-duekuaq @uakci 2019-04-12 #jXv82BJGK $en ±
+duekuaq [(c c) (d d) hó sI] @uakci 2019-04-12 #jXv82BJGK $en ±
 [t]predicate: [g]‘correct oneself’; ▯ hereby corrects their previous utterance to ▯.
 
 ⚠ duele @uakci 2023-06-18 #_01DOZEST $en ±
@@ -20269,7 +20275,7 @@ faseo [(c) (d) máq sI] @Hoemai 2019-07-17 #jGbktEVdi $en +1
 faseo @Snow 2023-06-02 #Y8K6xtCTr $en -1
 [t]predicate: ▯ is a plant in the subfamily Fabodeae.
 
-faseodashı @el 2022-06-04 #gJIcxB6qS $en ±
+faseodashı [(c) (d) máq sI] @el 2022-06-04 #gJIcxB6qS $en ±
 [t]predicate: [g]‘bean paste’; ▯ is bean paste
 
 faseodashı @el 2022-09-13 #GdqpR1qc3 $toa -1
@@ -21092,7 +21098,7 @@ fıasu @Ilmen 2019-02-10 #GQV3oeXid $en ±
 fıatoa @uakci 2023-12-04 #vPnOED0lk $en ±
 [t]predicate: [g]‘prefix’; ▯ is a Toaq prefix morpheme.
 
-fıatu @Ilmen 2018-10-05 #fo_5CqBbR $en ± %mathematics,sequences
+fıatu [(c c) (d d) tá sF] @Ilmen 2018-10-05 #fo_5CqBbR $en ± %mathematics,sequences
 [t]predicate: [g]‘previous’; ▯ is previous in sequence ▯.
 
 fıchoılaı @el 2022-07-10 #bhOE9JA5s $en ±
@@ -23378,7 +23384,7 @@ geaqja @seaqtaq 2024-11-18 #TFcmIxP8R $en ±
 geaqsaı @fagri 2019-02-14 #NEeQgpWlG $en -1
 [t]predicate: ▯ is dirt
 
-geaqsaınao @fagri 2019-12-08 #0OXbUCWl8 $en ±
+geaqsaınao [(c) (d) máq sI] @fagri 2019-12-08 #0OXbUCWl8 $en -1
 [t]predicate: [g]‘mud’; ▯ is mud
 
 geaqzeo [(c) (d) máq sI] @Machy 2022-03-23 #tiAAJ3qJ0 $en ±
@@ -24921,6 +24927,9 @@ gıozıa @Ilmen 2023-04-23 #PHzM0OoCg $en -1
 
 gıozıachom'aı @Ilmen 2025-12-29 #medA5Ff4e $en ±
 [t]predicate: ▯ is a tiger beetle (Cicindelidae family).
+
+gıozıu @Ilmen 2026-12-02 #aIkh57Yj6 $en ±
+[t]predicate: ▯ is the speed of light, celerity.
 
 gıpa @uakci 2019-04-23 #5-RsJweui $en ±
 [t]predicate: [g]‘benefit from’; ▯ is made to satisfy property ▯, which is good for them; ▯ satisfies property ▯, which is done by somebody for them.
@@ -38481,32 +38490,32 @@ juaı @jiqci 2023-07-31 #Wbu6mhk7tR $pl ±
 juaıbuoq @Laqme 2025-02-13 #silxa2nKS $en ±
 [t]predicate: ▯ is half-joking / half-serious.
 
-juaıcha @uakci 2022-05-18 #kaAVXYqnb $en ±
+juaıcha [(c c) (d d) hó sI] @uakci 2022-05-18 #kaAVXYqnb $en ±
 [t]predicate: [g]‘seriously’; ▯ does ▯ seriously.
 
 juaıda @jiqci 2024-11-15 #T4W7lEGko $en ±
 [t]interjection: [g]‘I'm serious’; I'm being serious.
 
-juaıfuq @Laqme 2022-03-18 #90LYT1eL2 $en ±
+juaıfuq [(c) (d) máq sI] @Laqme 2022-03-18 #90LYT1eL2 $en ±
 [t]predicate: [g]‘formal clothing’; ▯ is formal clothing / business wear.
 
-juaıhıaq @uakci 2022-03-14 #76FTNL0vn $en ±
+juaıhıaq [(c) (d) tá sF] @uakci 2022-03-14 #76FTNL0vn $en ±
 [t]predicate: [g]‘informal’; ▯ is informal, common, vulgar
 
-juaımıa @uakci 2022-03-14 #a2EONKxqX $en ±
+juaımıa [(c) (d) tá sF] @uakci 2022-03-14 #a2EONKxqX $en ±
 [t]predicate: [g]‘formal’; ▯ is formal, ornate, dignified.
 
-juaımıu @jiqci 2024-11-27 #qWycUyQaO $en ±
+juaımıu [(c c) (d d) hó sI] @jiqci 2024-11-27 #qWycUyQaO $en ±
 [t]predicate: [g]‘take seriously’; ▯ takes ▯ seriously.
 
 juaıpaochaq @jiqci 2024-08-26 #kwKbKg_X- $en ±
 [t]predicate: ▯ is sick with smallpox / variola.
 
-juaıra @TheAndSys 2023-02-24 #ARPCLtfkA $en ±
+juaıra [(c) (d) máq sI] @TheAndSys 2023-02-24 #ARPCLtfkA $en ±
 [t]predicate: [g]‘lifeless’; ▯ is lifeless, devoid of apparent life, doesn't look like it's alive
   TheAndSys (2023-02-24): Poetic connotation; The word is a bit more broad than "looks dead". An example where you could use it is in the Ozymandias poem. The statue legs described in it would be juaıra.
 
-juaıse @uakci 2022-06-09 #g_o10dGvQ $en ±
+juaıse [(c) (d) hóq sI] @uakci 2022-06-09 #g_o10dGvQ $en ±
 [t]predicate: [g]‘serious business’; ▯ is serious business; ▯ is no laughing matter.
 
 juaıshoa @seaqtaq 2024-10-07 #6cq7FgsVs $en ±
@@ -39378,10 +39387,10 @@ juoı [(c c 1j) (d d d) hó sA] @official 2026-11-23 #971fQHlSOZ $en ± %⚠
 juoı @jiqci 2023-07-31 #31rxefNlc4 $pl ± %⚠
 [t]predicate: ▯ opisuje ▯ jako spełniający własność ▯.
 
-juoıgı @uakci 2022-04-20 #z_9CMukDa $en ±
+juoıgı [(c c) (d d) tá sF] @uakci 2022-04-20 #z_9CMukDa $en ±
 [t]predicate: [g]‘exact’; ▯ is exact/precise / expresses the right/relevant details of ▯; ▯ is well-said/well-explained / ▯ put into words well.
 
-juoıhuı @uakci 2022-04-20 #JBRgm-lmg $en ±
+juoıhuı [(c c) (d d) hóq sI] @uakci 2022-04-20 #JBRgm-lmg $en ±
 [t]predicate: [g]‘inexact’; ▯ is inexact/muddy/confusing (for an explanation/description of ▯).
 
 juoıjıe @uakci 2021-10-27 #DS-dBBKSr $en ±
@@ -39431,7 +39440,7 @@ juoınoa @seaqtaq 2024-08-12 #TWdKofdxx $en ±
 juoıse [(c c) (d d) hóq sI] @mimiaoganhaqpy 2023-03-20 #d8CCLpW4L $en +2
 [t]predicate: [g]‘description’; ▯ is a description of ▯.
 
-juoısoa @uakci 2023-12-06 #VrPLKld1s $en ±
+juoısoa [(c c 0) (d d d) hó sI] @uakci 2023-12-06 #VrPLKld1s $en ±
 [t]predicate: [g]‘explain’; ▯ explains to ▯ that ▯ is the case.
 
 juoıtaq @uakci 2021-11-10 #N6MQO_o-Q $en +1
@@ -39510,7 +39519,7 @@ juoqchıe @seaqtaq 2024-10-29 #YOaEpCj7H $en ±
 ⚠ juoqgı @uakci 2021-09-11 #xgnNpKpny $en ±
 [t]predicate: [g]‘had better’; It would be good/nice/preferable if ▯ were the case; ▯ one had better satisfy property ▯.
 
-juoqjuaı @uakci 2022-02-09 #8Vevy1kVR $en ±
+juoqjuaı [(c 1i) (d d) hó sI] @uakci 2022-02-09 #8Vevy1kVR $en ±
 [t]predicate: [g]‘hold accountable’; ▯ earnestly holds themselves accountable in their obligation to satisfy property ▯.
 
 juoqjuq @uakci 2022-02-09 #qsvY363eK $en ±
@@ -45145,8 +45154,14 @@ kuı @jiqci 2023-07-31 #ZEsLI9OQbw $pl ± %⚠
 ⚠ kuı @Laqme 2022-03-25 #koIo2TQoY $en -1 %⚠
 [t]predicate: ▯ is thus the case; ▯ is the case because ▯.
 
+kuıbo @Ilmen 2026-12-02 #8idpD-VFi $en ±
+▯ being the case is a justification or explanation of ▯ being the case.
+
 kuıboq @Laqme 2024-06-28 #vOtm2EJSQ $en ±
 [t]predicate: [g]‘reason against’; ▯ is a reason why ▯ isn't the case.
+
+kuıbotıao @Ilmen 2026-12-02 #u1qw9kX-y $en ±
+[t]predicate: ▯ is an acceptable reason or explanation, a justification or an excuse for ▯ being the case.
 
 kuıca [(c 0) (d d) hóq sP] @Laqme 2024-06-28 #LEGqk_GRo $en +2
 [t]predicate: [g]‘reason’; ▯ is a reason why ▯ is the case.
@@ -45162,7 +45177,7 @@ kuıcoı @jiqci 2024-01-06 #BrYXj1UDS $en ±
 kuıdeoq @salarua 2022-11-28 #MeEi05xfP $en ±
 [t]predicate: [g]‘credit’; ▯ credits ▯ to ▯
 
-kuıdo @seaqtaq 2024-08-11 #NeBVATGXT $en +1
+kuıdo [(c 0) (d d) hó sI] @seaqtaq 2024-08-11 #NeBVATGXT $en +1
 [t]predicate: [g]‘explain why’; ▯ explains/gives reasons for why ▯ is the case.
 
 kuıdoa @xorxes 2020-06-06 #Mt3YaIrkP $en -1
@@ -45174,7 +45189,7 @@ kuıdua @Ilmen 2026-10-10 #j-iZmV006 $en ±
 kuıdua @Ilmen 2026-10-10 #s0X5nK2tW $jbo ±
 [t]predicate: ▯ jimpe ▯.
 
-⚠ kuıfıeq @uakci 2019-05-02 #KG5hDmey5 $en ±
+⚠ kuıfıeq [(c c) (d d) hó sI] @uakci 2019-05-02 #KG5hDmey5 $en ±
 [t]predicate: [g]‘rationalize’; ▯ rationalises (rationalizes) ▯; ▯ explains to themselves that ▯ was caused by ▯.
 
 kuıgeaq @Laqme 2024-04-28 #54fS2-qhS $en ±
@@ -45205,13 +45220,13 @@ kuıjuoı @uakci 2021-09-09 #zqBr-PyxE $en ±
 [t]predicate: [g]‘labour over’; ▯ labours (labors), goes over, fleshes out point ▯.
   uakci (2021-09-09): x₁ needn’t believe that x₂ is really true here; all they need to do is research the possible causes and supporting arguments
 
-kuıkuq @uakci 2020-05-20 #kuQBSUNEh $en ±
+kuıkuq [(c c c) (d d d) hó sI] @uakci 2020-05-20 #kuQBSUNEh $en ±
 [t]predicate: [g]‘explain’; ▯ explains / argues that ▯ to ▯.
 
 kuıle @uakci 2022-08-09 #fcW1L8dRm $en ±
 [t]predicate: [g]‘likely conclusion’; ▯ is a likely conclusion to draw from known evidence.
 
-kuılua @Laqme 2024-04-26 #qGNECINAK $en ±
+kuılua [(c) (d) hóq sI] @Laqme 2024-04-26 #qGNECINAK $en ±
 [t]predicate: [g]‘false excuse’; ▯ is a false excuse / pretext.
 
 kúım @uakci 2024-09-06 #CPFslSd-6 $en +1
@@ -45226,14 +45241,14 @@ kuımoı @seaqtaq 2019-09-17 #Gaxs-DvroIu $en ±
 kuımu @Ilmen 2019-12-31 #_AZDCDEdv $en ± %cognition
 [t]predicate: [g]‘reason’; ▯ is a reason why ▯ is the case.
 
-kuımugı @Ilmen 2020-02-27 #4z7Xh78lk $en ±
-[t]predicate: [g]‘excuse’; ▯ is an acceptable reason or explanation, a justification or an excuse for ▯ being the case.
-
-kuımutıao @Ilmen 2020-02-27 #zFqhSMedE $en ±
+kuımugı [(c 0) (d d) hóq sI] @Ilmen 2020-02-27 #4z7Xh78lk $en -1
 [t]predicate: [g]‘excuse’; ▯ is an acceptable reason or explanation, a justification or an excuse for ▯ being the case.
 
 kuımutıao @Ilmen 2019-12-31 #BtRcJY6XQ $en -1
 [t]predicate: ▯ is a conjecture/hypothesis explaining why ▯ is the case.
+
+kuımutıao [(c 0) (d d) hóq sI] @Ilmen 2020-02-27 #zFqhSMedE $en -1
+[t]predicate: [g]‘excuse’; ▯ is an acceptable reason or explanation, a justification or an excuse for ▯ being the case.
 
 kuıne @uakci 2022-02-10 #TXblLRHZa $en ±
 [t]predicate: [g]‘predetermined’; ▯ is a predetermined/specific amount of ▯.
@@ -45247,9 +45262,12 @@ kuıq [(c 1i) (d d) tá sF] @uakci 2026-02-27 #8yDurjq1M $en +1 %basic,presuppos
   Ilmen (2026-03-03): discriminator: 2
   Dembim (2026-03-30): also see <juoıkıu>
 
-kuıruaq @uakci 2022-05-15 #gaeuj6uey $en ±
+kuıruaq [(c c c) (d d d) hó sI] @uakci 2022-05-15 #gaeuj6uey $en ±
 [t]predicate: [g]‘justify’; ▯ justifies ▯ with explanation ▯.
   uakci (2022-05-15): also: ▯ argues, makes the point that ▯
+
+kuıruaq @Ilmen 2026-12-02 #jnFPZl4-7 $en ±
+[t]predicate: ▯ explains, justifies ▯ being the case by ▯ being the case.
 
 kuısıo @Laqme 2024-05-10 #DUPaw6yX8 $en +1
 [t]predicate: [g]‘theory’; ▯ is a theory.
@@ -45270,10 +45288,10 @@ kuıtao @uakci 2024-06-02 #pdoHDb_zz $en ±
 [t]predicate: [g]‘do because’; ▯ does something because of their satisfying property ▯.
   uakci (2024-06-02): see **zuotao**
 
-kuıtıao @Ilmen 2020-02-27 #jnJxn6DNt $en ±
+kuıtıao [(c 0) (d d) hóq sI] @Ilmen 2020-02-27 #jnJxn6DNt $en ±
 [t]predicate: [g]‘excuse’; ▯ is an acceptable reason or explanation, a justification or an excuse for ▯ being the case.
 
-kuıtua @uakci 2022-05-15 #uA_IMaxqJ $en ±
+kuıtua [(c c c) (d d d) hó sI] @uakci 2022-05-15 #uA_IMaxqJ $en ±
 [t]predicate: [g]‘justify’; ▯ justifies ▯ with explanation ▯.
 
 kuıtue [(c 0) (d d) hóq sP] @official 2026-11-23 #ot69D2L5i_7 $en ± %⚠
@@ -48380,7 +48398,7 @@ lího @Laqme 2026-03-30 #5vG9AzC3f $en ±
 lıhoı @Ilmen 2019-02-09 #5FKKK1JHQ $en ±
 [t]predicate: [g]‘lî referent’; ▯ is the referent of the most recently mentioned lî-clause.
 
-lıhoq @Ilmen 2018-09-26 #4jWEX9LKd $en ±
+lıhoq [(c) (d) hóq sI] @Ilmen 2018-09-26 #4jWEX9LKd $en ±
 [t]predicate: [g]‘that relation’; ▯ is the property or relation referred to by the previous lı-clause.
 
 lıko @nano 2025-01-13 #82v4i9NqG $en ±
@@ -48474,7 +48492,7 @@ lımnoa @Laqme 2025-03-14 #dm0kk7Xar $en ±
 lımpı @jiqci 2025-03-17 #lYtFmzjl6 $en ±
 [t]predicate: ▯ is a sister of ▯.
 
-lımruaq @Laqme 2025-01-05 #Z6m0bX6Dt $en ±
+lımruaq [(c 0) (d d) hó sI] @Laqme 2025-01-05 #Z6m0bX6Dt $en ±
 [t]predicate: [g]‘explain’; ▯ explains that ▯ is the case.
 
 lımshıe @Laqme 2024-11-11 #wcsNHGgSg $en ±
@@ -49353,7 +49371,7 @@ loeqtoq @Laqme 2024-06-10 #6ZBXZmqHJ $en -1
 loereobo [(c) (d) hó sI] @Hoemai 2019-05-20 #_5T6m-5Kw $en ±
 [t]predicate: [g]‘bullfinch’; ▯ is a bullfinch (genus Pyrrhula).
 
-loerıaq @Ilmen 2019-04-12 #YHnVwrAeC $en ±
+loerıaq [(c) (d) máq sI] @Ilmen 2019-04-12 #YHnVwrAeC $en ±
 [t]predicate: [g]‘fireplace’; ▯ is a fireplace.
 
 loerua [(c) (d) máq sI] @robintown 2022-02-12 #sTAMK6ziG $en +1
@@ -53148,7 +53166,7 @@ mıao @jiqci 2023-07-31 #MqLcwHRWmD $pl ± %astronomy
 mıaobıa @el 2022-10-21 #NLTrjWStT $en ±
 [t]predicate: [g]‘on their period’; ▯ has PMS / is on their period
 
-mıaoboe @uakci 2021-10-22 #CLBCQ9OlI $en ±
+mıaoboe [(c) (d) máq sI] @uakci 2021-10-22 #CLBCQ9OlI $en ±
 [t]predicate: [g]‘mooncake’; ▯ is mooncake (flat round dough pastry filled with bean paste traditionally eaten during the Chinese autumn (festival)).
 
 mıaobubua @Lisaki 2025-09-15 #VE8BKDbRZ $en ±
@@ -55865,7 +55883,7 @@ mụdıaq [(c) (d) hóq sE] @seaqtaq 2024-07-30 #aOfVTJiiT $en +1
 mụdıoq [(c) (d) tá sF] @Laqme 2023-09-15 #IcmqY1wD7 $en +1
 [t]predicate: [g]‘indirect’; ▯ is indirect.
 
-mụdoı @Laqme 2024-04-29 #b7B_vE1TJ $en ±
+mụdoı [(c c) (d d) hó sI] @Laqme 2024-04-29 #b7B_vE1TJ $en ±
 [t]predicate: [g]‘insult’; ▯ insults / dishonors / disrespects ▯.
 
 mue @lassc 2025-03-16 #FZYKubK8V $en +1
@@ -55983,10 +56001,10 @@ muıchuo @lackafi 2019-05-19 #4wp3GFswJ $en ±
 muıdao [(c c) (d d) hóq sI] @Ilmen 2019-02-01 #g_2HLtWWF $en ±
 [t]predicate: [g]‘definition’; ▯ is a definition of ▯.
 
-muıdeoq @seaqtaq 2019-04-28 #-J7BWR7uH $en ±
+muıdeoq [(c c c) (d d d) hó sI] @seaqtaq 2019-04-28 #-J7BWR7uH $en ±
 [t]predicate: [g]‘explain’; ▯ explains ▯ to ▯
 
-muıdeoq @mimiaoganhaqpy 2023-02-11 #WPhDRDxwD $en ±
+muıdeoq [(c c) (d d) hó sI] @mimiaoganhaqpy 2023-02-11 #WPhDRDxwD $en ±
 [t]predicate: [g]‘explain’; ▯ explains ▯.
   mimiaoganhaqpy (2023-02-11): Use **kêoı** for the third slot of #-J7BWR7uH.
 
@@ -59946,7 +59964,7 @@ nıoqsıoq [(c) (d) máq sI] @Ilmen 2019-04-11 #k_-pOKVET $en ± %artifact,artif
 nıoqsıoqme [(c) (d) máq sI] @Ilmen 2019-04-11 #R0BwV54xp $en ± %artifact
 [t]predicate: [g]‘gears’; ▯ are gears.
 
-nıoqsıqsaı @fagri 2021-08-21 #TnqarFCfs $en ±
+nıoqsıqsaı [(c) (d) máq sI] @fagri 2021-08-21 #TnqarFCfs $en ±
 [t]predicate: [g]‘toothpaste’; ▯ is toothpaste
 
 nıoqsutıabeqtı @seaqtaq 2020-06-28 #k4_lCeTs2 $en -1
@@ -69291,6 +69309,10 @@ rato @SuperSpaceNiM 2024-08-11 #4Lid425T3 $ru ± %lifeform,animal,vertebrate,mam
 ratoa @Dembim 2026-03-15 #0jg38GxHw $en ±
 [t]predicate: ▯ is a conjunction word.
 
+ratoakueq @evie 2026-12-01 #o1yLNSvgg $en ±
+▯ is a conjunction salad
+  evie (2026-12-01): by analogy with **nıukueq**
+
 raꝡom @uakci 2023-05-20 #yAMn5sO_P $en ±
 [t]onomatopoeia: [g]‘mrowl’; mrowl
   Laqme (2025-04-28): meow, mrow, cat sound
@@ -72500,7 +72522,7 @@ ruomu @Laqme 2020-01-11 #T8B8I8SOg $en ±
 ruonıeq @uakci 2019-04-05 #BmkS5E06g $en -1
 clumsy, awkward
 
-ruonua @uakci 2022-02-16 #9UzfNA9Jw $en -1
+ruonua [(c c c) (d d d) hó sI] @uakci 2022-02-16 #9UzfNA9Jw $en -1
 [t]predicate: [g]‘oust’; ▯ replaces/drives out/ousts/obsoletes ▯ in performing function ▯.
 
 ruoq [(c) (d) tá sI] @official 2026-11-23 #pZLYJp5nc4S $en ±
@@ -73060,7 +73082,7 @@ saısıa @Ilmen 2019-04-04 #98GZLssic $en ±
 saısıq @Laqme 2024-04-26 #kK3mtLIGn $en ±
 [t]predicate: [g]‘pure’; ▯ is pure / unadulterated.
 
-saısho @darthjaffacake 2023-02-03 #ChywLnMez $en ±
+saısho [(c c) (d d) máq sI] @darthjaffacake 2023-02-03 #ChywLnMez $en ±
 [t]predicate: [g]‘transmute’; ▯ changes/transmutes into/is replaced by material ▯
 unspecified what happens to original material
 
@@ -82949,7 +82971,7 @@ taomoı [(c 1i) (d d) hó sA] @official 2026-11-23 #gFuZ1hWv7pS $en ±
 taomoı @jiqci 2023-07-31 #iEQo9ucks5 $pl ±
 [t]predicate: ▯ rozważa spełnienie własności ▯.
 
-taomudaı @uakci 2020-04-07 #t1_fOA_dD $en ±
+taomudaı [(c) (d) hóq sI] @uakci 2020-04-07 #t1_fOA_dD $en ±
 [t]predicate: [g]‘property’; ▯ is a property.
 
 taomuo @seaqtaq 2019-05-26 #0-qZZRUUN $en ±
@@ -83240,7 +83262,7 @@ taqkuq @Laqme 2018-12-09 #slV7IG0v5 $en ±
   fagri (2019-01-09): :)
   Laqme (2019-02-03): +1  OK then :)
 
-taqmudaı @uakci 2020-04-07 #dehnhirv1 $en ±
+taqmudaı [(c) (d) hóq sI] @uakci 2020-04-07 #dehnhirv1 $en ±
 [t]predicate: [g]‘relation’; ▯ is a relation.
 
 taqmuo @Laqme 2025-02-22 #Hgo-7EMu5 $en ±
@@ -86747,7 +86769,7 @@ toımoaq @uakci 2022-10-10 #Ue4hHogyP $en ±
 toımucuaq @uakci 2020-04-07 #NeQwpgPYc $en ±
 [t]predicate: [g]‘relation’; ▯ is a relation.
 
-toımudaı @uakci 2020-04-07 #Vs6Lf0aaU $en ±
+toımudaı [(c) (d) hóq sI] @uakci 2020-04-07 #Vs6Lf0aaU $en ±
 [t]predicate: [g]‘relation’; ▯ is a relation.
 
 toınoa [(c 2xi) (d d) tá sF] @Laqme 2022-02-11 #opX8YuCeQ $en +1
@@ -88122,7 +88144,7 @@ tuqme @Ilmen 2019-05-18 #G0VyLYIOT $en ±
 tuqmu @uakci 2018-12-28 #7dXU_A2wP $en ±
 [t]predicate: [g]‘identify’; Property ▯ uniquely identifies ▯; ▯ is ▯’s identity (one sense).
 
-tuqmudoa @Machy 2020-06-04 #9CpWHGLeK $en ±
+tuqmudoa [(c c c) (d d d) hó sI] @Machy 2020-06-04 #9CpWHGLeK $en ±
 [t]predicate: [g]‘identify as’; ▯ uniquely identifies ▯ as ▯.
 
 tuqna @Laqme 2025-03-19 #hQTw570Na $en +1
@@ -100385,21 +100407,18 @@ guaqleoq(tao)kuaı @seaqtaq 2019-05-28 #bDIyUqq9y $en ±
 ⚠ heydaı @uakci 2022-05-17 #NlByW6YXG $en ±
 [t]predicate: [g]‘alternative’; ▯ is an alternative to ▯ in satisfying property ▯.
 
-⚠ heytou @uakci 2022-06-22 #uw8Pi1vVt $en ±
-[t]predicate: [g]‘nonfungible’; ▯ is nonfungible/irreplaceable in property ▯.
-
-⚠ heytuq @uakci 2022-06-22 #hy8_on4Fs $en ±
-[t]predicate: [g]‘irreplaceable’; ▯ is irreplaceable in property ▯.
-  uakci (2022-06-22): unique
-
 ⚠ heytuqfuaq @uakci 2022-06-22 #kBl3GjfOr $en ±
 [t]predicate: [g]‘NFT’; ▯ is an NFT (non-fungible token).
 
 ⚠ hey @uakci 2022-02-11 #LgahI9koy $toa -1
 jeq ja hey ja mu hey sa raq, keo huaq héy mú ja cuaq
 
-⚠ heytıao @uakci 2022-02-16 #kGknZEZMt $en -1
-[t]predicate: ▯ is a (potential) replacement for ▯ in property ▯.
+⚠ heytou @uakci 2022-06-22 #uw8Pi1vVt $en -1
+[t]predicate: [g]‘nonfungible’; ▯ is nonfungible/irreplaceable in property ▯.
+
+⚠ heytuq @uakci 2022-06-22 #hy8_on4Fs $en -1
+[t]predicate: [g]‘irreplaceable’; ▯ is irreplaceable in property ▯.
+  uakci (2022-06-22): unique
 
 ⚠ hısh(ı) @mimiaoganhaqpy 2023-04-10 #xGIQaNAnj $en -1
 [t]interjection: ‘hiss’
