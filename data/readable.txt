@@ -36604,7 +36604,7 @@ jıekıu @seaqtaq 2019-05-25 #DIjB6Iw0W $en ±
 [t]predicate: [g]‘subjective’; ▯ is subjective
 
 jïem @evie 2024-11-22 #PHHsxGBgM $en ±
-[t]cleft thingy: [g]‘according to’; 'according to x'
+[t]cleft: [g]‘according to’; according to X
   evie (2024-11-22): « ní lıq jïem kırı súq » ≈ "that girl thinks you're cute"
 
 jıeme @Laqme 2025-10-01 #XSzezOLjp $en ±
@@ -36719,6 +36719,11 @@ jıeshaotao @Machy 2021-10-09 #OfgVcVQrU $en ±
 
 jıetue @Laqme 2025-10-01 #RpujsUntO $en ±
 [t]predicate: ▯ is a trial (as in a court of law).
+
+jıfoa @tcima 2026-12-03 #5fRrZ3wt1 $en ±
+▯ is a combining form
+  tcima (2026-12-03): realized Loglan ‹djifoa› is a valid Toaq word phonetically and thought this was funny
+  tcima (2026-12-03): kw: rafsi, bound morpheme
 
 jıfuaq @panWaja 2023-01-06 #vsEurBL5Q $en ±
 [t]predicate: [g]‘solo selfie’; ▯ is a solo selfie.
@@ -47635,6 +47640,10 @@ leoqchuo [(c) (d) máq sI] @official 2026-11-23 #uI1dqgjk3gL $en ± %artifact
 leoqchuo @jiqci 2023-07-31 #4cxMAhv8G6 $pl ± %artifact
 [t]predicate: ▯ to tarcza.
 
+leoqchuo @Ilmen 2026-12-03 #9b94yprHU $en ± %artifact
+[t]predicate: ▯ is a shield.
+  Ilmen (2026-12-03): sememe: fahazu
+
 leoqfuom @seaqtaq 2024-10-25 #PWO06AJJy $en ±
 [t]predicate: ▯ is a cyst/shell/protective membrane or stucture (not necessarily biological)
   seaqtaq (2024-10-25): To be distinguished from **leubeq**
@@ -47662,6 +47671,10 @@ leoqhıesıu [(c) (d) hó sI] @seaqtaq 2019-04-08 #FjJOYXb8R $en ±
 leoqkaqsı @Ilmen 2026-07-17 #kR824V8nM $en ±
 [t]predicate: ▯ watches over ▯.
 
+leoqma @Ilmen 2026-12-03 #gR2vkrMBY $en ±
+[t]predicate: ▯ is a shield.
+  Ilmen (2026-12-03): sememe: fahazu
+
 leoqraı @seaqtaq 2024-11-09 #s1Xn-slQi $en ±
 [t]predicate: ▯ is a fortification; ▯ is something which makes something else harder to access
 
@@ -47678,7 +47691,7 @@ leoqsı [(c c) (d d) hó sA] @Dembim 2026-07-18 #3vrlcydjY $en ±
 [t]predicate: [g]‘watch.over’; ▯ watches over ▯.
   Dembim (2026-07-18): Based on <@Ilmen leoqkaqsi>
 
-leoqtao @Ilmen 2019-04-08 #LjM3SvIjv $en ±
+leoqtao [(c c c) (d d d) hó sI] @Ilmen 2019-04-08 #LjM3SvIjv $en ±
 [t]predicate: [g]‘protect’; ▯ protects/defends/guards ▯ against ▯.
   seaqtaq (2019-04-10): bandu
 
@@ -86744,7 +86757,7 @@ toıjeo @uakci 2020-02-05 #dvA2nyzDF $en ±
 toıjuao @Ilmen 2020-04-23 #SvfknquTE $en ±
 [t]predicate: [g]‘moral’; ▯ is a moral, a set of rules of conduct deemed morally correct.
 
-toıleoq @seaqtaq 2020-06-12 #B9XSKWNCo $en ±
+toıleoq [(c c c) (d d d) hó sI] @seaqtaq 2020-06-12 #B9XSKWNCo $en ±
 [t]predicate: [g]‘protect from’; ▯ protects ▯ from being treated like ▯ (relation)
 
 toıluaq @seaqtaq 2024-07-18 #YAh_kXjZL $en -1
@@ -90466,7 +90479,7 @@ zıqkı @el 2022-05-18 #U4lrAOL7w $en ±
 zıqkı [(c) (d) máq sI] @Laqme 2022-12-08 #hHiXuWt-h $en ±
 [t]predicate: [g]‘zinc’; ▯ is zinc (Zn).
 
-zıqkıtıemu @Avaxar 2024-06-25 #Y7DJZLY6O $en +1
+zıqkıtıemu [(c) (d) máq sI] @Avaxar 2024-06-25 #Y7DJZLY6O $en +1
 [t]predicate: [g]‘galvanized’; ▯ is galvanized; ▯ is covered with a protective zinc layer.
 
 zıqkue @Laqme 2024-05-20 #nloPLxIDG $en ±
