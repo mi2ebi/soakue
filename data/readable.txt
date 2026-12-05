@@ -541,6 +541,7 @@ aıtuq @Laqme 2024-07-14 #K3Rib5zQa $en ±
 aıꝡa @lassc 2026-03-17 #dHKQ5OkfF $en +1
 [t]interjection: [g]‘whoa’; dazed/stunned/shocked/flabbergasted/in disbelief; "gosh...", "woah...", "oh...!"
   lassc (2026-03-17): muuuuuuuch less clear-cut amazement relative to **ua**; implies a sense of disorientation at the state of affairs
+  evie (2026-12-05): "😵‍💫" maybe
 
 aıze @uakci 2023-09-07 #H6NCcdvOI $en +2
 [t]polarity: [g]‘BAD.SUPP’; ‘bad presupposition’ (e.g., a failed reference to something which does not exist)
@@ -11129,12 +11130,12 @@ chereukea [(c) (d) máq sI] @robintown 2023-11-07 #c3vEDpxeT $en ±
 chetue @Laqme 2024-04-28 #_BwNcBCQ1 $en ±
 [t]predicate: [g]‘job’; ▯ is a job/gig (period/event of employment).
 
-cheu [(c) (d) hó sI] @Dembim 2026-06-20 #ueFGL6Po3 $en +1
+cheu [(c) (d) hó sI] @Dembim 2026-06-20 #ueFGL6Po3 $en +2
 [t]predicate: [g]‘deceptive’; ▯ is deceptive/misleading/dishonest/insincere.
   Dembim (2026-06-20): <rıem> antonym
   Ilmen (2026-07-03): discriminator: 2
 
-cheu [(c 1i) (d d) hó sI] @Ilmen 2020-02-29 #xqEAmdmgC $en ±
+cheu [(c 1i) (d d) hó sI] @Ilmen 2020-02-29 #xqEAmdmgC $en -1
 [t]predicate: [g]‘deceitfully’; ▯ deceitfully/dishonestly satisfies property ▯.
   Dembim (2026-06-20): With subject-sharing, I don't think this word needs a property slot.
 
@@ -36720,7 +36721,7 @@ jıeshaotao @Machy 2021-10-09 #OfgVcVQrU $en ±
 jıetue @Laqme 2025-10-01 #RpujsUntO $en ±
 [t]predicate: ▯ is a trial (as in a court of law).
 
-jıfoa @tcima 2026-12-03 #5fRrZ3wt1 $en ±
+jıfoa @tcima 2026-12-03 #5fRrZ3wt1 $en +1
 ▯ is a combining form
   tcima (2026-12-03): realized Loglan ‹djifoa› is a valid Toaq word phonetically and thought this was funny
   tcima (2026-12-03): kw: rafsi, bound morpheme
@@ -39312,7 +39313,7 @@ junatıe @seaqtaq 2024-10-03 #_wvTbHzcG $en ±
 [t]predicate: [g]‘obscure’; That ▯ is the case obscures/covers the fact that ▯ is the case
 
 junı @lassc 2022-12-02 #pQoMSOvG- $en +5
-[t]interjection: [g]‘see you later’; "see you later"; acknowledgement of departure with expectation of return
+[t]interjection: [g]‘see.you.later’; "see you later"; acknowledgement of departure with expectation of return
   lassc (2022-12-02): **oka** for indication, **koıka**/**reına** for situations in which you do not expect return
   robintown (2023-10-17): goodbye
   Dembim (2026-07-04): The gloss should be "see.you.later".
@@ -70434,7 +70435,7 @@ rıeloaıdıu [(c) (d) hóq sI] @salarua 2023-12-18 #48irRCmF7 $en ±
 rıeloaıdıuche [(c) (d) hó sI] @salarua 2023-12-18 #KY_hxK6eb $en ±
 [t]predicate: [g]‘rheumatologist’; ▯ is a rheumatologist.
 
-rıem [(c) (d) hó sI] @Laqme 2023-12-11 #xdjlEBAhO $en +1
+rıem [(c) (d) hó sI] @Laqme 2023-12-11 #xdjlEBAhO $en +2
 [t]predicate: [g]‘candid’; ▯ is candid/honest/frank/sincere/forthright.
 
 rıemchaı [(c) (d) máq sI] @Laqme 2023-12-15 #E_i30B9WI $en +1
@@ -82450,7 +82451,7 @@ taı @uakci 2019-04-15 #BByLT7Vhy $toa -1
 = #leo ru jeo
 
 taıba @lassc 2022-12-02 #-YA6dX5vM $en +2
-[t]interjection: [g]‘break a leg’; "break a leg"; well-wishes towards upcoming endeavor(s)
+[t]interjection: [g]‘break.a.leg’; "break a leg"; well-wishes towards upcoming endeavor(s)
   robintown (2024-08-31): keywords: good luck
 
 taıba @Ilmen 2026-10-11 #Is5psULAO $en ±

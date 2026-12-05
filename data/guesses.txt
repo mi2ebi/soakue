@@ -107,9 +107,9 @@ frame:
                1.14   238 _C3_uaq
   2ii          2.51    12 itself
                2.50    22 _RAKU_LAST_taq
-               1.38     1 _GLOSS_itself
                1.38     1 _BOUND_AFTER_BI_with_itself
                1.38     1 _RAKU_LAST2_shı_taq
+               1.38     1 _GLOSS_itself
                1.38     6 _GLOSS_each
                1.37    29 each
                1.34     2 _BOUND_AFTER_2_itself
@@ -141,8 +141,8 @@ frame:
                1.30    45 _BOUND_BEFORE_ANYDIST_relation
                1.21    10 _BOUND_BEFORE_ANYDIST_be
                1.09   113 it
-               1.04     5 _BOUND_AFTER_ANYDIST_ed
                1.04     5 _BOUND_AFTER_1_ed
+               1.04     5 _BOUND_AFTER_ANYDIST_ed
                1.04     7 ed
                1.03     3 _GLOSS_able
   2xx          1.68    31 _BOUND_BEFORE_BI_in_property
@@ -177,11 +177,11 @@ frame:
                1.21    36 it
                1.19    15 good
                1.10     1 _BOUND_AFTER_ANYDIST_slow
-               1.10     1 _BOUND_AFTER_2_slow
+               1.10     1 _BOUND_AFTER_BI_is_slow
   1x           2.59    15 property
                2.02   108 _KNOWN_SUBJECT_sP
-               1.87     4 _BOUND_BEFORE_ANYDIST_property
                1.87     4 _BOUND_BEFORE_1_property
+               1.87     4 _BOUND_BEFORE_ANYDIST_property
                1.33     1 _RAKU_LAST2_ıq_ma
                1.32     3 _C3_ıqm
                1.32     5 _RAKU_LAST_ma
@@ -189,8 +189,8 @@ frame:
                1.30    61 _C2_qm
                1.25   151 _C2_ma
   c            0.55  4153 _KNOWN_SUBJECT_sI
-               0.29  5190 _ARITY_1
                0.29  5190 _BIAS
+               0.29  5190 _ARITY_1
                0.29   706 _KNOWN_SUBJECT_sF
                0.27  1056 _KNOWN_PRONOUN_hó
                0.20  5190 ▯
@@ -271,8 +271,8 @@ frame:
                0.70     3 two
                0.69    61 by
                0.68     6 member
-  c            0.97  1679 _BIAS
-               0.97  1679 _ARITY_2
+  c            0.97  1679 _ARITY_2
+               0.97  1679 _BIAS
                0.66  1679 ▯
                0.54    64 _KNOWN_SUBJECT_sS
                0.51    85 _C2_uq
@@ -292,8 +292,8 @@ frame:
                0.69    15 _BOUND_AFTER_2_the
                0.67    10 _BOUND_BEFORE_1_that
                0.63    31 that
-               0.58     2 _RAKU_FIRST_dua
                0.58     2 _C3_dua
+               0.58     2 _RAKU_FIRST_dua
   1i           1.42   134 property
                0.85   128 _BOUND_BEFORE_ANYDIST_property
                0.81    52 _C2_aq
@@ -305,8 +305,8 @@ frame:
                0.61    12 _C3_tao
                0.58     7 _C2_es
   1j           0.61     6 _BOUND_BEFORE_BI_to_do
-               0.58     7 _BOUND_BEFORE_1_do
                0.58     7 _BOUND_BEFORE_ANYDIST_do
+               0.58     7 _BOUND_BEFORE_1_do
                0.58   126 _BOUND_BEFORE_1_property
                0.55   140 _KNOWN_SUBJECT_sA
                0.52     8 do
@@ -374,7 +374,7 @@ distribution:
                1.94    15 _BOUND_AFTER_1_plural
                1.84    32 _BOUND_AFTER_ANYDIST_number
                1.84    31 _BOUND_BEFORE_1_among
-               1.80     4 grammatical
+               1.80     4 _BOUND_AFTER_3_grammatical
                1.80     4 _BOUND_AFTER_ANYDIST_grammatical
 
 pronoun:
