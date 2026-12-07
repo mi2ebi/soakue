@@ -107,9 +107,9 @@ frame:
                1.14   238 _C3_uaq
   2ii          2.51    12 itself
                2.50    22 _RAKU_LAST_taq
-               1.38     1 _RAKU_LAST2_shı_taq
-               1.38     1 _BOUND_AFTER_BI_with_itself
                1.38     1 _GLOSS_itself
+               1.38     1 _BOUND_AFTER_BI_with_itself
+               1.38     1 _RAKU_LAST2_shı_taq
                1.38     6 _GLOSS_each
                1.38    29 each
                1.35     2 _BOUND_AFTER_2_itself
@@ -177,11 +177,11 @@ frame:
                1.21    36 it
                1.19    15 good
                1.10     1 _BOUND_AFTER_2_slow
-               1.10     1 _BOUND_AFTER_ANYDIST_slow
+               1.10     1 _BOUND_AFTER_BI_is_slow
   1x           2.59    15 property
                2.02   108 _KNOWN_SUBJECT_sP
-               1.87     4 _BOUND_BEFORE_1_property
                1.87     4 _BOUND_BEFORE_ANYDIST_property
+               1.87     4 _BOUND_BEFORE_1_property
                1.33     1 _RAKU_LAST2_ıq_ma
                1.32     3 _C3_ıqm
                1.32     5 _RAKU_LAST_ma
@@ -189,8 +189,8 @@ frame:
                1.30    61 _C2_qm
                1.25   151 _C2_ma
   c            0.55  4158 _KNOWN_SUBJECT_sI
-               0.29  5195 _ARITY_1
                0.29  5195 _BIAS
+               0.29  5195 _ARITY_1
                0.29   706 _KNOWN_SUBJECT_sF
                0.27  1056 _KNOWN_PRONOUN_hó
                0.20  5195 ▯
@@ -271,8 +271,8 @@ frame:
                0.70     3 two
                0.69    61 by
                0.68     6 member
-  c            0.97  1679 _ARITY_2
-               0.97  1679 _BIAS
+  c            0.97  1679 _BIAS
+               0.97  1679 _ARITY_2
                0.66  1679 ▯
                0.54    64 _KNOWN_SUBJECT_sS
                0.51    85 _C2_uq
@@ -292,8 +292,8 @@ frame:
                0.69    15 _BOUND_AFTER_2_the
                0.67    10 _BOUND_BEFORE_1_that
                0.63    31 that
-               0.58     2 _RAKU_FIRST_dua
                0.58     2 _C3_dua
+               0.58     2 _RAKU_FIRST_dua
   1i           1.42   134 property
                0.85   128 _BOUND_BEFORE_ANYDIST_property
                0.81    52 _C2_aq
@@ -324,8 +324,8 @@ frame:
                0.68    11 _KNOWN_DISTRIBUTION_nnd
                0.59   128 _BOUND_BEFORE_ANYDIST_property
                0.54     6 or
-  2ij          1.43    18 _BOUND_BEFORE_ANYDIST_relation
-               1.43    18 _BOUND_BEFORE_1_relation
+  2ij          1.43    18 _BOUND_BEFORE_1_relation
+               1.43    18 _BOUND_BEFORE_ANYDIST_relation
                1.36    20 relation
                0.73   103 to
                0.69     6 _C2_ot
@@ -374,8 +374,8 @@ distribution:
                1.94    15 _BOUND_AFTER_1_plural
                1.85    33 _BOUND_AFTER_ANYDIST_number
                1.84    31 _BOUND_BEFORE_1_among
+               1.80     4 grammatical
                1.80     4 _BOUND_AFTER_3_grammatical
-               1.80     4 _BOUND_AFTER_ANYDIST_grammatical
 
 pronoun:
   hó           4.69   713 _KNOWN_SUBJECT_sA
@@ -84055,6 +84055,12 @@ Aqtatıka #QlOsv3Wjx 2022-08-09 priority=0.71 ->
   pronoun = hóq (86%, oov 8%)
   subject = sI (93%, oov 15%)
   ▯ is Antarctica.
+kaotoa #BMn9vmdq_ 2026-12-06 priority=0.71 ->
+  frame = c (98%, oov 18%)
+  distribution = d (98%, oov 24%)
+  pronoun = hóq (96%, oov 14%)
+  subject = sI (94%, oov 24%)
+  ▯ is an evidentiality
 goaınua #3x7uOK0MQ 2020-03-10 priority=0.71 ->
   frame = c c c (98%, oov 24%)
   distribution = d d d (98%, oov 23%)
@@ -88808,8 +88814,8 @@ jaolaqchıu #HVEjW6Frr 2022-03-18 priority=0.46 ->
   subject = sI (92%, oov 9%)
   ▯ is a phone number of phone ▯.
 
-entries needing metadata: 14716
-  frame missing: 14703
-  distribution missing: 14716
-  pronoun missing: 14706
-  subject missing: 14716
+entries needing metadata: 14717
+  frame missing: 14704
+  distribution missing: 14717
+  pronoun missing: 14707
+  subject missing: 14717
