@@ -4144,7 +4144,6 @@ bıekao @seaqtaq 2019-05-30 #cO_XFSfZB $en ±
 
 bıekıe @uakci 2020-01-22 #-1j2URsUC $en -1
 [t]predicate: ▯ thanks ▯ in advance for ▯; ▯ thanks ▯ for that they are going to satisfy property ▯.
-  evie (2026-07-12): is 'they' .i or .j?
 
 bıeleaq @uakci 2020-05-19 #qRYg26urY $en ±
 [t]predicate: [g]‘come right after’; ▯ comes right after ▯; ▯ starts exactly when ▯ ends.
@@ -9836,9 +9835,10 @@ cukı [(c) (d) hó sA] @fagri 2019-01-12 #cgIFr2g5d $en +1
   fagri (2019-01-12): A priori
   jiqci (2025-05-19): antonym: **joqsuꝡe**
 
-cula @uakci 2022-05-12 #1cVk2OTVn $en ±
+cula @uakci 2022-05-12 #1cVk2OTVn $en -1
 [t]predicate: [g]‘image’; ▯ is an image/emblem/symbol/sign/emoticon/emoji/pictogram/ideogram representing the concept of the state/event/property/relation ▯.
   uakci (2022-05-12): = **lảı củaq X**
+  evie (2026-12-09): -1 polymorphic object
 
 cumılaı @jiqci 2023-05-01 #F-gt939Xu $en ±
 [t]predicate: [g]‘cytidine’; ▯ is cytidine.
@@ -16123,6 +16123,7 @@ detuasaı @Laqme 2021-10-18 #1pe_c4YhP $en ±
 
 deu [(c 2xi) (d d) tá sF] @Laqme 2023-03-16 #UN-5lxJ0u $en ±
 [t]predicate: [g]‘allowed’; ▯ is allowed to be ▯-ed.
+  evie (2026-12-09): how is this different from **kıu**?
 
 déum @Laqme 2024-04-24 #b2lYb2glb $en +3
 [t]focus particle: [g]‘a.whole’; a whole… / as many as… / go as far as to…
@@ -16247,7 +16248,7 @@ dıaıko [(c c) (d) tá sF] @official 2026-12-05 #Xmf_NDDaJkh $en ± %⚠,ordina
 dıaıko @jiqci 2023-07-31 #-cgif_UvSb $pl ± %⚠,ordinality
 [t]predicate: ▯ jest siódmy spośród ▯.
 
-dıaıpeoq @Machy 2021-10-25 #e2FTffdY1 $en ±
+dıaıpeoq @Machy 2021-10-25 #e2FTffdY1 $en -1
 [t]predicate: [g]‘nitrogen’; ▯ is nitrogen.
 
 dıaja @evie 2024-11-04 #bfMuX8TcH $en ±
@@ -18978,7 +18979,7 @@ eıtoa @Laqme 2024-10-08 #qWo1gxoeO $en ±
   Laqme (2024-10-08): this can range from everyday real-life things like "**jeba** connotes the speaker is masculine" to more fictional things like "**téqna** connotes the speaker is ancient"
   Laqme (2024-10-08): see https://en.wikipedia.org/wiki/Yakuwarigo
 
-eıtua @seaqtaq 2023-04-02 #8FKFsow46 $en -1
+eıtua [(c c 1j) (d d d) hó sA] @seaqtaq 2023-04-02 #8FKFsow46 $en -1
 [t]predicate: [g]‘appoint’; ▯ appoints ▯ as ▯(property)
 
 eja @uakci 2024-04-24 #phlGH3hM4 $en -1
@@ -20255,7 +20256,7 @@ Faraqsezu [(c) (d) hóq sI] @Laqme 2023-09-12 #xf2JtHaA9 $en ±
 Faraqsezufuaı [(c) (d) hóq sF] @jiqci 2023-02-03 #cx62IeMC_ $en ±
 [t]predicate: [g]‘Académie Française’; ▯ is the Académie Française.
 
-fareı @robintown 2023-01-13 #93TUnjVm1 $en ±
+fareı [(c c) (d d) tá sF] @robintown 2023-01-13 #93TUnjVm1 $en ±
 [t]predicate: [g]‘encircle’; ▯ encircles/revolves around ▯.
 
 fareqhaı @el 2022-07-26 #n3TppcjYy $en ±
@@ -26953,7 +26954,7 @@ guheı @Laqme 2022-10-15 #cq9tVcl9c $en ± %cardinality
 guheıbıa @uakci 2021-08-19 #5e_YVrd19 $en ±
 [t]predicate: [g]‘has coronavirus’; ▯ is sick with the 2020 disease (coronavirus).
 
-guheıcıpeoq @Machy 2021-10-25 #9VUW9Lmaf $en ±
+guheıcıpeoq @Machy 2021-10-25 #9VUW9Lmaf $en -1
 [t]predicate: [g]‘iron’; ▯ is iron.
 
 guheıheıgutoq @jiqci 2023-12-06 #-Bj6hHSUq $en ±
@@ -27481,13 +27482,13 @@ gupeaı @Laqme 2023-11-08 #rkERkUqA8 $en ±
 gupeıchua @jiqci 2025-10-02 #YkUsmdb8e $en ±
 [t]predicate: ▯ is a binomial.
 
-gupeoq @Machy 2021-10-25 #ozEwAZ6H5 $en ±
+gupeoq @Machy 2021-10-25 #ozEwAZ6H5 $en -1
 [t]predicate: [g]‘helium’; ▯ is helium.
 
-gupeoqchu @Snow 2023-05-23 #dJLUAdrBR $en ±
+gupeoqchu @Snow 2023-05-23 #dJLUAdrBR $en -1
 [t]predicate: [g]‘helium nucleus’; ▯ is a helium nucleus; ▯ is an alpha particle.
 
-gupeoqchuzıapoaq @Snow 2023-05-23 #b4PnDqny3 $en ±
+gupeoqchuzıapoaq @Snow 2023-05-23 #b4PnDqny3 $en -1
 [t]predicate: [g]‘undergo alpha decay’; ▯ undergoes alpha decay.
 
 gupoaı @uakci 2020-03-05 #wefpaf2Si $en ±
@@ -33760,8 +33761,9 @@ Iqlaqtoaq @Ilmen 2020-03-19 #t15pd_aLQ $en ± %language,natlang
 ıqtoa @Laqme 2022-08-14 #LGlO_S4Xv $en ±
 [t]predicate: [g]‘intransitive verb’; ▯ is an intransitive verb.
 
-ıqtu @seaqtaq 2025-04-05 #nLwNGJB5u $en ±
+ıqtu [(1x) (d) hóq sP] @seaqtaq 2025-04-05 #nLwNGJB5u $en ±
 [t]predicate: [g]‘everything’; Everything has property ▯.
+  evie (2026-12-09): frame: 1x
 
 ıqzeu @evie 2024-11-08 #MSb_pEUDY $en ±
 [t]predicate: [g]‘intonation suggests’; ▯'s intonation suggests they satisfy property ▯ (emotion etc)
@@ -35627,9 +35629,6 @@ jeoruaq @fagri 2018-12-02 #J1Iw-2zd2 $en ±
 
 ⚠ jeosua @uakci 2020-01-20 #wWj7XQes4 $en -1
 [t]predicate: If ▯ is true must be known in order to be able to determine if ▯ is true; ▯'s verity has ▯'s verity dependent on it; ▯ must be known to satisfy property ▯ or not if one wants to know if or if not they also satisfy property ▯.
-
-jeotıao @Ilmen 2019-02-07 #lJcKM8au9 $en -1
-[t]predicate: ▯ is suitable for satisfying property ▯.
 
 jeotoa @Laqme 2021-09-28 #-uJf7SyEK $en ±
 [t]predicate: [g]‘verb’; ▯ is a verb / predicate word.
@@ -43929,11 +43928,6 @@ koela @Laqme 2023-12-28 #zt0D0wUxe $en ±
 koelao @fagri 2019-01-09 #XuQUl2kwL $en ±
 [t]predicate: [g]‘wait their turn’; ▯ waits their turn to do ▯
 
-koelao @Ilmen 2019-02-07 #XZ2LOjTbF $en -1
-[t]predicate: ▯ hesitates between ▯ for satisfying property ▯.
-  Ilmen (2019-02-07): ≈ moılāo.
-  Ilmen (2019-02-07): = koemōı.
-
 koeleı @Laqme 2024-06-25 #D-0piPl2E $en ±
 [t]predicate: [g]‘specific’; ▯ is a specific / select thing satisfying property ▯.
 
@@ -43971,10 +43965,6 @@ koemoı [(c c 1j) (d n d) hó sI] @Ilmen 2019-09-18 #QUdp3Offb $en +1
 koemoı @uakci 2022-06-24 #wX8i5XPDe $en ±
 [t]predicate: [g]‘hesitate’; ▯ hesitates between the possible choices for the answer to indirect question ▯.
   uakci (2022-06-24): = @Ilmen’s **koemoı** + @el’s **koe** #K2KJy_vKA
-
-koemoı @Ilmen 2019-02-07 #DhADjtpqW $en -1
-[t]predicate: ▯ hesitates between ▯ for satisfying property ▯.
-  Ilmen (2019-02-07): = koelāo #XZ2LOjTbF; ≈ moılāo.
 
 koemu @fagri 2019-01-10 #i3bntn6eb $en ±
 [t]predicate: [g]‘turn to’; It is ▯'s turn to do ▯
@@ -63334,7 +63324,7 @@ nhoezaq @seaqtaq 2024-10-03 #G-lGpkFxt $en ±
 [t]predicate: [g]‘appear against’; ▯ appears against the backdrop of ▯; ▯ comes onto the scene of ▯
 
 nhoha @seaqtaq 2024-08-22 #xSiVlRduz $en ±
-[t]predicate: [g]‘uncertain aloud’; ▯ is uncertain of whether or not they just said something aloud or said it to themselves in their head
+[t]predicate: ▯ is uncertain of whether or not they just said something aloud or said it to themselves in their head
   seaqtaq (2024-08-22): Zakaı word
 
 nhoho @uakci 2022-10-21 #QalcNtAyW $en ±
@@ -64349,7 +64339,7 @@ paı @Laqme 2025-04-03 #X82yF3-Uo $jbo ± %⚠
 paı @uakci 2019-01-27 #oDcCS_etM $toa -1 %⚠
 mıu gı dóshı dógu, na ru cho dóshı gâq dógu dóshı, na na ru (le) shao dóshı fôagı dógu da.
 
-paıcuao @uakci 2021-10-13 #9dFWsnSzS $en ±
+paıcuao [(c c) (d d) hó sI] @uakci 2021-10-13 #9dFWsnSzS $en ±
 [t]predicate: [g]‘at odds’; ▯ and ▯ are at odds with each other.
 
 paıchua @uakci 2019-07-11 #ouehSAwFm $en +1
@@ -65359,7 +65349,7 @@ peonua @Laqme 2022-01-11 #BZoY7SWFK $en ±
 peopaq @akesi 2020-01-31 #n_d2TGGvL $en ±
 [t]predicate: [g]‘hole’; ▯ is a hole through ▯
 
-peoq @Machy 2021-10-25 #CSdcK50K5 $en ±
+peoq @Machy 2021-10-25 #CSdcK50K5 $en +1
 [t]predicate: [g]‘chemical element’; ▯ is a chemical element.
   Machy (2021-10-25): naming scheme: #-peoq
   Machy (2021-10-25): **shıpeoq** — ▯ is hydrogen
@@ -65369,7 +65359,7 @@ peoq @uakci 2021-11-09 #nlB8p4tTD $en ±
   uakci (2021-11-09): **peoq shỉ** – H, etc.
   Machy (2021-11-18): +1, it's a good scheme
 
-peoqnhuo @jiqci 2024-10-19 #ZWmtqzS63 $en ±
+peoqnhuo @jiqci 2024-10-19 #ZWmtqzS63 $en +1
 [t]predicate: ▯ is a periodic table.
 
 peosaı @jiqci 2023-05-10 #2WAJJa4xI $en +1
@@ -71047,7 +71037,7 @@ rıunua @robintown 2023-12-30 #jSd89N2Hs $en ±
 rıunuachuaq @jiqci 2025-04-01 #azcUfg4Gs $en ±
 [t]predicate: ▯ is irredentism.
 
-rıurıutua @robintown 2023-07-07 #au-J2KwoC $en ±
+rıurıutua [(c c 1j) (d d d) hó sA] @robintown 2023-07-07 #au-J2KwoC $en ±
 [t]predicate: [g]‘redo’; ▯ restores ▯ to satisfy property ▯ (a state which it has previously reverted from).
   robintown (2023-07-07): the definition is weird because this is intended to be computing jargon
 
@@ -71057,7 +71047,7 @@ rıusıaıbıu @uakci 2020-03-07 #LrF2omhPK $en ±
 rıusıbı [(c) (d) máq sI] @jiqci 2023-03-12 #xX7oHVIQO $en ±
 [t]predicate: [g]‘vein’; ▯ is a vein.
 
-rıusoı @uakci 2019-04-05 #6h93010io $en -1
+rıusoı [(c c 2ij) (d d d) hó sA] @uakci 2019-04-05 #6h93010io $en -1
 [t]predicate: [g]‘take revenge’; ▯ revenges on ▯ by doing ▯.
 
 rıusha @robintown 2024-08-29 #THaYPmQDO $en ±
@@ -73768,7 +73758,7 @@ saqmotao @fagri 2023-01-21 #pk16cWj7- $en ±
 saqpaq @Laqme 2019-03-04 #hzuxai7N8 $en ±
 [t]predicate: [g]‘one third’; ▯ is one third (of something).
 
-saqpeoq @Machy 2021-10-25 #zyOajOdwT $en ±
+saqpeoq @Machy 2021-10-25 #zyOajOdwT $en -1
 [t]predicate: [g]‘lithium’; ▯ is lithium.
 
 saqreobo [(c) (d) máq sI] @seaqtaq 2025-05-05 #mFkRblNnV $en ±
@@ -75714,7 +75704,7 @@ sím @Laqme 2024-08-20 #gfUrurhWK $en ±
 [t]pseudo natural number: [g]‘few’; "(only) few", "not many"
 
 sımdeu @Laqme 2023-03-16 #UyVf1tlV1 $en ±
-[t]predicate: [g]‘private few’; ▯ is private: it may be ▯-ed by only a few parties.
+[t]predicate: [g]‘private to few’; ▯ is private: it may be ▯-ed by only a few parties.
 
 sımeqse @salarua 2022-12-13 #PoN5P5tXj $en ±
 [t]predicate: [g]‘siemens’; ▯ is a siemens
@@ -78185,7 +78175,7 @@ suıjuoq @uakci 2022-05-17 #m3ncyihVQ $en ±
 suıkıaosıubıa @Hydro 2021-09-06 #VtyU9_W06 $en ±
 [t]predicate: [g]‘hypothyroidism’; ▯ suffers from hypothyroidism.
 
-suıkoe @uakci 2023-12-28 #9FHUom3T8 $en ±
+suıkoe @uakci 2023-12-28 #9FHUom3T8 $en -1
 [t]predicate: [g]‘cede’; ▯ cedes/yields by choosing ▯.
 
 suıla @seaqtaq 2024-11-16 #NByn-t-uI $en ±
@@ -80245,7 +80235,7 @@ shıchuoı @Ilmen 2019-09-17 #mzehzhGi4cs $en ±
 [t]predicate: [g]‘thread’; ▯ is a thread/strand/filament (simple, not several strands twisted together).
 
 shıdeu @Laqme 2023-03-16 #0H9ykfcka $en ±
-[t]predicate: [g]‘private one’; ▯ is private: it may be ▯-ed by only one party.
+[t]predicate: [g]‘private to one’; ▯ is private: it may be ▯-ed by only one party.
 
 shıdı @uakci 2023-11-12 #ELd975aqG $en -1
 [t]interjection: [g]‘welcome’; said by one who’s already present to one who’s entering
@@ -100094,10 +100084,6 @@ boe(sıu)guaq @seaqtaq 2019-01-31 #i9v-Ha7kG $en ±
 ⚠ cıry @Amo 2022-01-25 #e8NIHkkS5 $en ±
 [t]predicate: [g]‘chain’; ▯ is a chain.
   Amo (2022-01-25): Fork of #duGnf-7cc.
-
-⚠ cırypeoq @Amo 2022-01-25 #zMDIqnmN_ $en -1
-[t]predicate: ▯ is carbon.
-  Amo (2022-01-25): Fork of #US8UUFp6b.
 
 ⚠ cıy @uakci 2022-03-10 #kntDuIyLD $en ±
 [t]predicate: [g]‘without’; ▯ happens without ▯ happening.
