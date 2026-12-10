@@ -1999,7 +1999,7 @@ bá @Laqme 2023-12-19 #w7LYmHGrf $en +1
   Laqme (2023-12-19): **Tao áma hí raı bá?** = What shall we do?
 
 bä @seaqtaq 2024-10-22 #-pzYxLJo9 $en +2
-[g]‘OPT.CNTF’; hortative/counterfactual optative illocution: "If only..."/"Were that..."
+[t]illocution: [g]‘OPT.CNTF’; hortative/counterfactual optative illocution: "If only..."/"Were that..."
 
 bâ @Laqme 2021-10-11 #09NgrvVd3 $en +4
 [t]illocution: [g]‘[imperative]’; imperative illocution
@@ -2648,7 +2648,7 @@ baratagua [(c) (n) máq sI] @Machy 2022-04-15 #KIXzqchWB $en ±
 Baratanaomı @jiqci 2024-10-24 #YgPM94g_d $en ±
 [t]predicate: ▯ is the Indian Ocean.
 
-Barazıu @tcima 2026-10-14 #nEvSDWeCN $en +2
+Barazıu [(c) (d) tá sF] @tcima 2026-10-14 #nEvSDWeCN $en +2
 [t]predicate: [g]‘Brazilian’; ▯ is Brazilian, pertains to Brazil.
   tcima (2026-10-14): fork of official Barajıu since it doesn’t make sense to loan the /z/ as -j- if we have -z-. see also Benesuela ‘Venezuelan’ for official Benejuela
 
@@ -9204,8 +9204,8 @@ cu- @salarua 2022-12-07 #NXy24X4Ha $en ±
 [t]prefix: [g]‘pejorative’; pejorative
   salarua (2022-12-07): examples: rude person → jackass; billionaire → fat cat; motel → flea trap
 
-cu @Laqme 2025-03-02 #NSPwLIb2q $en +2
-[t]predicate: ▯ happens with recipient ▯.
+cu [(c c) (d d) hóq sE] @Laqme 2025-03-02 #NSPwLIb2q $en +2
+[t]predicate: [g]‘with.recipient’; ▯ happens with recipient ▯.
   Laqme (2025-03-02): ▯ is an event whose PATIENT arrives at belonging to ▯.
   Laqme (2025-03-02): = **dona** I think, but I just want it to be short and not have **do** in it
 
@@ -9712,7 +9712,7 @@ cueq @uakci 2019-06-19 #ZCC_YwhKJ $en +1
 [t]predicate: [g]‘public’; ▯ is public.
   uakci (2019-06-19): = <giq shui>
 
-cueqcheaq @uakci 2023-09-14 #23i9xBMce $en ±
+cueqcheaq [(c) (d) máq sI] @uakci 2023-09-14 #23i9xBMce $en ±
 [t]predicate: [g]‘public-use’; ▯ is public-use/free-for-all.
 
 cueqdeoq @Laqme 2024-10-19 #XhMTZuABz $en ±
@@ -10666,7 +10666,7 @@ cheaq @jiqci 2023-07-31 #q5ecsyf7ra $pl ±
 cheaq @uakci 2022-02-11 #jc7WCPpmn $toa -1
 ja cheaq ja mu cheaq bı chı mú hê bû juoq sı mú bâq ma gıcha cua chéaq
 
-cheaqchı @uakci 2021-11-06 #N7dUOE4oU $en ±
+cheaqchı [(c 0) (d d) hó sI] @uakci 2021-11-06 #N7dUOE4oU $en ±
 [t]predicate: [g]‘trust’; ▯ trusts that ▯ is the case.
 
 cheaqchıa @uakci 2021-11-06 #Sc0HzBAwR $en ±
@@ -10678,10 +10678,10 @@ cheaqdoe [(c 1i) (d d) tá sF] @Laqme 2023-12-30 #iNJjtMYGB $en +1
 cheaqdua @Laqme 2024-12-10 #gUlDzHTro $en ±
 [t]predicate: [g]‘have faith’; ▯ has faith in / knows they can rely on / trusts that ▯ is the case.
 
-cheaqgı @Ilmen 2018-09-26 #RdT14OD97 $en ±
+cheaqgı [(c) (d) hó sI] @Ilmen 2018-09-26 #RdT14OD97 $en ±
 [t]predicate: [g]‘trustworty’; ▯ is trustworty/reliable.
 
-cheaqhuı @Laqme 2024-04-29 #LB2RuuE55 $en ±
+cheaqhuı [(c) (d) hó sI] @Laqme 2024-04-29 #LB2RuuE55 $en ±
 [t]predicate: [g]‘untrustworthy’; ▯ is untrustworthy / unreliable.
 
 cheaqja [(c c 1j) (d d d) tá sI] @Laqme 2023-12-30 #llaYdi2lG $en ±
@@ -45344,7 +45344,7 @@ kuka @malu 2026-10-19 #9zd1LQzhY $en ±
 kukaseao @malu 2026-10-19 #yLp7DC1mm $en ±
 [t]predicate: ▯ is cocaine.
 
-kukı @Machy 2022-04-23 #-EMvUFUVh $en ±
+kukı @Machy 2022-04-23 #-EMvUFUVh $en +1
 [t]predicate: [g]‘cookie’; ▯ is a cookie.
 
 kuku @Ilmen 2018-10-20 #q1kCcALD5 $en ± %lifeform,animal,vertebrate,bird
@@ -61392,7 +61392,7 @@ nuaıcıa @jiqci 2023-09-05 #iDSdPlrjU $en ±
 nuaıcokı @Machy 2022-04-15 #kRJ_cXhRS $en ±
 [t]predicate: [g]‘financial system’; ▯ is a financial system.
 
-nuaıcheaq @Laqme 2023-08-15 #FbOWxv6bZ $en ±
+nuaıcheaq [(c c) (d d) hó sI] @Laqme 2023-08-15 #FbOWxv6bZ $en ±
 [t]predicate: [g]‘credit’; ▯ has financial credit at institution ▯.
 
 nuaıchıa @uakci 2023-09-05 #ndmdvdh5v $en ±
@@ -62261,7 +62261,7 @@ numpe @takoda 2024-11-06 #ss5B-u7nR $en ±
   takoda (2024-11-06): From Ancient Greek νῠ́μφη
 
 nunu @uakci 2022-02-28 #LQUKwCmXb $en +3
-[g]‘there there’; ‘there, there’; ‘it’s okay’
+[t]interjection: [g]‘there.there’; ‘there, there’; ‘it’s okay’
 
 nunu @fagri 2019-01-01 #T1b7H-qGC $en -1
 [t]predicate: ▯ expresses sympathy for ▯ ; ▯ uunmo ▯ (lojban)
@@ -63145,7 +63145,7 @@ nhenhe @el 2022-10-20 #UJoSc2dPD $en +1
   el (2022-10-20): when you get halfway through the sentence and you realize you don't need to finish it for the other person to get the point you're trying to say; also if you're just reiterating something you know they already know
 
 nheo @el 2022-03-17 #Dwdy3OZGm $en +4
-[g]‘yeah’; in DA; utterance not meant to assert the claim itself, but that the claim is already known/believed/conjectured/etc to be true, and that the speaker agrees that that's the case
+[t]illocution: [g]‘yeah’; in DA; utterance not meant to assert the claim itself, but that the claim is already known/believed/conjectured/etc to be true, and that the speaker agrees that that's the case
   el (2022-03-17): imaginary etymology: nho + jeo
   el (2022-03-17): votes battle with #4HtcKO5vc
   el (2022-07-05): this one's won out
@@ -63332,7 +63332,7 @@ nhoho @uakci 2022-10-21 #QalcNtAyW $en ±
   uakci (2022-10-21): **nho** **nheo**
 
 nhohoho @el 2022-09-12 #yKvVnoBuZ $en +3
-[g]‘yesss’; [evilly] "Yessssss"
+[t]interjection: [g]‘yesss’; [evilly] "Yessssss"
   evie (2024-06-03): beautiful
 
 nhóı @lassc 2025-03-20 #pVwlKqBSf $en ±
@@ -68648,7 +68648,7 @@ Rahına @countries 2026-12-05 #N1n1yv70S2n $en ±
 Rahınagua @countries 2026-12-05 #PYkjNFYjL2u $en ±
 ▯ is the country Ukraine.
 
-raı @robintown 2023-10-09 #_MOVq5dvu $en +2 %logic
+raı [(c) (d) ráı sF] @robintown 2023-10-09 #_MOVq5dvu $en +2 %logic
 [t]predicate: [g]‘thing’; There is ▯; ▯ is a thing.
   Dembim (2026-03-30): pronominal_class: ráı
 
@@ -71380,7 +71380,7 @@ roehuı @Laqme 2022-07-01 #14l-YRxBG $en ±
 roeluoq @uakci 2023-04-25 #nelHDJkiV $en +1
 [t]predicate: [g]‘balanced with’; ▯ is homeostatically balanced with ▯.
 
-roem @seaqtaq 2024-09-30 #mKXdRVQNx $en +2
+roem [(c 1i) (d d) tá sF] @seaqtaq 2024-09-30 #mKXdRVQNx $en +2
 [t]predicate: [g]‘partial’; ▯ is partial/incomplete in aspect ▯.
   evie (2026-11-03): ▯ partially satisfies property ▯
   evie (2026-11-03): see also **paq-**
@@ -74370,7 +74370,7 @@ seofeu @salarua 2023-01-10 #UQym_ncK3 $en ±
 seofu @jiqci 2026-08-14 #mUxkqFnsX $en ±
 [t]predicate: ▯ is a stepchild of ▯.
 
-seom @Laqme 2024-08-26 #apQ8fq_AT $en ±
+seom @Laqme 2024-08-26 #apQ8fq_AT $en +1
 [t]predicate: ▯ does gymnastics/athletics/calisthenics/exercise.
 
 seomche @Laqme 2024-08-26 #NBqAod0iW $en ±
@@ -89733,7 +89733,7 @@ zaocoqmeo @TheAndSys 2024-05-29 #qpiEk46IQ $en ±
 zaocuao @seaqtaq 2024-07-23 #CUzBoeCmx $en ±
 [t]predicate: ▯ is unknowable/ineffable/beyond human comprehension
 
-zaocheaq @Laqme 2024-07-06 #Xe4Nj_H0B $en ±
+zaocheaq [(c c) (d d) tá sF] @Laqme 2024-07-06 #Xe4Nj_H0B $en ±
 [t]predicate: [g]‘familiar’; ▯ is familiar to ▯.
 
 zaofaı @uakci 2022-06-21 #LKYurw-hB $en ±
@@ -92713,7 +92713,7 @@ cheo butımeo @Laqme 2018-12-08 #Ff2pPJzQG $en ±
 [t]predicate: [g]‘miss each other’; ▯ miss each other's company.
   Dembim (2026-04-08): <butımeo> doesn't have a standalone entry
 
-cheo cheaq @Laqme 2018-12-08 #NwOvNcQtD $en ±
+cheo cheaq [(c) (d) hó sI] @Laqme 2018-12-08 #NwOvNcQtD $en ±
 [t]predicate: [g]‘trust each other’; ▯ trust each other.
 
 cheo cho @uakci 2021-08-15 #N0tjNwSBa $en ±
@@ -98481,7 +98481,7 @@ Sı jí, tïo roe náqdeo da. @examples 2026-12-07 #uc5JudhfGrI $en ±
 I’m thinking about how well the boy is.
 
 sîna sá nao luq @salarua 2024-09-26 #lMLj80kWI $en +2
-[t]idiom: ‘from still waters’, used to express the unexpectedness of an event
+[t]idiom: [g]‘from.still.waters’; used to express the unexpectedness of an event
   salarua (2024-09-26): equivalent to English "out of the blue"
 
 Sı ní req, tïo noılıe réq da. @examples 2026-12-07 #m39l6X6ku3n $en ±
