@@ -102,14 +102,14 @@ frame:
                1.28    11 _KNOWN_DISTRIBUTION_nnd
                1.26    44 doing
                1.22    19 _TAG_amount
-               1.22     3 _BOUND_BEFORE_ANYDIST_suitable
                1.22     3 suitable
+               1.22     3 _BOUND_BEFORE_ANYDIST_suitable
                1.21    37 way
   2ii          2.47    22 _RAKU_LAST_taq
                2.47    12 itself
                1.32     1 _BOUND_AFTER_BI_with_itself
-               1.32     1 _RAKU_LAST2_shı_taq
                1.32     1 _GLOSS_itself
+               1.32     1 _RAKU_LAST2_shı_taq
                1.32     7 _GLOSS_each
                1.32    31 each
                1.29     2 _BOUND_AFTER_2_itself
@@ -141,8 +141,8 @@ frame:
                1.31    45 _BOUND_BEFORE_ANYDIST_relation
                1.21    10 _BOUND_BEFORE_ANYDIST_be
                1.08   115 it
-               1.04     5 _BOUND_AFTER_1_ed
                1.04     5 _BOUND_AFTER_ANYDIST_ed
+               1.04     5 _BOUND_AFTER_1_ed
                1.04     7 ed
                1.03     3 _GLOSS_able
   2xx          1.72    31 _BOUND_BEFORE_BI_in_property
@@ -176,12 +176,12 @@ frame:
                1.39    70 _KNOWN_SUBJECT_sE
                1.19    37 it
                1.19    15 good
+               1.10     1 _GLOSS_slow
                1.10     1 _BOUND_AFTER_ANYDIST_slow
-               1.10     1 _BOUND_AFTER_BI_is_slow
   1x           2.65    16 property
                2.01   109 _KNOWN_SUBJECT_sP
-               1.96     5 _BOUND_BEFORE_ANYDIST_property
                1.96     5 _BOUND_BEFORE_1_property
+               1.96     5 _BOUND_BEFORE_ANYDIST_property
                1.20     1 _RAKU_LAST2_ıq_ma
                1.20     3 _C3_ıqm
                1.20     5 _RAKU_LAST_ma
@@ -189,8 +189,8 @@ frame:
                1.18    61 _C2_qm
                1.12   190 _C2_lı
   c            0.55  4165 _KNOWN_SUBJECT_sI
-               0.29  5206 _BIAS
                0.29  5206 _ARITY_1
+               0.29  5206 _BIAS
                0.29   708 _KNOWN_SUBJECT_sF
                0.28  1060 _KNOWN_PRONOUN_hó
                0.21  5206 ▯
@@ -257,8 +257,8 @@ frame:
                1.04   268 _KNOWN_SUBJECT_sF
                1.04    54 be
                0.90     9 _BOUND_BEFORE_ANYDIST_be
-               0.88     5 _BOUND_AFTER_ANYDIST_ed
                0.88     5 _BOUND_AFTER_1_ed
+               0.88     5 _BOUND_AFTER_ANYDIST_ed
                0.88     6 ed
                0.87     3 _GLOSS_able
   2xx          1.38    29 relation
@@ -292,8 +292,8 @@ frame:
                0.69    15 _BOUND_AFTER_2_the
                0.67    10 _BOUND_BEFORE_1_that
                0.64    32 that
-               0.59     2 _RAKU_FIRST_dua
                0.59     2 _C3_dua
+               0.59     2 _RAKU_FIRST_dua
   1i           1.43   137 property
                0.86   129 _BOUND_BEFORE_ANYDIST_property
                0.81    52 _C2_aq
@@ -305,8 +305,8 @@ frame:
                0.61    12 _C3_tao
                0.58     7 _C2_es
   1j           0.61     6 _BOUND_BEFORE_BI_to_do
-               0.59     7 _BOUND_BEFORE_1_do
                0.59     7 _BOUND_BEFORE_ANYDIST_do
+               0.59     7 _BOUND_BEFORE_1_do
                0.56   144 _KNOWN_SUBJECT_sA
                0.55   137 property
                0.54   127 _BOUND_BEFORE_1_property
@@ -324,8 +324,8 @@ frame:
                0.68    11 _KNOWN_DISTRIBUTION_nnd
                0.60   129 _BOUND_BEFORE_ANYDIST_property
                0.54     6 or
-  2ij          1.42    18 _BOUND_BEFORE_1_relation
-               1.42    18 _BOUND_BEFORE_ANYDIST_relation
+  2ij          1.42    18 _BOUND_BEFORE_ANYDIST_relation
+               1.42    18 _BOUND_BEFORE_1_relation
                1.35    20 relation
                0.68     6 _C2_ot
                0.68   105 to
@@ -374,7 +374,7 @@ distribution:
                1.93    15 _BOUND_AFTER_1_plural
                1.86    33 _BOUND_AFTER_ANYDIST_number
                1.85    31 _BOUND_BEFORE_1_among
-               1.79     4 grammatical
+               1.79     4 _BOUND_AFTER_ANYDIST_grammatical
                1.79     4 _BOUND_AFTER_3_grammatical
 
 pronoun:
