@@ -31556,7 +31556,7 @@ hoqka [(c c) (d d) hóq sP] @uakci 2018-12-27 #p1qTvZ0GJ $en +2
   Dembim (2026-02-10): Pronominal_class: hoq
   Dembim (2026-02-10): Frame: c c
 
-hoqkeo @Ilmen 2019-04-22 #cXjap2Tu9 $en ±
+hoqkeo [(0) (d) hó sP] @Ilmen 2019-04-22 #cXjap2Tu9 $en ±
 [t]predicate: [g]‘however’; ▯ is however the case.
 
 Hoqkoq @jiqci 2023-01-01 #OcvCF_LXN $en ±
@@ -40963,6 +40963,7 @@ kaqga @jiqci 2023-07-31 #E_X5XI-y6Q $pl ±
 
 kaqgaı [(c 0) (d d) hó sI] @official 2026-12-05 #_-CYMnRWc_0 $en ±
 [t]predicate: [g]‘see’; ▯ sees ▯.
+  Ilmen (2026-12-11): sememe: feyafe
 
 kaqgaı @Laqme 2021-10-04 #8jrgjZS9J $ja ±
 [t]predicate: ▯は▯を見る
@@ -42023,6 +42024,7 @@ keo @el 2022-07-10 #utABlrtkH $tok -1
 
 kéo @official 2026-12-05 #iS3Mozddydx $en +1
 [t]conjunction: [g]‘but’; but, however
+  Ilmen (2026-12-11): sememe: buvune
 
 kéo @SuperSpaceNiM 2024-08-11 #s8VEABmMD $ru ±
 [t]союз: [g]‘но’; но, однако
@@ -42112,9 +42114,10 @@ keomao @Ilmen 2023-03-15 #LYUej8eN1 $en ±
 kéomao @Laqme 2024-07-15 #8LFj2wItU $en ±
 [t]conjunction: [g]‘but also’; 'but also'
 
-keona @Ilmen 2024-10-22 #_flJRjZQO $en ± %basic
+keona [(0) (d) hóq sP] @Ilmen 2024-10-22 #_flJRjZQO $en ± %basic
 [t]predicate: [g]‘contrary to expectation’; ▯ is the case contrarily to your probable expectation.
   Ilmen (2024-10-23): Same meaning as the polarity particle ⟪aımu⟫.
+  Ilmen (2026-12-11): sememe: cozire
 
 keopı @Laqme 2019-04-20 #54bOooxEb $en ±
 [t]predicate: [g]‘near copy’; ▯ is a quasi-copy of ▯, but it satisfies ▯ (unlike the original).
@@ -54540,6 +54543,7 @@ mochı @robintown 2023-08-23 #xxSc3BuIT $en ±
 
 moe [(c 1i) (d d) hó sI] @official 2026-12-05 #zJ9seprOEo $en ± %emotion
 [t]predicate: [g]‘feel’; ▯ experiences emotion ▯.
+  Ilmen (2026-12-11): sememe: hojiso
 
 moe @el 2022-07-10 #pah9eDdbH $tok ± %emotion
 [t]predicate: ▯ li pilin e ▯
@@ -54815,12 +54819,14 @@ mohıamohıabıa @Hydro 2021-08-19 #wxwanHk_4 $en ±
 moho @Ilmen 2022-02-15 #CMa--GYOH $en -1
 [t]illocution: humorous, non-serious question.
 
-moı @kazoo 2025-05-03 #JH8I-TeOn $en +1 %cognition
+moı [(c 0) (d d) hó sI] @kazoo 2025-05-03 #JH8I-TeOn $en +1 %cognition
 [t]predicate: [g]‘think’; ▯ thinks thought ▯.
   kazoo (2025-05-03): forked from @official, binary only
+  Ilmen (2026-12-11): officialized: yes
 
 moı [(c 0) (d d) hó sA] @official 2026-12-05 #511782KCO1 $en ± %cognition
 [t]predicate: [g]‘think’; ▯ thinks thought ▯.
+  Ilmen (2026-12-11): sememe: ralama
 
 moı @el 2022-07-10 #EthoiUDy5 $tok ± %cognition
 [t]predicate: ▯ li toki e ▯ lon lawa ona
