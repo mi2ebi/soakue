@@ -844,7 +844,7 @@ amgı [(c) (d) tá sI] @salarua 2024-01-03 #3e5pgEz0L $en +1
   salarua (2024-01-03): *not* chewy — this is for foods that take minimal effort to chew and swallow. bread rolls, particularly tender meat, soft-serve ice cream, etc.
   salarua (2024-01-03): something that's very easy to take a big bite out of
 
-amını [(c) (d) hó sI] @salarua 2023-05-31 #Tzb5oSw6K $en +2
+amını [(c) (d) hó sI] @salarua 2023-05-31 #Tzb5oSw6K $en +1
 [t]predicate: [g]‘darling’; ▯ is a darling/sweetheart/sweetie/honey (term of endearment used by people close to one another)
 
 amıq @jiqci 2023-11-26 #FHt7bTP8q $en ±
@@ -12153,6 +12153,9 @@ chıpıeq @jiqci 2024-03-08 #Qo1rSU2PO $en ±
 [t]predicate: [g]‘mandrel’; ▯ is a mandrel/arbor.
   jiqci (2024-03-08): from Polish trzpień
 
+chıqchıla @malu 2026-12-13 #r0zXRxShx $en ±
+▯ is a chinchilla.
+
 chıqchıq @uakci 2021-09-03 #BKlh6LIwQ $en ±
 [t]predicate: [g]‘kiss’; ▯ kisses, smooches, sucks on, pets with kisses ▯.
 
@@ -19335,6 +19338,12 @@ eqbu @lassc 2025-03-23 #zLFnBq9TS $en ±
 eqchı [(c c 1j) (d d d) hó sI] @uakci 2023-05-15 #axigcxVmn $en ±
 [t]predicate: [g]‘regard as’; ▯ perceives ▯ as the kind of thing that satisfies property ▯; ▯ mentally classifies or registers ▯ as something of kind ▯ (property).
 
+eqfaı @seaqtaq 2026-12-13 #S_fFVXi97 $en ±
+▯ (kind) has many instances; There are plenty ▯ (kind) which exist
+
+eqfaılom @seaqtaq 2026-12-13 #1xfg1VQfq $en ±
+▯ (kind) is prosperous / thriving / flourishing; ▯ (kind) is in quite little danger at all of going extinct for the forseeable future, given at least that it is rich in population
+
 eqga [(c) (d) hó sI] @jiqci 2024-03-20 #1LiPCYg8p $en ±
 [t]predicate: [g]‘hag’; ▯ is a hag.
 
@@ -19347,11 +19356,25 @@ eqjuna @seaqtaq 2024-11-05 #Z8PXqexMV $en ±
 eqkabuleta [(c) (d) hóq sI] @Dembim 2026-07-27 #75Bu0e-OS $en ±
 [t]predicate: [g]‘technobabble’; ▯ is technobabble, nonsense used to give an impression of technical depth and/or sophistication.
 
+eqkına @seaqtaq 2026-12-13 #fcRBmmLXi $en ±
+▯ (kind) is endangered (as of a species);  ▯ (kind) is in danger of going extinct for whatever reason
+  seaqtaq (2026-12-13): Unlike *eqleıkına*, this word doesn't imply that the population itself of a kind is a sign that it is in danger; instead, perhaps an imminent ecological upset, natural disaster or something of the like is a potential culprit to be
+
 eqkoe [(c c) (d d) hó sA] @Laqme 2025-04-01 #3bi863cX9 $en +1
 [t]predicate: [g]‘choose’; ▯ chooses / selects ▯.
 
 eqkuq @el 2022-07-10 #9jD4Wmter $en ±
 [t]predicate: [g]‘letter Q’; ▯ is the letter Q
+
+eqleı @seaqtaq 2026-12-13 #dwVy-d7xp $en ±
+▯ (kind) has few instances; there are few ▯ (kind) which exist
+
+eqleıkına @seaqtaq 2026-12-13 #8sA7qfMWa $en ±
+▯ (kind) is endangered (as of a species);  ▯ (kind) is in danger of going extinct due to dwindling numbers
+
+eqlom @seaqtaq 2026-12-13 #Bh-C6x800 $en ±
+▯ (kind) is prosperous / thriving / flourishing; ▯ (kind) is in quite little danger at all of going extinct for the forseeable future for whatever reason(s)
+  seaqtaq (2026-12-13): Unlike *eqfaılom*, this word does not imply that the kind has a great population. Perhaps its niche is simply secured tightly in whatever biome or context in which its members are typically found, even if its actual population may be somewhat low
 
 eqruo @seaqtaq 2024-09-24 #dSn6mujYp $en ±
 [t]predicate: ▯ acts as if they are (a) ▯
@@ -22349,7 +22372,7 @@ furıtuım @tcima 2026-10-20 #UMa2DhgK1 $en ±
 furıtuoq @salarua 2022-12-17 #0XGehkFh2 $en ±
 [t]predicate: [g]‘pendulum’; ▯ is a pendulum
 
-furo @Laqme 2024-08-19 #R5DLmgOYK $en ±
+furo @Laqme 2024-08-19 #R5DLmgOYK $en +1
 [t]predicate: ▯ is a ferret.
 
 fuseo @jiqci 2026-08-14 #G0Lmx4xsC $en ±
@@ -40807,6 +40830,10 @@ kapacosoa @Machy 2022-05-13 #4aACcVBzu $en ±
 kapacha @robintown 2024-09-01 #W2Nh7SbE7 $en ±
 [t]predicate: ▯ is a captcha.
 
+kaparı @tcima 2026-12-13 #eHHhgWyCu $en ±
+▯ is a caper
+  tcima (2026-12-13): ← A.G. κάππαρις
+
 kapasa @Ilmen 2019-02-03 #aAQUeR2Jl $en ± %lifeform,plant
 [t]predicate: [g]‘cotton plant’; ▯ is a plant belonging to the Gossypium genus, from which cotton is harvested.
   Ilmen (2019-02-03): Sanskrit कर्पास/karpā́sa → Latin "gossypium".
@@ -50952,6 +50979,9 @@ luoraq @seaqtaq 2018-12-13 #mRDe1RNUU $en ±
 [t]predicate: [g]‘related’; ▯ is related to ▯
   seaqtaq (2018-12-13): Familial relation, and since the semantics of luo aren't really defined this term can describe languages, people or really any organism through some taxonomic blah blah blah blah blah 
 
+luoseaq @malu 2026-12-13 #OtOCIXcKc $en ±
+▯ inbreeds with ▯; ▯ has sex with consanguine relative ▯.
+
 luoshı @seaqtaq 2019-12-05 #8Nq9xFyQ4 $en ±
 [t]predicate: [g]‘family member’; ▯ is a family member/relative (of ▯)
 
@@ -57481,15 +57511,15 @@ nánı @robintown 2024-08-21 #9WxZGE8ys $en +2 %deixis,demonstrative
 [t]determiner: [g]‘that’; distal demonstrative
   Ilmen (2026-01-25): Etymology: Related to Thai ⟪นั่น⟫, ⟪nân⟫, distal demonstrative.
 
-nano @tcima 2026-10-17 #gUzsYb3GN $en ±
+nano @tcima 2026-10-17 #gUzsYb3GN $en +1
 [t]number: one billionth, nano-
   tcima (2026-10-17): also #zBNk24oY3. this is a more regular transcription.
 
-náno @nano 2024-10-10 #a7fl5oZcg $en +1
+náno @nano 2024-10-10 #a7fl5oZcg $en ±
 [t]pronoun: [g]‘nano’; nano's personal pronoun referring to it/itself
   nano (2024-10-10): ligature: ń
 
-nanopaı [(c) (d) hó sI] @Laqme 2024-08-19 #GuD9kWiow $en +1
+nanopaı [(c) (d) hó sI] @Laqme 2024-08-19 #GuD9kWiow $en ±
 [t]predicate: [g]‘ferret’; ▯ is a ferret.
 
 nanu @Laqme 2024-08-30 #diQQdLTUh $en ±
@@ -62908,7 +62938,7 @@ nhána @official 2026-12-05 #HzOhKt4VUvK $en ±
 nhanabo [(c) (d) tá sF] @official 2026-12-05 #eK0fiHYVuPB $en ±
 [t]predicate: [g]‘their’; ▯ is theirs (multiple 3rd persons').
 
-nhano @Laqme 2024-10-10 #zBNk24oY3 $en +2
+nhano @Laqme 2024-10-10 #zBNk24oY3 $en ±
 [t]number: [g]‘nano-’; one billionth, nano-
 
 nhanha @uakci 2023-10-31 #vLvQk1M9Q $en ±
@@ -74050,12 +74080,12 @@ seaodıu [(c) (d) hóq sI] @Laqme 2024-06-27 #JqW5JX9jS $en ±
 seapuagı @robintown 2024-10-04 #XQrBE-Tmr $en ±
 [t]predicate: ▯ is relaxing.
 
+seaq [(c c) (d d) hó sA] @official 2026-12-05 #C3SN58T2a_5 $en +1 %⚠,action
+[t]predicate: [g]‘have.sex’; ▯ has sex with ▯; ▯ has sexual intercourse with ▯.
+
 ⚠ seaq @oldofficial 2019-05-05 #KD9rrZ2gIh $en +1 %⚠,action
 [t]predicate: [g]‘have.sex’; ▯ has sex with ▯; ▯ has sexual intercourse with ▯.
   Machy (2020-07-04): imo this should refer to consensual human sex only. See also #macē
-
-seaq [(c c) (d d) hó sA] @official 2026-12-05 #C3SN58T2a_5 $en ± %⚠,action
-[t]predicate: [g]‘have.sex’; ▯ has sex with ▯; ▯ has sexual intercourse with ▯.
 
 seaq @el 2022-07-10 #ShVuLCEqx $tok ± %⚠,action
 [t]predicate: ▯ li unpa e ▯

@@ -107,14 +107,14 @@ frame:
                1.21    37 way
   2ii          2.48    22 _RAKU_LAST_taq
                2.48    12 itself
+               1.32     1 _GLOSS_itself
                1.32     1 _BOUND_AFTER_BI_with_itself
                1.32     1 _RAKU_LAST2_shı_taq
-               1.32     1 _GLOSS_itself
                1.32     7 _GLOSS_each
                1.32    31 each
                1.29     2 _BOUND_AFTER_2_itself
                1.29     3 _BOUND_AFTER_ANYDIST_itself
-               1.26     2 _BOUND_BEFORE_3_itself
+               1.26     2 _BOUND_BEFORE_ANYDIST_itself
   2ij          2.17    44 _BOUND_BEFORE_1_relation
                2.16    45 _BOUND_BEFORE_ANYDIST_relation
                1.88    53 relation
@@ -177,7 +177,7 @@ frame:
                1.19    37 it
                1.18    15 good
                1.10     1 _BOUND_AFTER_ANYDIST_slow
-               1.10     1 _BOUND_AFTER_BI_is_slow
+               1.10     1 _GLOSS_slow
   1x           2.65    16 property
                2.01   111 _KNOWN_SUBJECT_sP
                1.96     5 _BOUND_BEFORE_1_property
@@ -189,8 +189,8 @@ frame:
                1.18    61 _C2_qm
                1.12   151 _C2_ma
   c            0.55  4165 _KNOWN_SUBJECT_sI
-               0.29  5208 _ARITY_1
                0.29  5208 _BIAS
+               0.29  5208 _ARITY_1
                0.29   708 _KNOWN_SUBJECT_sF
                0.27  1061 _KNOWN_PRONOUN_hó
                0.21  5208 ▯
@@ -236,8 +236,8 @@ frame:
                1.20    13 _C3_taq
                1.07    90 _C2_ta
                0.96     1 _GLOSS_self
-               0.96     2 _BOUND_BEFORE_ANYDIST_itself
                0.96     2 _BOUND_BEFORE_3_itself
+               0.96     2 _BOUND_BEFORE_ANYDIST_itself
                0.96     3 _BOUND_BEFORE_BI_by_property
                0.95     6 related
                0.91    33 _BOUND_BEFORE_4_to
@@ -305,8 +305,8 @@ frame:
                0.61    12 _C3_tao
                0.58     7 _C2_es
   1j           0.61     6 _BOUND_BEFORE_BI_to_do
-               0.59     7 _BOUND_BEFORE_ANYDIST_do
                0.59     7 _BOUND_BEFORE_1_do
+               0.59     7 _BOUND_BEFORE_ANYDIST_do
                0.56   144 _KNOWN_SUBJECT_sA
                0.55   137 property
                0.54   127 _BOUND_BEFORE_1_property
@@ -324,8 +324,8 @@ frame:
                0.68    11 _KNOWN_DISTRIBUTION_nnd
                0.60   129 _BOUND_BEFORE_ANYDIST_property
                0.54     6 or
-  2ij          1.42    18 _BOUND_BEFORE_1_relation
-               1.42    18 _BOUND_BEFORE_ANYDIST_relation
+  2ij          1.42    18 _BOUND_BEFORE_ANYDIST_relation
+               1.42    18 _BOUND_BEFORE_1_relation
                1.35    20 relation
                0.68     6 _C2_ot
                0.68   105 to
@@ -374,7 +374,7 @@ distribution:
                1.94    15 _BOUND_AFTER_1_plural
                1.86    33 _BOUND_AFTER_ANYDIST_number
                1.85    31 _BOUND_BEFORE_1_among
-               1.79     4 _BOUND_AFTER_3_grammatical
+               1.79     4 _BOUND_AFTER_ANYDIST_grammatical
                1.79     4 grammatical
 
 pronoun:
@@ -12153,6 +12153,12 @@ fapoaq #mxvX6OTBA 2025-02-28 priority=1.66 ->
   pronoun = tá (69%, oov 8%)
   subject = sI (58%, oov 17%)
   ▯ part ways / go in separate directions.
+kaparı #eHHhgWyCu 2026-12-13 priority=1.66 ->
+  frame = c (97%, oov 18%)
+  distribution = d (98%, oov 24%)
+  pronoun = hó (44%, oov 14%)
+  subject = sI (58%, oov 24%)
+  ▯ is a caper
 coebıe #Vlk0Yie45 2021-10-01 priority=1.66 ->
   frame = c c (87%, oov 23%)
   distribution = d d (98%, oov 16%)
@@ -15021,6 +15027,12 @@ goıbo #5MPdIY3Ox 2022-02-10 priority=1.61 ->
   pronoun = hóq (56%, oov 21%)
   subject = sF (62%, oov 27%)
   ▯ is under the auspices of physician/general practitioner/internist/(specialist or first-contact) doctor ▯.
+eqleıkına #8sA7qfMWa 2026-12-13 priority=1.61 ->
+  frame = c (98%, oov 12%)
+  distribution = d (98%, oov 17%)
+  pronoun = máq (43%, oov 7%)
+  subject = sI (52%, oov 14%)
+  ▯ (kind) is endangered (as of a species);  ▯ (kind) is in danger of going extinct due to dwindling numbers
 coaqja #1kqijfmvx 2023-11-27 priority=1.61 ->
   frame = c c (98%, oov 27%)
   distribution = d d (98%, oov 33%)
@@ -17073,6 +17085,12 @@ cıla #AZumoEKt3 2022-07-26 priority=1.58 ->
   pronoun = hóq (63%, oov 9%)
   subject = sP (52%, oov 18%)
   According to collective wisdom/knowledge, ▯ is the case.
+eqkına #fcRBmmLXi 2026-12-13 priority=1.58 ->
+  frame = c (98%, oov 11%)
+  distribution = d (95%, oov 15%)
+  pronoun = máq (69%, oov 6%)
+  subject = sI (31%, oov 11%)
+  ▯ (kind) is endangered (as of a species);  ▯ (kind) is in danger of going extinct for whatever reason
 namco #s1ADRIyEe 2024-09-18 priority=1.58 ->
   frame = c (98%, oov 33%)
   distribution = d (98%, oov 39%)
@@ -20505,6 +20523,12 @@ goıjuq #a7wj6nNUi 2022-02-10 priority=1.52 ->
   pronoun = hóq (44%, oov 10%)
   subject = sI (89%, oov 17%)
   ▯ receives the medical help of satisfying property ▯.
+eqfaılom #1xfg1VQfq 2026-12-13 priority=1.52 ->
+  frame = c (70%, oov 20%)
+  distribution = d (97%, oov 23%)
+  pronoun = hóq (79%, oov 13%)
+  subject = sI (57%, oov 17%)
+  ▯ (kind) is prosperous / thriving / flourishing; ▯ (kind) is in quite little danger at all of going extinct for the forseeable future, given at least that it is rich in population
 umıbo #BWdTiNd0G 2022-10-21 priority=1.52 ->
   frame = c (98%, oov 10%)
   distribution = d (98%, oov 16%)
@@ -21405,6 +21429,12 @@ suedocıu #YTDnGa1qi 2020-03-19 priority=1.51 ->
   pronoun = tá (45%, oov 11%)
   subject = sA (76%, oov 18%)
   ▯ sweats ▯.
+eqfaı #S_fFVXi97 2026-12-13 priority=1.51 ->
+  frame = c (98%, oov 17%)
+  distribution = d (98%, oov 22%)
+  pronoun = tá (45%, oov 11%)
+  subject = sI (67%, oov 19%)
+  ▯ (kind) has many instances; There are plenty ▯ (kind) which exist
 meoca #fkZr5rIJv 2020-01-26 priority=1.51 ->
   frame = c c (94%, oov 28%)
   distribution = d d (98%, oov 35%)
@@ -33512,6 +33542,12 @@ fuheq #vxGFT-jXB 2021-09-27 priority=1.35 ->
   pronoun = tá (54%, oov 17%)
   subject = sI (87%, oov 26%)
   ▯ is pregnant with child ▯.
+luoseaq #OtOCIXcKc 2026-12-13 priority=1.35 ->
+  frame = c c (98%, oov 17%)
+  distribution = d d (98%, oov 21%)
+  pronoun = tá (46%, oov 13%)
+  subject = sI (83%, oov 20%)
+  ▯ inbreeds with ▯; ▯ has sex with consanguine relative ▯.
 juaq'ıq #qecdgh8Tq 2024-10-23 priority=1.35 ->
   frame = c 1i (88%, oov 18%)
   distribution = d d (98%, oov 20%)
@@ -68107,6 +68143,12 @@ muılaı #w7AwRn9X9 2018-12-31 priority=0.96 ->
   pronoun = hóq (93%, oov 25%)
   subject = sI (88%, oov 33%)
   ▯ is an ideogram, ideograph, logogram.
+eqlom #Bh-C6x800 2026-12-13 priority=0.96 ->
+  frame = c (98%, oov 22%)
+  distribution = d (98%, oov 25%)
+  pronoun = hóq (81%, oov 15%)
+  subject = sI (85%, oov 20%)
+  ▯ (kind) is prosperous / thriving / flourishing; ▯ (kind) is in quite little danger at all of going extinct for the forseeable future for whatever reason(s)
 chıenıq #DJcyQhuLK 2020-03-05 priority=0.96 ->
   frame = c (98%, oov 26%)
   distribution = d (98%, oov 20%)
@@ -69541,6 +69583,12 @@ duagı #EP2vIS3cu 2020-03-30 priority=0.94 ->
   pronoun = tá (84%, oov 4%)
   subject = sP (68%, oov 12%)
   ▯ is wise; ▯ is good to know.
+chıqchıla #r0zXRxShx 2026-12-13 priority=0.94 ->
+  frame = c (98%, oov 15%)
+  distribution = d (98%, oov 20%)
+  pronoun = hó (74%, oov 11%)
+  subject = sI (94%, oov 19%)
+  ▯ is a chinchilla.
 reıtubaq #JrDU0VdlI 2023-08-04 priority=0.94 ->
   frame = c (98%, oov 5%)
   distribution = d (98%, oov 11%)
@@ -73811,6 +73859,12 @@ neqlucu #_HPDX4adq 2024-05-11 priority=0.88 ->
   pronoun = hóq (96%, oov 12%)
   subject = sI (72%, oov 19%)
   ▯ is a gambling game.
+eqleı #dwVy-d7xp 2026-12-13 priority=0.88 ->
+  frame = c (98%, oov 17%)
+  distribution = d (98%, oov 22%)
+  pronoun = tá (84%, oov 11%)
+  subject = sI (92%, oov 19%)
+  ▯ (kind) has few instances; there are few ▯ (kind) which exist
 leqfuoduao #kUEBUyxoh 2024-06-15 priority=0.88 ->
   frame = c (98%, oov 16%)
   distribution = d (98%, oov 21%)
@@ -88640,8 +88694,8 @@ jaolaqchıu #HVEjW6Frr 2022-03-18 priority=0.46 ->
   subject = sI (92%, oov 9%)
   ▯ is a phone number of phone ▯.
 
-entries needing metadata: 14687
-  frame missing: 14674
-  distribution missing: 14687
-  pronoun missing: 14678
-  subject missing: 14687
+entries needing metadata: 14696
+  frame missing: 14683
+  distribution missing: 14696
+  pronoun missing: 14687
+  subject missing: 14696
