@@ -12435,6 +12435,8 @@ choaıcaı [(c) (d) tá sI] @Dembim 2026-07-05 #IBz45EQY5 $en ±
 
 choaıcıa @fagri 2021-08-02 #5wnIgXLup $en ±
 [t]predicate: [g]‘free’; ▯ is free (it costs nothing)
+  tcima (2026-12-13): gratis
+  tcima (2026-12-13): free as in beer
 
 choaıdıe @seaqtaq 2024-08-11 #d4V9pstEr $en ±
 [t]predicate: [g]‘charge’; ▯ charges for item/service ▯, price ▯
@@ -36751,6 +36753,10 @@ jıfoa @tcima 2026-12-03 #5fRrZ3wt1 $en +1
   tcima (2026-12-03): realized Loglan ‹djifoa› is a valid Toaq word phonetically and thought this was funny
   tcima (2026-12-03): kw: rafsi, bound morpheme
 
+jıfoamuo @evie 2026-12-14 #Y6-dcC_Tq $en ±
+▯ consists entirely of bound morphemes; (for example) ▯ is a lujvo
+  evie (2026-12-14): also includes eg russian «вынуть» “extract” (lit. de-ize) and english «biology»
+
 jıfuaq @panWaja 2023-01-06 #vsEurBL5Q $en ±
 [t]predicate: [g]‘solo selfie’; ▯ is a solo selfie.
   panWaja (2023-01-06): Derived the same way as **umıfuaq**
@@ -55997,6 +56003,9 @@ mugale @Ilmen 2019-08-29 #DbqLTNQpt $en ± %lifeform,animal,arthropod,spider
 
 mugo @jiqci 2024-11-27 #5VUglUZT4 $en ±
 [t]predicate: ▯ is wood.
+
+mugodocua @jiqci 2026-12-14 #JsaInduO0 $en ±
+▯ is a wooden cardinal.
 
 muguqrua @el 2022-07-02 #PHJxePEzM $en ±
 [t]predicate: [g]‘hibiscus flower’; ▯ is a hibiscus flower (genus Hibiscus)

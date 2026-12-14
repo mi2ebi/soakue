@@ -107,14 +107,14 @@ frame:
                1.21    37 way
   2ii          2.48    22 _RAKU_LAST_taq
                2.48    12 itself
-               1.32     1 _GLOSS_itself
                1.32     1 _BOUND_AFTER_BI_with_itself
+               1.32     1 _GLOSS_itself
                1.32     1 _RAKU_LAST2_shı_taq
                1.32     7 _GLOSS_each
                1.32    31 each
                1.29     2 _BOUND_AFTER_2_itself
                1.29     3 _BOUND_AFTER_ANYDIST_itself
-               1.26     2 _BOUND_BEFORE_ANYDIST_itself
+               1.26     2 _BOUND_BEFORE_3_itself
   2ij          2.17    44 _BOUND_BEFORE_1_relation
                2.16    45 _BOUND_BEFORE_ANYDIST_relation
                1.88    53 relation
@@ -176,12 +176,12 @@ frame:
                1.38    29 _BOUND_AFTER_3_case
                1.19    37 it
                1.18    15 good
-               1.10     1 _BOUND_AFTER_ANYDIST_slow
                1.10     1 _GLOSS_slow
+               1.10     1 _BOUND_AFTER_2_slow
   1x           2.65    16 property
                2.01   111 _KNOWN_SUBJECT_sP
-               1.96     5 _BOUND_BEFORE_1_property
                1.96     5 _BOUND_BEFORE_ANYDIST_property
+               1.96     5 _BOUND_BEFORE_1_property
                1.21     1 _RAKU_LAST2_ıq_ma
                1.20     3 _C3_ıqm
                1.20     5 _RAKU_LAST_ma
@@ -229,8 +229,8 @@ frame:
                1.10    27 doing
                1.04   226 _BOUND_BEFORE_ANYDIST_property
                0.99    22 _C3_kea
-               0.98     3 _BOUND_BEFORE_ANYDIST_suitable
                0.98     3 suitable
+               0.98     3 _BOUND_BEFORE_ANYDIST_suitable
   2ii          1.50     5 itself
                1.43     9 _RAKU_LAST_taq
                1.20    13 _C3_taq
@@ -271,8 +271,8 @@ frame:
                0.70     3 two
                0.69    61 by
                0.68     6 member
-  c            0.97  1691 _BIAS
-               0.97  1691 _ARITY_2
+  c            0.97  1691 _ARITY_2
+               0.97  1691 _BIAS
                0.66  1691 ▯
                0.53    64 _KNOWN_SUBJECT_sS
                0.51    85 _C2_uq
@@ -305,8 +305,8 @@ frame:
                0.61    12 _C3_tao
                0.58     7 _C2_es
   1j           0.61     6 _BOUND_BEFORE_BI_to_do
-               0.59     7 _BOUND_BEFORE_1_do
                0.59     7 _BOUND_BEFORE_ANYDIST_do
+               0.59     7 _BOUND_BEFORE_1_do
                0.56   144 _KNOWN_SUBJECT_sA
                0.55   137 property
                0.54   127 _BOUND_BEFORE_1_property
@@ -324,8 +324,8 @@ frame:
                0.68    11 _KNOWN_DISTRIBUTION_nnd
                0.60   129 _BOUND_BEFORE_ANYDIST_property
                0.54     6 or
-  2ij          1.42    18 _BOUND_BEFORE_ANYDIST_relation
-               1.42    18 _BOUND_BEFORE_1_relation
+  2ij          1.42    18 _BOUND_BEFORE_1_relation
+               1.42    18 _BOUND_BEFORE_ANYDIST_relation
                1.35    20 relation
                0.68     6 _C2_ot
                0.68   105 to
@@ -374,8 +374,8 @@ distribution:
                1.94    15 _BOUND_AFTER_1_plural
                1.86    33 _BOUND_AFTER_ANYDIST_number
                1.85    31 _BOUND_BEFORE_1_among
-               1.79     4 _BOUND_AFTER_ANYDIST_grammatical
                1.79     4 grammatical
+               1.79     4 _BOUND_AFTER_ANYDIST_grammatical
 
 pronoun:
   hó           4.65   717 _KNOWN_SUBJECT_sA
@@ -28406,6 +28406,12 @@ chuajoe #8ZuqE-I_0 2018-12-30 priority=1.41 ->
   pronoun = hó (47%, oov 21%)
   subject = sI (95%, oov 26%)
   ▯ has title ▯ in field ▯; ▯ is certified with honorary affix ▯ to have gained expertise on subject ▯/1.
+jıfoamuo #Y6-dcC_Tq 2026-12-14 priority=1.41 ->
+  frame = c (97%, oov 31%)
+  distribution = d (98%, oov 33%)
+  pronoun = hóq (62%, oov 18%)
+  subject = sI (69%, oov 24%)
+  ▯ consists entirely of bound morphemes; (for example) ▯ is a lujvo
 zeraqseraq #OMeibNey0 2024-08-12 priority=1.41 ->
   frame = c c (98%, oov 0%)
   distribution = d d (98%, oov 13%)
@@ -46526,6 +46532,12 @@ chıbıq #6wHFC5gfn 2024-03-27 priority=1.21 ->
   pronoun = hó (61%, oov 20%)
   subject = sI (91%, oov 28%)
   ▯ is a swallow from genus Hirundo.
+mugodocua #JsaInduO0 2026-12-14 priority=1.21 ->
+  frame = c (98%, oov 19%)
+  distribution = d (98%, oov 21%)
+  pronoun = hóq (54%, oov 11%)
+  subject = sI (82%, oov 18%)
+  ▯ is a wooden cardinal.
 gıochea #J655qfIQE 2023-10-04 priority=1.21 ->
   frame = c (98%, oov 16%)
   distribution = d (98%, oov 22%)
@@ -88694,8 +88706,8 @@ jaolaqchıu #HVEjW6Frr 2022-03-18 priority=0.46 ->
   subject = sI (92%, oov 9%)
   ▯ is a phone number of phone ▯.
 
-entries needing metadata: 14696
-  frame missing: 14683
-  distribution missing: 14696
-  pronoun missing: 14687
-  subject missing: 14696
+entries needing metadata: 14698
+  frame missing: 14685
+  distribution missing: 14698
+  pronoun missing: 14689
+  subject missing: 14698
