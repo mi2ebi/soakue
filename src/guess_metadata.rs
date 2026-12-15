@@ -1,5 +1,5 @@
-// Metadata guesser v2.
-// disclaimer! mostly authored by gpt 5.6 luna and sonnet 5
+// Metadata guesser v3: context-free feature training plus hard-constraint joint
+// decoding mostly written by gpt 5.6/6 and sonnet 5
 
 #![expect(
     clippy::too_many_lines,
@@ -162,7 +162,29 @@ fn char_ngrams(text: &str, min_n: usize, max_n: usize) -> Vec<String> {
     out
 }
 
-fn metadata_features(toa: &Toa, target: Field) -> Vec<String> {
+#[derive(Clone, Copy, Debug, Default)]
+#[allow(clippy::struct_excessive_bools, reason = "")]
+struct MetadataVisibility {
+    frame: bool,
+    distribution: bool,
+    pronoun: bool,
+    subject: bool,
+}
+
+impl MetadataVisibility {
+    const NONE: Self = Self { frame: false, distribution: false, pronoun: false, subject: false };
+
+    const fn shows(self, field: Field) -> bool {
+        match field {
+            Field::Frame => self.frame,
+            Field::Distribution => self.distribution,
+            Field::Pronoun => self.pronoun,
+            Field::Subject => self.subject,
+        }
+    }
+}
+
+fn metadata_features(toa: &Toa, target: Field, visibility: MetadataVisibility) -> Vec<String> {
     let mut out = Vec::new();
 
     for (field, value) in [
@@ -171,7 +193,7 @@ fn metadata_features(toa: &Toa, target: Field) -> Vec<String> {
         (Field::Pronoun, toa.pronoun.as_deref()),
         (Field::Subject, toa.subject.as_deref()),
     ] {
-        if field != target {
+        if field != target && visibility.shows(field) {
             if let Some(value) = value {
                 out.push(format!(
                     "_KNOWN_{}_{}",
@@ -184,6 +206,8 @@ fn metadata_features(toa: &Toa, target: Field) -> Vec<String> {
         }
     }
 
+    // Gloss and tags are retained as ordinary dictionary-side features. They
+    // are not any of the four target metadata fields being guessed here.
     if let Some(gloss) = &toa.gloss {
         for token in tokenize(gloss) {
             out.push(format!("_GLOSS_{token}"));
@@ -199,13 +223,16 @@ fn metadata_features(toa: &Toa, target: Field) -> Vec<String> {
 }
 
 fn slot_boundary_features(body: &str, slot: Option<usize>, window: usize) -> Vec<String> {
-    let Some(slot) = slot else { return Vec::new() };
-    let Some((pos, _)) = body.match_indices('▯').nth(slot) else {
+    let Some(slot) = slot else {
         return Vec::new();
     };
-
-    let before_tokens = tokenize(&body[.. pos]);
-    let after_tokens = tokenize(&body[pos + '▯'.len_utf8() ..]);
+    let (start, end) = primary_clause_span(body);
+    let clause = &body[start .. end];
+    let Some((pos, _)) = clause.match_indices('▯').nth(slot) else {
+        return Vec::new();
+    };
+    let before_tokens = tokenize(&clause[.. pos]);
+    let after_tokens = tokenize(&clause[pos + '▯'.len_utf8() ..]);
     let flags = features();
 
     let mut out = Vec::new();
@@ -246,10 +273,19 @@ fn boundary_slot(target: Field, body: &str, slot: Option<usize>) -> Option<usize
 }
 
 fn extract_features(toa: &Toa, target: Field) -> Vec<String> {
-    extract_features_extra(toa, target, None)
+    extract_features_extra_visible(toa, target, None, MetadataVisibility::NONE)
 }
 
 fn extract_features_extra(toa: &Toa, target: Field, slot: Option<usize>) -> Vec<String> {
+    extract_features_extra_visible(toa, target, slot, MetadataVisibility::NONE)
+}
+
+fn extract_features_extra_visible(
+    toa: &Toa,
+    target: Field,
+    slot: Option<usize>,
+    visibility: MetadataVisibility,
+) -> Vec<String> {
     let mut tokens = tokenize(&toa.body);
     let rakus = split_into_raku(&toa.head).unwrap_or_default();
     let flags = features();
@@ -276,7 +312,7 @@ fn extract_features_extra(toa: &Toa, target: Field, slot: Option<usize>) -> Vec<
             tokens.push(feature);
         }
     }
-    tokens.extend(metadata_features(toa, target));
+    tokens.extend(metadata_features(toa, target, visibility));
     tokens.extend(slot_boundary_features(&toa.body, boundary_slot(target, &toa.body, slot), 4));
 
     if let (Field::Distribution, Some(slot)) = (target, slot) {
@@ -306,28 +342,135 @@ fn token_entry_counts(dict: &[Toa], field: Field, arity: Option<usize>) -> HashM
     counts
 }
 
-fn primary_arity(body: &str) -> (usize, &str) {
-    body.split([';', '.', '；'])
-        .filter(|clause| clause.contains('▯'))
-        .map(|clause| (clause.chars().filter(|&c| c == '▯').count(), clause))
-        .max_by_key(|(a, _)| *a)
-        .unwrap_or_default()
+// Return true when this period plausibly ends a sentence rather than forming
+// part of an abbreviation, initial, decimal, or ellipsis. This deliberately
+// errs on the side of not splitting: an accidental merge is preferable to
+// treating an abbreviation as an independent definition segment.
+fn period_ends_sentence(body: &str, segment_start: usize, period: usize) -> bool {
+    let before = body[.. period].chars().next_back();
+    let after = body[period + 1 ..].chars().next();
+
+    // Do not split ellipses or decimal numbers.
+    if before == Some('.')
+        || after == Some('.')
+        || (before.is_some_and(|ch| ch.is_ascii_digit())
+            && after.is_some_and(|ch| ch.is_ascii_digit()))
+    {
+        return false;
+    }
+
+    // A full stop is a useful segment boundary when a new sentence clearly
+    // starts after it. Requiring a capital letter or placeholder avoids
+    // splitting abbreviations just because they contain periods.
+    let rest = body[period + 1 ..].trim_start();
+    let Some(next) = rest.chars().next() else {
+        return true;
+    };
+    if !next.is_uppercase() && next != '▯' {
+        return false;
+    }
+
+    let previous_word = body[segment_start .. period]
+        .split_whitespace()
+        .last()
+        .unwrap_or("")
+        .trim_matches(|ch: char| !ch.is_alphanumeric() && ch != '.');
+    let previous_lower = previous_word.to_lowercase();
+    // `trim_end_matches` is important here: `previous_word` intentionally
+    // retains periods so dotted initials can be recognized below.
+    let abbreviation = previous_lower.trim_end_matches('.');
+    if matches!(abbreviation, "e.g" | "i.e" | "etc" | "mr" | "mrs" | "ms" | "mx") {
+        return false;
+    }
+
+    // Initials and dotted initialisms ("A.", "U.S.") are not sentence
+    // boundaries.
+    !previous_word.is_empty()
+        && !previous_word.split('.').all(|part| {
+            !part.is_empty() && part.chars().all(char::is_alphabetic) && part.chars().count() == 1
+        })
 }
 
-fn arity_metadata_consistent(toa: &Toa) -> bool {
-    let body_arity = primary_arity(&toa.body).0;
+fn primary_clause_span(body: &str) -> (usize, usize) {
+    // Dictionary bodies often give several alternative phrasings of one
+    // definition. Semicolons, question marks, and clear sentence-ending
+    // periods separate those phrasings; their placeholders must not be
+    // added together. The primary arity is the maximum placeholder count
+    // in any one segment, never a count inferred from the metadata.
+    let mut segments = Vec::new();
+    let mut start = 0;
 
-    let frame_arity = toa.frame.as_deref().map(|frame| frame.split_whitespace().count());
+    for (index, ch) in body.char_indices() {
+        let separator =
+            matches!(ch, ';' | '?') || (ch == '.' && period_ends_sentence(body, start, index));
+        if separator {
+            segments.push((start, index));
+            start = index + ch.len_utf8();
+        }
+    }
+    segments.push((start, body.len()));
 
-    let distribution_arity =
-        toa.distribution.as_deref().map(|distribution| distribution.split_whitespace().count());
+    segments
+        .into_iter()
+        .map(|span| {
+            let arity = body[span.0 .. span.1].chars().filter(|&ch| ch == '▯').count();
+            (span, arity)
+        })
+        .max_by_key(|(_, arity)| *arity)
+        .map_or((0, 0), |(span, _)| span)
+}
 
-    frame_arity.is_none_or(|n| n == body_arity)
-        && distribution_arity.is_none_or(|n| n == body_arity)
+fn primary_arity(body: &str) -> (usize, &str) {
+    let (start, end) = primary_clause_span(body);
+    let clause = &body[start .. end];
+
+    (clause.chars().filter(|&c| c == '▯').count(), clause)
+}
+
+fn primary_arity_outside_parentheses(body: &str) -> usize {
+    let (_, clause) = primary_arity(body);
+    let mut depth = 0_usize;
+    let mut count = 0;
+
+    for ch in clause.chars() {
+        match ch {
+            '(' => depth += 1,
+            ')' => depth = depth.saturating_sub(1),
+            '▯' if depth == 0 => count += 1,
+            _ => {}
+        }
+    }
+
+    count
+}
+
+// Every present frame/distribution annotation must have exactly the body's
+// primary-clause arity. Missing annotations are ignored; they are precisely
+// the fields the guesser may be asked to supply.
+//
+// This is a validation predicate only. It never changes an annotation.
+fn arity_values_consistent(
+    body_arity: usize,
+    frame: Option<&str>,
+    distribution: Option<&str>,
+) -> bool {
+    let frame_arity = frame.map(|value| value.split_whitespace().count());
+    let distribution_arity = distribution.map(|value| value.split_whitespace().count());
+
+    frame_arity.is_none_or(|arity| arity == body_arity)
+        && distribution_arity.is_none_or(|arity| arity == body_arity)
         && match (frame_arity, distribution_arity) {
             (Some(frame), Some(distribution)) => frame == distribution,
             _ => true,
         }
+}
+
+fn arity_metadata_consistent(toa: &Toa) -> bool {
+    arity_values_consistent(
+        primary_arity(&toa.body).0,
+        toa.frame.as_deref(),
+        toa.distribution.as_deref(),
+    )
 }
 
 fn class_weights(
@@ -471,74 +614,6 @@ impl LogisticRegression {
         exps.into_iter().map(|e| e / sum_exps).collect()
     }
 
-    fn predict_raw_tokens(&self, tokens: &[String]) -> Prediction {
-        let probs = self.probs_from_tokens(tokens);
-        let mut best = None;
-        let mut second = None;
-
-        for (i, &prob) in probs.iter().enumerate() {
-            match best {
-                None => best = Some((i, prob)),
-                Some((_, best_prob)) if prob > best_prob => {
-                    second = best;
-                    best = Some((i, prob));
-                }
-                Some(_) => {
-                    if second.is_none_or(|(_, second_prob)| prob > second_prob) {
-                        second = Some((i, prob));
-                    }
-                }
-            }
-        }
-
-        let best = best.map_or(0, |(i, _)| i);
-        Prediction {
-            label: self.classes.get(best).cloned().unwrap_or_default(),
-            raw_conf: probs.get(best).copied().unwrap_or(0.),
-            probs,
-        }
-    }
-
-    fn predict_raw_allowed_tokens<F>(&self, tokens: &[String], allowed: F) -> Prediction
-    where F: Fn(&str) -> bool {
-        let probs = self.probs_from_tokens(tokens);
-        let mut allowed_mass = 0.;
-        let mut best = None;
-        let mut second = None;
-
-        for (i, class) in self.classes.iter().enumerate() {
-            if !allowed(class) {
-                continue;
-            }
-
-            let prob = probs[i];
-            allowed_mass += prob;
-
-            match best {
-                None => best = Some((i, prob)),
-                Some((_, best_prob)) if prob > best_prob => {
-                    second = best;
-                    best = Some((i, prob));
-                }
-                Some(_) => {
-                    if second.is_none_or(|(_, second_prob)| prob > second_prob) {
-                        second = Some((i, prob));
-                    }
-                }
-            }
-        }
-
-        let Some((best, best_prob)) = best else {
-            return Prediction { label: "c".to_string(), raw_conf: 0., probs };
-        };
-
-        let normalizer = if allowed_mass > 0. { allowed_mass } else { 1. };
-
-        let best_prob = best_prob / normalizer;
-
-        Prediction { label: self.classes[best].clone(), raw_conf: best_prob, probs }
-    }
-
     fn oov_rate_tokens(&self, tokens: &[String]) -> f64 {
         if tokens.is_empty() {
             return 0.;
@@ -574,13 +649,6 @@ impl LogisticRegression {
             })
             .collect()
     }
-}
-
-#[derive(Clone)]
-struct Prediction {
-    label: String,
-    raw_conf: f64,
-    probs: Vec<f64>,
 }
 
 #[derive(Default, Clone)]
@@ -665,44 +733,100 @@ impl Calibration {
     }
 }
 
-#[derive(Default)]
-struct FieldReport {
-    correct: usize,
-    total: usize,
-    calibration_data: Vec<(f64, bool)>,
-    per_class: HashMap<String, (usize, usize)>,
-    // For factorized fields such as distribution, measure each component
-    // independently in addition to measuring exact whole-value correctness.
-    slot_correct: usize,
-    slot_total: usize,
-    per_slot: HashMap<usize, (usize, usize)>,
-    // Frame accuracy broken down by arity.
-    per_arity: HashMap<usize, (usize, usize)>,
+fn base_candidate(toa: &Toa) -> bool {
+    // Do not globally reject a dictionary entry because just one of its
+    // frame/distribution annotations has the wrong arity. Other fields on
+    // that entry may still be perfectly useful training examples.
+    !toa.warn
+        && toa.scope == "en"
+        && !toa.head.ends_with('-')
+        && (1 ..= 3).contains(&primary_arity(&toa.body).0)
 }
-impl FieldReport {
-    fn merge(mut self, other: Self) -> Self {
-        self.correct += other.correct;
-        self.total += other.total;
-        self.calibration_data.extend(other.calibration_data);
-        for (k, v) in other.per_class {
-            let entry = self.per_class.entry(k).or_default();
-            entry.0 += v.0;
-            entry.1 += v.1;
+
+fn annotation_value_valid(toa: &Toa, field: Field, value: &str) -> bool {
+    match field {
+        // Validate a frame against its own declared length here. Whether that
+        // length agrees with the body's inferred arity is a separate question.
+        Field::Frame => {
+            let declared_arity = value.split_whitespace().count();
+            valid_frame_value(value, declared_arity)
         }
-        self.slot_correct += other.slot_correct;
-        self.slot_total += other.slot_total;
-        for (k, v) in other.per_slot {
-            let entry = self.per_slot.entry(k).or_default();
-            entry.0 += v.0;
-            entry.1 += v.1;
-        }
-        for (k, v) in other.per_arity {
-            let entry = self.per_arity.entry(k).or_default();
-            entry.0 += v.0;
-            entry.1 += v.1;
-        }
-        self
+        Field::Distribution | Field::Subject => field.valid_value(value),
+        // The exceptional `ráı` annotation is retained as known metadata for
+        // the two `raı` entries, but is deliberately not a classifier class.
+        Field::Pronoun => pronoun_annotation_valid(&toa.head, value),
     }
+}
+
+fn pronoun_annotation_valid(head: &str, value: &str) -> bool {
+    VALID_PRONOUNS.contains(&value) || (head == "raı" && value == "ráı")
+}
+
+fn annotation_values_valid(toa: &Toa) -> bool {
+    Field::ALL
+        .iter()
+        .all(|&field| field.get(toa).is_none_or(|value| annotation_value_valid(toa, field, value)))
+}
+
+fn field_training_value_valid(toa: &Toa, field: Field, value: &str) -> bool {
+    let body_arity = primary_arity(&toa.body).0;
+    match field {
+        // A frame is eligible for this model only when its own length matches
+        // the body. A different malformed field on the same entry does not
+        // invalidate this independently usable frame label.
+        Field::Frame => valid_frame_value(value, body_arity),
+        Field::Distribution => {
+            field.valid_value(value) && value.split_whitespace().count() == body_arity
+        }
+        // `ráı` is intentionally omitted from the pronoun model: its only
+        // observed entries have head `raı`, so it offers no useful general
+        // prediction class for the backlog.
+        Field::Pronoun => VALID_PRONOUNS.contains(&value),
+        Field::Subject => field.valid_value(value),
+    }
+}
+
+fn metadata_constraints_compatible(view: &KnownMetadata<'_>) -> bool {
+    if matches!(view.pronoun, Some("hó" | "máq"))
+        && view.subject.is_some_and(|subject| !matches!(subject, "sA" | "sI"))
+    {
+        return false;
+    }
+
+    if let (Some(frame), Some(distribution)) = (view.frame, view.distribution) {
+        let frame_slots = frame.split_whitespace().collect::<Vec<_>>();
+        let distribution_slots = distribution.split_whitespace().collect::<Vec<_>>();
+
+        // This logical rule compares corresponding slots. If the annotation
+        // lengths differ, their final slots are not safely comparable. The
+        // separate arity validator rejects that structural inconsistency.
+        if frame_slots.len() == distribution_slots.len() {
+            let (Some(frame_last), Some(distribution_last)) =
+                (frame_slots.last(), distribution_slots.last())
+            else {
+                return false;
+            };
+            if *frame_last != "c" && *distribution_last != "d" {
+                return false;
+            }
+        }
+    }
+
+    true
+}
+
+fn metadata_constraints_compatible_toa(toa: &Toa) -> bool {
+    metadata_constraints_compatible(&KnownMetadata::from_toa(toa))
+}
+
+fn field_examples(dict: &[Toa], field: Field) -> Vec<&Toa> {
+    dict.iter()
+        .filter(|toa| {
+            base_candidate(toa)
+                && metadata_constraints_compatible_toa(toa)
+                && field.get(toa).is_some_and(|value| field_training_value_valid(toa, field, value))
+        })
+        .collect()
 }
 
 fn deterministic_hash(text: &str) -> u64 {
@@ -767,22 +891,6 @@ fn grouped_stratified_folds(examples: &[&Toa], field: Field, k: usize) -> Vec<Ve
     folds
 }
 
-fn field_examples(dict: &[Toa], field: Field) -> Vec<&Toa> {
-    dict.iter()
-        .filter(|t| {
-            !t.warn
-                && t.scope == "en"
-                && !t.head.ends_with('-')
-                && (1 ..= 3).contains(&primary_arity(&t.body).0)
-                && arity_metadata_consistent(t)
-                && field.get(t).is_some_and(|value| match field {
-                    Field::Frame => valid_frame_value(value, primary_arity(&t.body).0),
-                    _ => field.valid_value(value),
-                })
-        })
-        .collect()
-}
-
 fn frame_last_slot(value: &str) -> Option<&str> { value.split_whitespace().last() }
 
 fn valid_frame_value(value: &str, n: usize) -> bool {
@@ -800,7 +908,7 @@ fn valid_frame_last_slot(label: &str, n: usize) -> bool {
         return false;
     }
 
-    // The ordinary all-canonical frame is represented by `c`.
+    // The label `c` is accepted as-is.
     if label == "c" {
         return true;
     }
@@ -922,63 +1030,16 @@ fn field_oov_rate(feature_sets: &[Vec<String>], model: &LogisticRegression) -> f
         / feature_sets.len() as f64
 }
 
-fn predict_field_from_features(
-    toa: &Toa,
-    field: Field,
-    feature_sets: &[Vec<String>],
-    model: &LogisticRegression,
-) -> Prediction {
-    match field {
-        Field::Frame => {
-            let n = primary_arity(&toa.body).0;
-            let tokens = feature_sets.first().map_or_else(|| &[], Vec::as_slice);
-
-            let last =
-                model.predict_raw_allowed_tokens(tokens, |label| valid_frame_last_slot(label, n));
-
-            let mut slots = Vec::with_capacity(n);
-            slots.resize(n.saturating_sub(1), "c");
-            slots.push(last.label.as_str());
-
-            Prediction { label: slots.join(" "), raw_conf: last.raw_conf, probs: last.probs }
-        }
-
-        Field::Distribution => {
-            let n = primary_arity(&toa.body).0;
-            let mut slots = Vec::with_capacity(n);
-            let mut raw_conf = 1.;
-
-            for tokens in feature_sets.iter().take(n) {
-                let prediction = model.predict_raw_tokens(tokens);
-
-                slots.push(prediction.label);
-                raw_conf *= prediction.raw_conf;
-            }
-
-            Prediction { label: slots.join(" "), raw_conf, probs: Vec::new() }
-        }
-
-        Field::Pronoun | Field::Subject => {
-            let tokens = feature_sets.first().map_or_else(|| &[], Vec::as_slice);
-            model.predict_raw_tokens(tokens)
-        }
-    }
-}
-
-fn predict_field(toa: &Toa, field: Field, model: &LogisticRegression) -> Prediction {
-    let feature_sets = field_feature_tokens(toa, field);
-    predict_field_from_features(toa, field, &feature_sets, model)
-}
-
 fn guess_frame_heuristic(body: &str, n: usize) -> String {
     if n == 0 {
         return String::new();
     }
     let mut frame = vec!["c"; n];
-    let last_pos = body.rfind('▯').unwrap_or(0);
-    let before = &body[.. last_pos];
-    let after = &body[last_pos + '▯'.len_utf8() ..].trim_start();
-    let lower = body.to_lowercase();
+    let (_, clause) = primary_arity(body);
+    let last_pos = clause.rfind('▯').unwrap_or(0);
+    let before = &clause[.. last_pos];
+    let after = &clause[last_pos + '▯'.len_utf8() ..].trim_start();
+    let lower = clause.to_lowercase();
 
     let last = if RE_THE_CASE.is_match(after)
         || RE_IS_TRUE_FALSE.is_match(after)
@@ -1029,154 +1090,630 @@ fn guess_distribution_heuristic(entry: &Toa, n: usize) -> String {
     (0 .. n).map(|i| if i < n_collective { "n" } else { "d" }).collect::<Vec<_>>().join(" ")
 }
 
-fn per_field_cv(annotated: &[&Toa], field: Field, k: usize) -> FieldReport {
-    let folds = grouped_stratified_folds(annotated, field, k);
+#[derive(Clone, Copy, Debug, Default)]
+struct KnownMetadata<'a> {
+    frame: Option<&'a str>,
+    distribution: Option<&'a str>,
+    pronoun: Option<&'a str>,
+    subject: Option<&'a str>,
+}
+
+impl<'a> KnownMetadata<'a> {
+    fn from_toa(toa: &'a Toa) -> Self {
+        Self {
+            frame: toa.frame.as_deref(),
+            distribution: toa.distribution.as_deref(),
+            pronoun: toa.pronoun.as_deref(),
+            subject: toa.subject.as_deref(),
+        }
+    }
+}
+
+#[derive(Clone, Debug, Default)]
+struct ClassScores {
+    classes: Vec<String>,
+    probs: Vec<f64>,
+}
+
+impl ClassScores {
+    fn from_model<F>(model: &LogisticRegression, tokens: &[String], allowed: F) -> Self
+    where F: Fn(&str) -> bool {
+        let raw = model.probs_from_tokens(tokens);
+        let mut mass = 0.;
+        for (class, &probability) in model.classes.iter().zip(&raw) {
+            if allowed(class.as_str()) {
+                mass += probability;
+            }
+        }
+
+        if mass <= 0. || !mass.is_finite() {
+            return Self::default();
+        }
+
+        let mut classes = Vec::new();
+        let mut probs = Vec::new();
+        for (class, probability) in model.classes.iter().zip(raw) {
+            if allowed(class.as_str()) {
+                classes.push(class.clone());
+                probs.push(probability / mass);
+            }
+        }
+        Self { classes, probs }
+    }
+
+    fn all(model: &LogisticRegression, tokens: &[String]) -> Self {
+        Self::from_model(model, tokens, |_| true)
+    }
+
+    fn probability(&self, label: &str) -> f64 {
+        self.classes
+            .iter()
+            .position(|class| class == label)
+            .and_then(|index| self.probs.get(index).copied())
+            .unwrap_or(0.)
+    }
+
+    fn best(&self) -> Option<(String, f64)> {
+        let mut best: Option<(usize, f64)> = None;
+        for (index, &probability) in self.probs.iter().enumerate() {
+            if best.is_none_or(|(_, current)| probability > current) {
+                best = Some((index, probability));
+            }
+        }
+        best.map(|(index, probability)| (self.classes[index].clone(), probability))
+    }
+
+    fn best_allowed<F>(&self, allowed: F) -> Option<(String, f64)>
+    where F: Fn(&str) -> bool {
+        let mut mass = 0.;
+        for (class, &probability) in self.classes.iter().zip(&self.probs) {
+            if allowed(class.as_str()) {
+                mass += probability;
+            }
+        }
+        if mass <= 0. || !mass.is_finite() {
+            return None;
+        }
+
+        let mut best: Option<(usize, f64)> = None;
+        for (index, (class, &probability)) in self.classes.iter().zip(&self.probs).enumerate() {
+            if allowed(class.as_str()) {
+                let conditional = probability / mass;
+                if best.is_none_or(|(_, current)| conditional > current) {
+                    best = Some((index, conditional));
+                }
+            }
+        }
+        best.map(|(index, probability)| (self.classes[index].clone(), probability))
+    }
+}
+
+#[derive(Clone, Debug)]
+struct EntryScores {
+    frame: ClassScores,
+    distribution: Vec<ClassScores>,
+    pronoun: ClassScores,
+    subject: ClassScores,
+}
+
+#[derive(Clone, Debug)]
+struct Guess {
+    value: String,
+    confidence: f64,
+}
+
+impl Guess {
+    fn fixed(value: &str) -> Self { Self { value: value.to_string(), confidence: 1. } }
+}
+
+#[derive(Clone, Debug)]
+struct DecodedMetadata {
+    frame: Guess,
+    distribution: Guess,
+    pronoun: Guess,
+    subject: Guess,
+}
+
+impl DecodedMetadata {
+    const fn get(&self, field: Field) -> &Guess {
+        match field {
+            Field::Frame => &self.frame,
+            Field::Distribution => &self.distribution,
+            Field::Pronoun => &self.pronoun,
+            Field::Subject => &self.subject,
+        }
+    }
+}
+
+fn score_entry(toa: &Toa, models: &HashMap<FieldKey, LogisticRegression>) -> EntryScores {
+    // `extract_features*` always uses MetadataVisibility::NONE in v3. Existing
+    // target labels are never feature inputs, even when some are present.
+    let frame_model = model_for_toa(models, toa, Field::Frame);
+    let frame_tokens = extract_features(toa, Field::Frame);
+    let n = primary_arity(&toa.body).0;
+    let frame = ClassScores::from_model(frame_model, &frame_tokens, |label| {
+        valid_frame_last_slot(label, n)
+    });
+
+    let distribution_model = model_for_toa(models, toa, Field::Distribution);
+    let distribution = (0 .. n)
+        .map(|slot| {
+            let tokens = extract_features_extra(toa, Field::Distribution, Some(slot));
+            ClassScores::all(distribution_model, &tokens)
+        })
+        .collect();
+
+    let pronoun_model = model_for_toa(models, toa, Field::Pronoun);
+    let pronoun_tokens = extract_features(toa, Field::Pronoun);
+    let pronoun = ClassScores::all(pronoun_model, &pronoun_tokens);
+
+    let subject_model = model_for_toa(models, toa, Field::Subject);
+    let subject_tokens = extract_features(toa, Field::Subject);
+    let subject = ClassScores::all(subject_model, &subject_tokens);
+
+    EntryScores { frame, distribution, pronoun, subject }
+}
+
+fn raw_decode(scores: &EntryScores, n: usize) -> Result<DecodedMetadata, String> {
+    let (frame_last, frame_confidence) =
+        scores.frame.best().ok_or_else(|| "frame model has no valid candidates".to_string())?;
+    let mut frame_slots = vec!["c".to_string(); n.saturating_sub(1)];
+    frame_slots.push(frame_last);
+
+    let mut distribution_slots = Vec::with_capacity(n);
+    let mut distribution_confidence = 1.;
+    for slot_scores in scores.distribution.iter().take(n) {
+        let (label, confidence) =
+            slot_scores.best().ok_or_else(|| "distribution model has no candidates".to_string())?;
+        distribution_slots.push(label);
+        distribution_confidence *= confidence;
+    }
+
+    let (pronoun, pronoun_confidence) =
+        scores.pronoun.best().ok_or_else(|| "pronoun model has no candidates".to_string())?;
+    let (subject, subject_confidence) =
+        scores.subject.best().ok_or_else(|| "subject model has no candidates".to_string())?;
+
+    Ok(DecodedMetadata {
+        frame: Guess { value: frame_slots.join(" "), confidence: frame_confidence },
+        distribution: Guess {
+            value: distribution_slots.join(" "),
+            confidence: distribution_confidence,
+        },
+        pronoun: Guess { value: pronoun, confidence: pronoun_confidence },
+        subject: Guess { value: subject, confidence: subject_confidence },
+    })
+}
+
+fn pronoun_subject_compatible(pronoun: &str, subject: &str) -> bool {
+    !matches!(pronoun, "hó" | "máq") || matches!(subject, "sA" | "sI")
+}
+
+// This is MAP decoding under a factorized product of the two marginal
+// classifiers, restricted to compatible pairs. It is not a jointly trained
+// probability model; the resulting marginals are calibrated from OOF output.
+fn best_compatible_pair<F>(
+    left: &ClassScores,
+    right: &ClassScores,
+    compatible: F,
+) -> Option<(String, String, f64, f64)>
+where
+    F: Fn(&str, &str) -> bool,
+{
+    let mut total_mass = 0.;
+    let mut best: Option<(usize, usize, f64)> = None;
+
+    for (left_index, left_label) in left.classes.iter().enumerate() {
+        for (right_index, right_label) in right.classes.iter().enumerate() {
+            if !compatible(left_label.as_str(), right_label.as_str()) {
+                continue;
+            }
+            let mass = left.probs[left_index] * right.probs[right_index];
+            total_mass += mass;
+            if best.is_none_or(|(_, _, current)| mass > current) {
+                best = Some((left_index, right_index, mass));
+            }
+        }
+    }
+
+    let (best_left, best_right, _) = best?;
+    if total_mass <= 0. || !total_mass.is_finite() {
+        return None;
+    }
+
+    let selected_left = &left.classes[best_left];
+    let selected_right = &right.classes[best_right];
+    let left_marginal = left.probability(selected_left.as_str())
+        * right
+            .classes
+            .iter()
+            .zip(&right.probs)
+            .filter(|(other, _)| compatible(selected_left.as_str(), other.as_str()))
+            .map(|(_, probability)| probability)
+            .sum::<f64>()
+        / total_mass;
+    let right_marginal = right.probability(selected_right.as_str())
+        * left
+            .classes
+            .iter()
+            .zip(&left.probs)
+            .filter(|(other, _)| compatible(other.as_str(), selected_right.as_str()))
+            .map(|(_, probability)| probability)
+            .sum::<f64>()
+        / total_mass;
+
+    Some((selected_left.clone(), selected_right.clone(), left_marginal, right_marginal))
+}
+
+fn build_distribution_guess(
+    slot_scores: &[ClassScores],
+    last_label: &str,
+    last_confidence: f64,
+) -> Result<Guess, String> {
+    if slot_scores.is_empty() {
+        return Err("distribution has no slots".to_string());
+    }
+
+    let mut labels = Vec::with_capacity(slot_scores.len());
+    let mut confidence = 1.;
+    for scores in &slot_scores[.. slot_scores.len() - 1] {
+        let (label, probability) = scores
+            .best()
+            .ok_or_else(|| "distribution model has no candidates for a slot".to_string())?;
+        labels.push(label);
+        confidence *= probability;
+    }
+    labels.push(last_label.to_string());
+    confidence *= last_confidence;
+
+    Ok(Guess { value: labels.join(" "), confidence })
+}
+
+fn decode_frame_distribution(
+    scores: &EntryScores,
+    known_frame: Option<&str>,
+    known_distribution: Option<&str>,
+    n: usize,
+) -> Result<(Guess, Guess), String> {
+    if n == 0 || scores.distribution.len() != n {
+        return Err("frame/distribution arity does not match the body".to_string());
+    }
+
+    // Known annotations must line up with the body before they can constrain
+    // a prediction. In particular, do not silently accept a malformed known
+    // frame/distribution pair just because their final slots cannot be
+    // aligned.
+    if known_frame.is_some_and(|frame| frame.split_whitespace().count() != n)
+        || known_distribution
+            .is_some_and(|distribution| distribution.split_whitespace().count() != n)
+    {
+        return Err("known frame/distribution arity does not match the body".to_string());
+    }
+
+    match (known_frame, known_distribution) {
+        (Some(frame), Some(distribution)) => {
+            let frame_slots = frame.split_whitespace().collect::<Vec<_>>();
+            let distribution_slots = distribution.split_whitespace().collect::<Vec<_>>();
+
+            let (Some(frame_last), Some(distribution_last)) =
+                (frame_slots.last(), distribution_slots.last())
+            else {
+                return Err("known frame/distribution values have no final slot".to_string());
+            };
+            if *frame_last != "c" && *distribution_last != "d" {
+                return Err("known frame/distribution values violate the v3 constraint".to_string());
+            }
+
+            Ok((Guess::fixed(frame), Guess::fixed(distribution)))
+        }
+        (Some(frame), None) => {
+            let frame_last = frame_last_slot(frame)
+                .ok_or_else(|| "known frame has no final slot".to_string())?;
+            let allowed = |label: &str| frame_last == "c" || label == "d";
+            let (last, confidence) =
+                scores.distribution[n - 1].best_allowed(allowed).ok_or_else(|| {
+                    "no distribution candidate is compatible with known frame".to_string()
+                })?;
+            let distribution = build_distribution_guess(&scores.distribution, &last, confidence)?;
+            Ok((Guess::fixed(frame), distribution))
+        }
+        (None, Some(distribution)) => {
+            let distribution_last = distribution
+                .split_whitespace()
+                .last()
+                .ok_or_else(|| "known distribution has no final slot".to_string())?;
+            // Contraposition of the stated rule: when the final distribution
+            // value is not d, the corresponding final frame value must be c.
+            let allowed = |label: &str| distribution_last == "d" || label == "c";
+            let (last, confidence) = scores.frame.best_allowed(allowed).ok_or_else(|| {
+                "no frame candidate is compatible with known distribution".to_string()
+            })?;
+            let mut slots = vec!["c".to_string(); n.saturating_sub(1)];
+            slots.push(last);
+            Ok((Guess { value: slots.join(" "), confidence }, Guess::fixed(distribution)))
+        }
+        (None, None) => {
+            let (frame_last, distribution_last, frame_conf, distribution_conf) =
+                best_compatible_pair(
+                    &scores.frame,
+                    &scores.distribution[n - 1],
+                    |frame, distribution| frame == "c" || distribution == "d",
+                )
+                .ok_or_else(|| "no compatible frame/distribution candidate pair".to_string())?;
+            let mut frame_slots = vec!["c".to_string(); n.saturating_sub(1)];
+            frame_slots.push(frame_last);
+            let frame = Guess { value: frame_slots.join(" "), confidence: frame_conf };
+            let distribution = build_distribution_guess(
+                &scores.distribution,
+                &distribution_last,
+                distribution_conf,
+            )?;
+            Ok((frame, distribution))
+        }
+    }
+}
+
+fn decode_pronoun_subject(
+    scores: &EntryScores,
+    known_pronoun: Option<&str>,
+    known_subject: Option<&str>,
+) -> Result<(Guess, Guess), String> {
+    match (known_pronoun, known_subject) {
+        (Some(pronoun), Some(subject)) => {
+            if !pronoun_subject_compatible(pronoun, subject) {
+                return Err("known pronoun/subject values violate the v3 constraint".to_string());
+            }
+            Ok((Guess::fixed(pronoun), Guess::fixed(subject)))
+        }
+        (Some(pronoun), None) => {
+            let (subject, confidence) = scores
+                .subject
+                .best_allowed(|subject| pronoun_subject_compatible(pronoun, subject))
+                .ok_or_else(|| {
+                    "no subject candidate is compatible with known pronoun".to_string()
+                })?;
+            Ok((Guess::fixed(pronoun), Guess { value: subject, confidence }))
+        }
+        (None, Some(subject)) => {
+            let (pronoun, confidence) = scores
+                .pronoun
+                .best_allowed(|pronoun| pronoun_subject_compatible(pronoun, subject))
+                .ok_or_else(|| {
+                    "no pronoun candidate is compatible with known subject".to_string()
+                })?;
+            Ok((Guess { value: pronoun, confidence }, Guess::fixed(subject)))
+        }
+        (None, None) => {
+            let (pronoun, subject, pronoun_conf, subject_conf) =
+                best_compatible_pair(&scores.pronoun, &scores.subject, pronoun_subject_compatible)
+                    .ok_or_else(|| "no compatible pronoun/subject candidate pair".to_string())?;
+            Ok((Guess { value: pronoun, confidence: pronoun_conf }, Guess {
+                value: subject,
+                confidence: subject_conf,
+            }))
+        }
+    }
+}
+
+fn constrained_decode(
+    scores: &EntryScores,
+    known: KnownMetadata<'_>,
+    n: usize,
+) -> Result<DecodedMetadata, String> {
+    if !metadata_constraints_compatible(&known) {
+        return Err("known metadata already violates a v3 constraint".to_string());
+    }
+
+    let (frame, distribution) =
+        decode_frame_distribution(scores, known.frame, known.distribution, n)?;
+    let (pronoun, subject) = decode_pronoun_subject(scores, known.pronoun, known.subject)?;
+
+    Ok(DecodedMetadata { frame, distribution, pronoun, subject })
+}
+
+#[derive(Default, Clone)]
+struct FieldReport {
+    correct: usize,
+    raw_correct: usize,
+    total: usize,
+    calibration_data: Vec<(f64, bool)>,
+    per_class: HashMap<String, (usize, usize)>,
+    confusions: HashMap<(String, String), usize>,
+    slot_correct: usize,
+    slot_total: usize,
+    per_slot: HashMap<usize, (usize, usize)>,
+    per_arity: HashMap<usize, (usize, usize)>,
+    changed: usize,
+    corrected: usize,
+    worsened: usize,
+}
+
+impl FieldReport {
+    fn merge(mut self, other: Self) -> Self {
+        self.correct += other.correct;
+        self.raw_correct += other.raw_correct;
+        self.total += other.total;
+        self.calibration_data.extend(other.calibration_data);
+        for (key, value) in other.per_class {
+            let entry = self.per_class.entry(key).or_default();
+            entry.0 += value.0;
+            entry.1 += value.1;
+        }
+        for (key, count) in other.confusions {
+            *self.confusions.entry(key).or_insert(0) += count;
+        }
+        self.slot_correct += other.slot_correct;
+        self.slot_total += other.slot_total;
+        for (key, value) in other.per_slot {
+            let entry = self.per_slot.entry(key).or_default();
+            entry.0 += value.0;
+            entry.1 += value.1;
+        }
+        for (key, value) in other.per_arity {
+            let entry = self.per_arity.entry(key).or_default();
+            entry.0 += value.0;
+            entry.1 += value.1;
+        }
+        self.changed += other.changed;
+        self.corrected += other.corrected;
+        self.worsened += other.worsened;
+        self
+    }
+}
+
+#[derive(Default)]
+struct CvReport {
+    fields: HashMap<Field, FieldReport>,
+    joint_correct: usize,
+    raw_joint_correct: usize,
+    joint_total: usize,
+    decode_failures: usize,
+}
+
+fn fit_models(train: &[&Toa]) -> HashMap<FieldKey, LogisticRegression> {
+    let mut models = HashMap::new();
+    for field in Field::ALL {
+        let examples = field_examples_from_refs(train, field);
+        let global_key = FieldKey { field, arity: None };
+        models.insert(global_key, train_field_models(&examples, field));
+
+        if matches!(field, Field::Frame) {
+            let arities =
+                examples.iter().map(|toa| primary_arity(&toa.body).0).collect::<HashSet<_>>();
+            for arity in arities {
+                let arity_examples = examples
+                    .iter()
+                    .copied()
+                    .filter(|toa| primary_arity(&toa.body).0 == arity)
+                    .collect::<Vec<_>>();
+                if !arity_examples.is_empty() {
+                    models.insert(
+                        FieldKey { field, arity: Some(arity) },
+                        train_field_models(&arity_examples, field),
+                    );
+                }
+            }
+        }
+    }
+    models
+}
+
+fn field_examples_from_refs<'a>(train: &[&'a Toa], field: Field) -> Vec<&'a Toa> {
+    train
+        .iter()
+        .copied()
+        .filter(|toa| {
+            field.get(toa).is_some_and(|value| field_training_value_valid(toa, field, value))
+        })
+        .collect()
+}
+
+fn grouped_joint_cv(complete: &[&Toa], eligible: &[&Toa], k: usize) -> CvReport {
+    let folds = grouped_stratified_folds(complete, Field::Frame, k);
 
     folds
         .into_par_iter()
-        .filter(|test_indices| !test_indices.is_empty())
+        .filter(|indices| !indices.is_empty())
         .map(|test_indices| {
-            let mut report = FieldReport::default();
-            let test_set: HashSet<usize> = test_indices.iter().copied().collect();
-            let train = annotated
+            let mut report = CvReport::default();
+            let test_heads: HashSet<&str> =
+                test_indices.iter().map(|&i| complete[i].head.as_str()).collect();
+            let train = eligible
                 .iter()
-                .enumerate()
-                .filter_map(|(i, t)| (!test_set.contains(&i)).then_some(*t))
+                .copied()
+                .filter(|toa| !test_heads.contains(toa.head.as_str()))
                 .collect::<Vec<_>>();
-
             if train.is_empty() {
                 return report;
             }
 
-            let mut models = HashMap::<Option<usize>, LogisticRegression>::new();
-
-            models.insert(None, train_field_models(&train, field));
-
-            if matches!(field, Field::Frame) {
-                let arities =
-                    train.iter().map(|toa| primary_arity(&toa.body).0).collect::<HashSet<_>>();
-
-                for arity in arities {
-                    let arity_train = train
-                        .iter()
-                        .copied()
-                        .filter(|toa| primary_arity(&toa.body).0 == arity)
-                        .collect::<Vec<_>>();
-
-                    if !arity_train.is_empty() {
-                        models.insert(Some(arity), train_field_models(&arity_train, field));
-                    }
-                }
-            }
-
-            for &i in &test_indices {
-                let toa = annotated[i];
-                let Some(actual) = field.get(toa) else {
+            let models = fit_models(&train);
+            for &index in &test_indices {
+                let toa = complete[index];
+                let n = primary_arity(&toa.body).0;
+                let scores = score_entry(toa, &models);
+                let Ok(raw) = raw_decode(&scores, n) else {
+                    report.decode_failures += 1;
+                    continue;
+                };
+                // Critical: CV hides every one of the four metadata labels.
+                // The test entry's actual values are used only after decoding.
+                let Ok(constrained) = constrained_decode(&scores, KnownMetadata::default(), n)
+                else {
+                    report.decode_failures += 1;
                     continue;
                 };
 
-                let key = matches!(field, Field::Frame).then_some(primary_arity(&toa.body).0);
-                let plain =
-                    models.get(&key).or_else(|| models.get(&None)).expect("fold model exists");
+                let mut all_correct = true;
+                let mut raw_all_correct = true;
+                for field in Field::ALL {
+                    let actual = field.get(toa).expect("complete CV example");
+                    let raw_guess = raw.get(field);
+                    let guess = constrained.get(field);
+                    let raw_correct = metadata_value_equal(field, &raw_guess.value, actual);
+                    let correct = metadata_value_equal(field, &guess.value, actual);
+                    all_correct &= correct;
+                    raw_all_correct &= raw_correct;
 
-                let prediction = predict_field(toa, field, plain);
-
-                let correct = match field {
-                    Field::Distribution => {
-                        prediction.label.split_whitespace().eq(actual.split_whitespace())
+                    let entry = report.fields.entry(field).or_default();
+                    entry.total += 1;
+                    entry.raw_correct += usize::from(raw_correct);
+                    entry.correct += usize::from(correct);
+                    entry.calibration_data.push((guess.confidence, correct));
+                    if raw_guess.value != guess.value {
+                        entry.changed += 1;
+                        if correct && !raw_correct {
+                            entry.corrected += 1;
+                        } else if raw_correct && !correct {
+                            entry.worsened += 1;
+                        }
                     }
-                    _ => prediction.label == actual,
-                };
 
-                report.correct += usize::from(correct);
-                report.total += 1;
-                report.calibration_data.push((prediction.raw_conf, correct));
-                if matches!(field, Field::Frame) {
-                    let arity = primary_arity(&toa.body).0;
-                    let entry = report.per_arity.entry(arity).or_insert((0, 0));
-                    entry.0 += usize::from(correct);
-                    entry.1 += 1;
-                }
+                    let class = entry.per_class.entry(actual.to_string()).or_default();
+                    class.0 += usize::from(correct);
+                    class.1 += 1;
+                    *entry
+                        .confusions
+                        .entry((actual.to_string(), guess.value.clone()))
+                        .or_insert(0) += 1;
 
-                let entry = report.per_class.entry(actual.to_string()).or_insert((0, 0));
-                entry.0 += usize::from(correct);
-                entry.1 += 1;
+                    if matches!(field, Field::Frame) {
+                        let arity = n;
+                        let arity_entry = entry.per_arity.entry(arity).or_default();
+                        arity_entry.0 += usize::from(correct);
+                        arity_entry.1 += 1;
+                    }
 
-                if matches!(field, Field::Distribution) {
-                    let actual_slots = actual.split_whitespace().collect::<Vec<_>>();
-                    let predicted_slots = prediction.label.split_whitespace().collect::<Vec<_>>();
-                    let slot_count = actual_slots.len().max(predicted_slots.len());
-
-                    for slot in 0 .. slot_count {
-                        let slot_correct = actual_slots.get(slot) == predicted_slots.get(slot);
-
-                        report.slot_correct += usize::from(slot_correct);
-                        report.slot_total += 1;
-
-                        let entry = report.per_slot.entry(slot).or_insert((0, 0));
-                        entry.0 += usize::from(slot_correct);
-                        entry.1 += 1;
+                    if matches!(field, Field::Distribution) {
+                        let actual_slots = actual.split_whitespace().collect::<Vec<_>>();
+                        let predicted_slots = guess.value.split_whitespace().collect::<Vec<_>>();
+                        for slot in 0 .. actual_slots.len().max(predicted_slots.len()) {
+                            let slot_correct = actual_slots.get(slot) == predicted_slots.get(slot);
+                            entry.slot_correct += usize::from(slot_correct);
+                            entry.slot_total += 1;
+                            let slot_entry = entry.per_slot.entry(slot).or_default();
+                            slot_entry.0 += usize::from(slot_correct);
+                            slot_entry.1 += 1;
+                        }
                     }
                 }
+                report.joint_total += 1;
+                report.joint_correct += usize::from(all_correct);
+                report.raw_joint_correct += usize::from(raw_all_correct);
             }
             report
         })
-        .reduce(FieldReport::default, FieldReport::merge)
-}
-fn fit_final_models(
-    dict: &[Toa],
-    reports: &HashMap<Field, FieldReport>,
-) -> (HashMap<FieldKey, LogisticRegression>, HashMap<FieldKey, Calibration>) {
-    let results: Vec<_> = Field::ALL
-        .into_par_iter()
-        .map(|field| {
-            let mut models = HashMap::new();
-            let mut calibrations = HashMap::new();
-
-            let report = reports.get(&field).expect("CV report exists");
-            let examples = field_examples(dict, field);
-
-            let global_key = FieldKey { field, arity: None };
-
-            let calibration = Calibration::fit(report.calibration_data.clone(), 20);
-            calibrations.insert(global_key, calibration.clone());
-
-            let plain = train_field_models(&examples, field);
-            models.insert(global_key, plain);
-
-            if matches!(field, Field::Frame) {
-                let arities =
-                    examples.iter().map(|toa| primary_arity(&toa.body).0).collect::<HashSet<_>>();
-
-                for arity in arities {
-                    let arity_examples = examples
-                        .iter()
-                        .copied()
-                        .filter(|toa| primary_arity(&toa.body).0 == arity)
-                        .collect::<Vec<_>>();
-
-                    if !arity_examples.is_empty() {
-                        let arity_plain = train_field_models(&arity_examples, field);
-                        let key = FieldKey { field, arity: Some(arity) };
-
-                        models.insert(key, arity_plain);
-                        calibrations.insert(key, calibration.clone());
-                    }
-                }
+        .reduce(CvReport::default, |mut a, b| {
+            a.joint_correct += b.joint_correct;
+            a.raw_joint_correct += b.raw_joint_correct;
+            a.joint_total += b.joint_total;
+            a.decode_failures += b.decode_failures;
+            for (field, report) in b.fields {
+                let merged = a.fields.remove(&field).unwrap_or_default().merge(report);
+                a.fields.insert(field, merged);
             }
-            (models, calibrations)
+            a
         })
-        .collect();
-
-    let mut all_models = HashMap::new();
-    let mut all_calibrations = HashMap::new();
-
-    for (models, calibrations) in results {
-        all_models.extend(models);
-        all_calibrations.extend(calibrations);
-    }
-
-    (all_models, all_calibrations)
 }
 
 #[derive(Clone, Copy, Debug, Hash, Eq, PartialEq)]
@@ -1195,63 +1732,48 @@ fn model_for_toa<'a>(
     field: Field,
 ) -> &'a LogisticRegression {
     let key = field_key(toa, field);
-
     models
         .get(&key)
-        // A frame arity with no training data falls back to the global frame model.
         .or_else(|| models.get(&FieldKey { field, arity: None }))
         .expect("final model exists")
 }
 
-fn calibration_for_toa<'a>(
-    calibrations: &'a HashMap<FieldKey, Calibration>,
-    toa: &Toa,
+fn calibration_for_field(
+    calibrations: &HashMap<Field, Calibration>,
     field: Field,
-) -> Option<&'a Calibration> {
-    let key = field_key(toa, field);
-
-    calibrations.get(&key).or_else(|| calibrations.get(&FieldKey { field, arity: None }))
+) -> Option<&Calibration> {
+    calibrations.get(&field)
 }
 
 fn al_item_priority(
+    decoded: &DecodedMetadata,
     toa: &Toa,
-    models: &HashMap<FieldKey, LogisticRegression>,
-    calibrations: &HashMap<FieldKey, Calibration>,
-    annotated_heads: &HashSet<&str>,
+    calibrations: &HashMap<Field, Calibration>,
 ) -> f64 {
-    let mut priority = 0.;
-
+    let mut expected_errors = 0.;
     for field in Field::ALL {
         if field.get(toa).is_some() {
             continue;
         }
-        let model = model_for_toa(models, toa, field);
-        let features = field_feature_tokens(toa, field);
-        let pred = predict_field_from_features(toa, field, &features, model);
-        let oov = field_oov_rate(&features, model);
-        let cal = calibration_for_toa(calibrations, toa, field)
-            .map_or(pred.raw_conf, |c| c.calibrate(pred.raw_conf));
-        let uncertainty = 1. - cal;
-        let disagreement = match field {
-            Field::Frame => f64::from(
-                pred.label != guess_frame_heuristic(&toa.body, primary_arity(&toa.body).0),
-            ),
-            Field::Distribution => f64::from(
-                pred.label != guess_distribution_heuristic(toa, primary_arity(&toa.body).0),
-            ),
-            _ => 0.,
-        };
-        let class_rarity = if pred.label == "sI" || pred.label == "hóq" { 0.02 } else { 0.08 };
-        let field_priority =
-            0.20_f64.mul_add(disagreement, 0.35_f64.mul_add(oov, uncertainty)) + class_rarity;
-        priority += field_priority;
+        let raw_confidence = decoded.get(field).confidence;
+        let confidence = calibration_for_field(calibrations, field)
+            .map_or(raw_confidence, |calibration| calibration.calibrate(raw_confidence));
+        expected_errors += 1. - confidence;
     }
+    expected_errors
+}
 
-    if !annotated_heads.contains(toa.head.as_str()) {
-        priority += 0.10;
+fn metadata_value_equal(field: Field, predicted: &str, actual: &str) -> bool {
+    match field {
+        Field::Distribution => predicted.split_whitespace().eq(actual.split_whitespace()),
+        _ => predicted == actual,
     }
+}
 
-    priority
+fn is_complete_annotated(toa: &Toa) -> bool {
+    Field::ALL.iter().all(|&field| {
+        field.get(toa).is_some_and(|value| field_training_value_valid(toa, field, value))
+    })
 }
 
 fn write_top_tokens(
@@ -1265,173 +1787,288 @@ fn write_top_tokens(
     for (class_name, tokens) in model.top_tokens_per_class(n) {
         let formatted: Vec<String> = tokens
             .iter()
-            .map(|(t, w)| {
-                let count = token_counts.get(t).copied().unwrap_or(0);
-                format!("{w:4.2} {count:5} {t}")
+            .map(|(token, weight)| {
+                let count = token_counts.get(token).copied().unwrap_or(0);
+                format!("{weight:4.2} {count:5} {token}")
             })
             .collect();
-
         writeln!(out, "  {class_name:12} {}", formatted.join("\n               "))?;
     }
     writeln!(out)
 }
 
+#[derive(Clone)]
+struct QueueItem {
+    priority: f64,
+    head: String,
+    id: String,
+    date: String,
+    body: String,
+    fields: Vec<String>,
+    missing: Vec<Field>,
+}
+
 pub fn run(dict: &[Toa]) -> io::Result<()> {
-    println!("\nguessing");
+    println!("\nguessing (v3: metadata-masked + constrained decoding)");
     let start = Instant::now();
     fs::create_dir_all("data")?;
     let mut out = fs::File::create("data/guesses.txt")?;
 
-    let complete_annotated = dict
+    let base_count = dict.iter().filter(|toa| base_candidate(toa)).count();
+    let arity_inconsistent = dict
         .iter()
-        .filter(|t| {
-            !t.warn
-                && t.scope == "en"
-                && !t.head.ends_with('-')
-                && (1 ..= 3).contains(&primary_arity(&t.body).0)
-                && arity_metadata_consistent(t)
-                && Field::ALL.iter().all(|field| {
-                    field.get(t).is_some_and(|value| match field {
-                        Field::Frame => valid_frame_value(value, primary_arity(&t.body).0),
-                        _ => field.valid_value(value),
-                    })
+        .filter(|toa| {
+            !toa.warn
+                && toa.scope == "en"
+                && !toa.head.ends_with('-')
+                && (1 ..= 3).contains(&primary_arity(&toa.body).0)
+                && !arity_metadata_consistent(toa)
+        })
+        .count();
+    let frame_arity_mismatches = dict
+        .iter()
+        .filter(|toa| {
+            base_candidate(toa)
+                && toa.frame.as_deref().is_some_and(|frame| {
+                    frame.split_whitespace().count() != primary_arity(&toa.body).0
                 })
         })
-        .collect::<Vec<_>>();
+        .count();
+    let distribution_arity_mismatches = dict
+        .iter()
+        .filter(|toa| {
+            base_candidate(toa)
+                && toa.distribution.as_deref().is_some_and(|distribution| {
+                    distribution.split_whitespace().count() != primary_arity(&toa.body).0
+                })
+        })
+        .count();
+    let invalid_values =
+        dict.iter().filter(|toa| base_candidate(toa) && !annotation_values_valid(toa)).count();
+    let constraint_conflicts = dict
+        .iter()
+        .filter(|toa| {
+            base_candidate(toa)
+                && annotation_values_valid(toa)
+                && !metadata_constraints_compatible_toa(toa)
+        })
+        .count();
 
-    writeln!(out, "=== PRODUCTION-SHAPED 10-FOLD CV ===")?;
+    let eligible: Vec<&Toa> = dict
+        .iter()
+        .filter(|toa| base_candidate(toa) && metadata_constraints_compatible_toa(toa))
+        .collect();
+    let complete: Vec<&Toa> =
+        eligible.iter().copied().filter(|toa| is_complete_annotated(toa)).collect();
+
+    writeln!(out, "=== 10-FOLD CV ===")?;
+    writeln!(out, "base candidates: {base_count}")?;
+    writeln!(out, "eligible training entries: {}", eligible.len())?;
+    writeln!(out, "complete constraint-compatible CV examples: {}", complete.len())?;
     writeln!(
         out,
-        "Each fold groups identical heads together; the target field is hidden, while other \
-         metadata remains available as features."
+        "entries with body/frame/distribution arity inconsistencies: {arity_inconsistent} \
+         (reported, never rewritten)"
     )?;
-    writeln!(out, "complete examples (all four fields present): {}", complete_annotated.len())?;
-    let flags = features();
-    writeln!(out, "feature_flags: {flags:?}")?;
+    writeln!(out, "  frame/body arity mismatches: {frame_arity_mismatches}")?;
+    writeln!(out, "  distribution/body arity mismatches: {distribution_arity_mismatches}")?;
+    for field in Field::ALL {
+        writeln!(
+            out,
+            "  {} usable training labels: {}",
+            field.name(),
+            field_examples(dict, field).len()
+        )?;
+    }
+    writeln!(out, "entries with invalid present metadata values excluded: {invalid_values}")?;
+    writeln!(
+        out,
+        "entries violating the supplied hard constraints excluded: {constraint_conflicts}"
+    )?;
+    writeln!(out, "feature_flags: {:?}", features())?;
+    writeln!(out)?;
+    writeln!(out, "=== ANNOTATION ISSUES ===")?;
+    for toa in dict.iter().filter(|toa| {
+        !toa.warn
+            && toa.scope == "en"
+            && !toa.head.ends_with('-')
+            && (1 ..= 3).contains(&primary_arity(&toa.body).0)
+            && (!arity_metadata_consistent(toa)
+                || !annotation_values_valid(toa)
+                || !metadata_constraints_compatible_toa(toa))
+    }) {
+        writeln!(
+            out,
+            "{} #{}:\n    body_arity={} outside_parentheses={} frame_arity={:?} \
+             distribution_arity={:?}\n    arity_ok={} values_ok={} constraints_ok={}\n    \
+             frame={:?} distribution={:?} pronoun={:?} subject={:?}\n  {}",
+            toa.head,
+            toa.id,
+            primary_arity(&toa.body).0,
+            primary_arity_outside_parentheses(&toa.body),
+            toa.frame.as_deref().map(|value| value.split_whitespace().count()),
+            toa.distribution.as_deref().map(|value| value.split_whitespace().count()),
+            arity_metadata_consistent(toa),
+            annotation_values_valid(toa),
+            metadata_constraints_compatible_toa(toa),
+            toa.frame,
+            toa.distribution,
+            toa.pronoun,
+            toa.subject,
+            toa.body
+        )?;
+    }
+    writeln!(out)?;
+    writeln!(out, "metadata_visibility: NONE (frame, distribution, pronoun, subject)")?;
     writeln!(out)?;
 
-    println!("- 10fold cv for everything");
-    let mut reports = HashMap::new();
+    println!("- joint production-shaped cross-validation");
+    let cv = grouped_joint_cv(&complete, &eligible, 10);
+    if cv.joint_total == 0 {
+        writeln!(out, "CV unavailable: no complete, valid examples")?;
+    }
+    writeln!(
+        out,
+        "joint exact accuracy: constrained {:5.1}% ({}/{}); independent {:5.1}%",
+        percentage(cv.joint_correct, cv.joint_total),
+        cv.joint_correct,
+        cv.joint_total,
+        percentage(cv.raw_joint_correct, cv.joint_total)
+    )?;
+    writeln!(out, "CV decode failures: {}", cv.decode_failures)?;
+
+    let mut calibrations = HashMap::<Field, Calibration>::new();
     for field in Field::ALL {
-        let examples = field_examples(dict, field);
-        let report = per_field_cv(&examples, field, 10);
-        let pct =
-            if report.total == 0 { 0. } else { 100. * report.correct as f64 / report.total as f64 };
+        let report = cv.fields.get(&field).cloned().unwrap_or_default();
+        let pct = percentage(report.correct, report.total);
+        let raw_pct = percentage(report.raw_correct, report.total);
+        writeln!(
+            out,
+            "{}: constrained {:5.1}% ({}/{}); independent {:5.1}%",
+            field.name(),
+            pct,
+            report.correct,
+            report.total,
+            raw_pct
+        )?;
+
+        if matches!(field, Field::Frame) {
+            let mut arities = report.per_arity.iter().collect::<Vec<_>>();
+            arities.sort_by_key(|(arity, _)| **arity);
+            for (arity, (correct, total)) in arities {
+                writeln!(
+                    out,
+                    "  arity {arity:<2} {:5.1}% ({correct}/{total})",
+                    percentage(*correct, *total)
+                )?;
+            }
+        }
 
         if matches!(field, Field::Distribution) {
             writeln!(
                 out,
-                "{}: exact {:5.1}% ({}/{}) [training examples: {}]",
-                field.name(),
-                pct,
-                report.correct,
-                report.total,
-                examples.len()
-            )?;
-
-            let slot_pct = if report.slot_total == 0 {
-                0.
-            } else {
-                100. * report.slot_correct as f64 / report.slot_total as f64
-            };
-
-            writeln!(
-                out,
                 "  per-slot: {:5.1}% ({}/{})",
-                slot_pct, report.slot_correct, report.slot_total
+                percentage(report.slot_correct, report.slot_total),
+                report.slot_correct,
+                report.slot_total
             )?;
-
             let mut slots = report.per_slot.iter().collect::<Vec<_>>();
-            slots.sort_by_key(|&(slot, _)| *slot);
-
+            slots.sort_by_key(|(slot, _)| **slot);
             for (slot, (correct, total)) in slots {
                 writeln!(
                     out,
-                    "  slot {:<2}   {:5.1}% ({correct}/{total})",
+                    "  slot {:<2} {:5.1}% ({correct}/{total})",
                     slot + 1,
-                    100. * *correct as f64 / *total as f64
+                    percentage(*correct, *total)
                 )?;
-            }
-        } else {
-            writeln!(
-                out,
-                "{}: {:5.1}% ({}/{}) [training examples: {}]",
-                field.name(),
-                pct,
-                report.correct,
-                report.total,
-                examples.len()
-            )?;
-            if matches!(field, Field::Frame) {
-                let mut arities = report.per_arity.iter().collect::<Vec<_>>();
-                arities.sort_by_key(|&(arity, _)| *arity);
-
-                for (arity, (correct, total)) in arities {
-                    writeln!(
-                        out,
-                        "  arity {arity:<2} {:5.1}% ({correct}/{total})",
-                        100. * *correct as f64 / *total as f64
-                    )?;
-                }
             }
         }
 
+        writeln!(
+            out,
+            "  constraint effects: changed {}, corrected {}, worsened {}",
+            report.changed, report.corrected, report.worsened
+        )?;
+        let macro_recall = if report.per_class.is_empty() {
+            0.
+        } else {
+            report
+                .per_class
+                .values()
+                .map(|(correct, total)| percentage(*correct, *total))
+                .sum::<f64>()
+                / report.per_class.len() as f64
+        };
+        writeln!(
+            out,
+            "  macro class recall: {:5.1}% ({} classes)",
+            macro_recall,
+            report.per_class.len()
+        )?;
         let mut classes = report.per_class.iter().collect::<Vec<_>>();
-        classes.sort_by_key(|&(class, _)| class.clone());
-
+        classes.sort_by_key(|(class, _)| (*class).clone());
         for (class, (correct, total)) in classes {
             writeln!(
                 out,
                 "  {class:12} {:5.1}% ({correct}/{total})",
-                100. * *correct as f64 / *total as f64
+                percentage(*correct, *total)
             )?;
         }
-
+        let mut common_confusions = report
+            .confusions
+            .iter()
+            .filter(|((actual, predicted), _)| actual != predicted)
+            .collect::<Vec<_>>();
+        common_confusions.sort_by(|left, right| right.1.cmp(left.1));
+        common_confusions.truncate(8);
+        if !common_confusions.is_empty() {
+            writeln!(out, "  most common confusions (actual -> predicted):")?;
+            for ((actual, predicted), count) in common_confusions {
+                writeln!(out, "    {actual} -> {predicted}: {count}")?;
+            }
+        }
+        calibrations.insert(field, Calibration::fit(report.calibration_data, 20));
         writeln!(out)?;
-
-        reports.insert(field, report);
     }
 
+    println!("- rule-based baselines");
     let frame_examples = field_examples(dict, Field::Frame);
     let heuristic_frame = frame_examples
         .iter()
-        .filter(|t| {
-            let guessed = guess_frame_heuristic(&t.body, primary_arity(&t.body).0);
-            t.frame.as_deref() == Some(guessed.as_str())
+        .filter(|toa| {
+            let guessed = guess_frame_heuristic(&toa.body, primary_arity(&toa.body).0);
+            toa.frame.as_deref() == Some(guessed.as_str())
         })
         .count();
-
     let distribution_examples = field_examples(dict, Field::Distribution);
-    let heuristic_dist = distribution_examples
+    let heuristic_distribution = distribution_examples
         .iter()
-        .filter(|t| {
-            let guessed = guess_distribution_heuristic(t, primary_arity(&t.body).0);
-            t.distribution.as_deref() == Some(guessed.as_str())
+        .filter(|toa| {
+            let guessed = guess_distribution_heuristic(toa, primary_arity(&toa.body).0);
+            toa.distribution.as_deref() == Some(guessed.as_str())
         })
         .count();
-
-    println!("- heuristic frames/distributions");
     writeln!(out, "=== RULE-BASED BASELINES ===")?;
     writeln!(
         out,
         "frame heuristic: {:5.1}% ({}/{})",
-        100. * heuristic_frame as f64 / frame_examples.len() as f64,
+        percentage(heuristic_frame, frame_examples.len()),
         heuristic_frame,
         frame_examples.len()
     )?;
     writeln!(
         out,
         "distribution heuristic: {:5.1}% ({}/{})",
-        100. * heuristic_dist as f64 / distribution_examples.len() as f64,
-        heuristic_dist,
+        percentage(heuristic_distribution, distribution_examples.len()),
+        heuristic_distribution,
         distribution_examples.len()
     )?;
     writeln!(out)?;
 
-    let (models, calibrations) = fit_final_models(dict, &reports);
+    println!("- fitting final models");
+    let models = fit_models(&eligible);
 
     writeln!(out, "=== TOP TOKENS ===")?;
-
     writeln!(out, "frame (pooled across arities):")?;
     write_top_tokens(
         &mut out,
@@ -1443,10 +2080,9 @@ pub fn run(dict: &[Toa]) -> io::Result<()> {
 
     let mut frame_arities: Vec<usize> = models
         .keys()
-        .filter_map(|k| (k.field == Field::Frame).then_some(k.arity).flatten())
+        .filter_map(|key| (key.field == Field::Frame).then_some(key.arity).flatten())
         .collect();
     frame_arities.sort_unstable();
-
     for arity in frame_arities {
         writeln!(out, "frame (arity {arity}):")?;
         write_top_tokens(
@@ -1457,142 +2093,135 @@ pub fn run(dict: &[Toa]) -> io::Result<()> {
             10,
         )?;
     }
-
     for field in [Field::Distribution, Field::Pronoun, Field::Subject] {
-        let model = &models[&FieldKey { field, arity: None }];
-        write_top_tokens(&mut out, field, model, &token_entry_counts(dict, field, None), 10)?;
-    }
-    writeln!(out)?;
-
-    writeln!(out, "=== CALIBRATION ===")?;
-    for field in Field::ALL {
-        let key = FieldKey { field, arity: None };
-        let calibration = &calibrations[&key];
-
-        if matches!(field, Field::Frame) {
-            writeln!(out, "frame (pooled across arities):")?;
-        } else {
-            writeln!(out, "{}:", field.name())?;
-        }
-
-        for &(raw, cal) in &calibration.breakpoints {
-            writeln!(out, "  raw {:.0}% -> {:.0}%", 100. * raw, 100. * cal)?;
-        }
-    }
-    writeln!(out)?;
-
-    println!("- training data sanity check");
-    writeln!(out, "=== TRAINING-DATA SANITY CHECK ===")?;
-    for field in Field::ALL {
-        let examples = field_examples(dict, field);
-
-        let (correct, total) = examples
-            .par_iter()
-            .map(|toa| {
-                let actual = field.get(toa).unwrap();
-                let model = model_for_toa(&models, toa, field);
-                let prediction = predict_field(toa, field, model);
-
-                let is_correct = match field {
-                    Field::Distribution => {
-                        prediction.label.split_whitespace().eq(actual.split_whitespace())
-                    }
-                    _ => prediction.label == actual,
-                };
-
-                (usize::from(is_correct), 1)
-            })
-            .reduce(|| (0, 0), |a, b| (a.0 + b.0, a.1 + b.1));
-
-        writeln!(
-            out,
-            "{}: {:5.1}% ({}/{})",
-            field.name(),
-            100. * correct as f64 / f64::from(total),
-            correct,
-            total
+        write_top_tokens(
+            &mut out,
+            field,
+            &models[&FieldKey { field, arity: None }],
+            &token_entry_counts(dict, field, None),
+            10,
         )?;
     }
+
+    writeln!(out, "=== CALIBRATION (AFTER CONSTRAINED OOF DECODING) ===")?;
+    for field in Field::ALL {
+        writeln!(out, "{}:", field.name())?;
+        if let Some(calibration) = calibrations.get(&field) {
+            for &(raw, calibrated) in &calibration.breakpoints {
+                writeln!(out, "  raw {:.0}% -> {:.0}%", raw * 100., calibrated * 100.)?;
+            }
+        }
+    }
     writeln!(out)?;
 
-    println!("- writing guesses");
+    println!("- generating missing metadata guesses");
     writeln!(out, "=== GUESSES FOR ENTRIES NEEDING METADATA ===")?;
 
-    let mut guesses_to_write: Vec<_> = dict
-        .par_iter()
-        .filter(|t| {
-            !t.warn
-                && t.scope == "en"
-                && !t.head.ends_with('-')
-                && (1 ..= 3).contains(&primary_arity(&t.body).0)
-                && arity_metadata_consistent(t)
-                && Field::ALL.iter().any(|field| field.get(t).is_none())
-        })
-        .filter_map(|toa| {
-            let mut fields_str = Vec::new();
-            let mut missing_fields = Vec::new();
+    let mut queue = Vec::<QueueItem>::new();
+    let mut blocked = Vec::<String>::new();
+    for toa in dict.iter().filter(|toa| {
+        base_candidate(toa) && Field::ALL.iter().any(|&field| field.get(toa).is_none())
+    }) {
+        // Do not guess around a structurally inconsistent annotation. The
+        // body is the arity reference; the user must resolve the existing
+        // metadata manually before this entry becomes guessable.
+        if !arity_metadata_consistent(toa) {
+            blocked.push(format!(
+                "{} #{}: frame/distribution arity does not match body (body={}, frame={:?}, \
+                 distribution={:?}); manual review required",
+                toa.head,
+                toa.id,
+                primary_arity(&toa.body).0,
+                toa.frame.as_deref().map(|value| value.split_whitespace().count()),
+                toa.distribution.as_deref().map(|value| value.split_whitespace().count())
+            ));
+            continue;
+        }
 
-            for field in Field::ALL {
-                if field.get(toa).is_some() {
-                    continue;
-                }
-                let model = model_for_toa(&models, toa, field);
-                let feature_tokens = field_feature_tokens(toa, field);
-                let prediction = predict_field_from_features(toa, field, &feature_tokens, model);
-                let oov = field_oov_rate(&feature_tokens, model);
-                let calibration = calibration_for_toa(&calibrations, toa, field);
+        if !annotation_values_valid(toa) || !metadata_constraints_compatible_toa(toa) {
+            blocked.push(format!(
+                "{} #{}: present metadata is invalid or violates a supplied constraint",
+                toa.head, toa.id
+            ));
+            continue;
+        }
 
-                let confidence =
-                    calibration.map_or(prediction.raw_conf, |c| c.calibrate(prediction.raw_conf));
-                fields_str.push(format!(
-                    "  {} = {} ({:.0}%, oov {:.0}%)",
-                    field.name(),
-                    prediction.label,
-                    confidence * 100.,
-                    oov * 100.
-                ));
-                missing_fields.push(field);
+        let scores = score_entry(toa, &models);
+        let decoded = match constrained_decode(
+            &scores,
+            KnownMetadata::from_toa(toa),
+            primary_arity(&toa.body).0,
+        ) {
+            Ok(decoded) => decoded,
+            Err(error) => {
+                blocked.push(format!("{} #{}: {error}", toa.head, toa.id));
+                continue;
             }
-            if fields_str.is_empty() {
-                None
-            } else {
-                let priority = al_item_priority(
-                    toa,
-                    &models,
-                    &calibrations,
-                    &HashSet::from_iter(complete_annotated.iter().map(|t| t.head.as_str())),
-                );
-                Some((priority, toa, fields_str, missing_fields))
+        };
+
+        let mut fields = Vec::new();
+        let mut missing = Vec::new();
+        for field in Field::ALL {
+            if field.get(toa).is_some() {
+                continue;
             }
-        })
-        .collect();
+            let guess = decoded.get(field);
+            let calibration = calibrations.get(&field);
+            let confidence = calibration
+                .map_or(guess.confidence, |calibration| calibration.calibrate(guess.confidence));
+            let feature_sets = field_feature_tokens(toa, field);
+            let model = model_for_toa(&models, toa, field);
+            let oov = field_oov_rate(&feature_sets, model);
+            fields.push(format!(
+                "  {} = {} ({:.0}%, oov {:.0}%)",
+                field.name(),
+                guess.value,
+                confidence * 100.,
+                oov * 100.
+            ));
+            missing.push(field);
+        }
 
-    // Sort descending by priority score (highest priority / most uncertain
-    // first)
-    guesses_to_write.sort_by(|a, b| b.0.partial_cmp(&a.0).unwrap_or(std::cmp::Ordering::Equal));
+        let priority = al_item_priority(&decoded, toa, &calibrations);
+        queue.push(QueueItem {
+            priority,
+            head: toa.head.clone(),
+            id: toa.id.clone(),
+            date: toa.date.get(.. 10).unwrap_or(&toa.date).to_string(),
+            body: toa.body.clone(),
+            fields,
+            missing,
+        });
+    }
 
-    let mut guessed = 0;
+    queue.sort_by(|left, right| {
+        right.priority.partial_cmp(&left.priority).unwrap_or(Ordering::Equal)
+    });
     let mut per_field_count = HashMap::<Field, usize>::new();
-
-    for (priority, toa, fields_str, missing_fields) in guesses_to_write {
-        guessed += 1;
-        for field in missing_fields {
-            *per_field_count.entry(field).or_insert(0) += 1;
+    for item in &queue {
+        for field in &item.missing {
+            *per_field_count.entry(*field).or_insert(0) += 1;
         }
         writeln!(
             out,
             "{} #{} {} priority={:.2} ->\n{}\n  {}",
-            toa.head,
-            toa.id,
-            &toa.date[.. 10],
-            priority,
-            fields_str.join("\n"),
-            toa.body
+            item.head,
+            item.id,
+            item.date,
+            item.priority,
+            item.fields.join("\n"),
+            item.body
         )?;
     }
 
     writeln!(out)?;
-    writeln!(out, "entries needing metadata: {guessed}")?;
+    writeln!(out, "=== ENTRIES BLOCKED FROM GUESSING ===")?;
+    for item in &blocked {
+        writeln!(out, "{item}")?;
+    }
+    writeln!(out)?;
+    writeln!(out, "entries needing metadata: {}", queue.len())?;
+    writeln!(out, "entries blocked: {}", blocked.len())?;
     for field in Field::ALL {
         writeln!(
             out,
@@ -1602,6 +2231,167 @@ pub fn run(dict: &[Toa]) -> io::Result<()> {
         )?;
     }
 
-    eprintln!("- done guessing {guessed} in {:?}", start.elapsed());
+    eprintln!("- done guessing {} in {:?}", queue.len(), start.elapsed());
     Ok(())
+}
+
+fn percentage(correct: usize, total: usize) -> f64 {
+    if total == 0 { 0. } else { 100. * correct as f64 / total as f64 }
+}
+
+#[cfg(test)]
+mod constraint_tests {
+    use super::*;
+
+    #[test]
+    fn arity_detection_handles_dictionary_punctuation() {
+        assert_eq!(primary_arity("▯ expresses love (i.e. love via longing) towards ▯.").0, 2);
+        assert_eq!(primary_arity("▯ may modify/... ▯ (has write permissions)").0, 2);
+        assert_eq!(primary_arity("▯ observes statute/custom/holiday, etc. for ▯").0, 2);
+        assert_eq!(primary_arity("▯ is a knuckle; ▯ is a finger or toe joint.").0, 1);
+        assert_eq!(primary_arity("▯ is beautifully sad; ▯ is sadness-inducing.").0, 1);
+    }
+
+    #[test]
+    fn parenthetical_placeholders_are_reported_separately() {
+        let body = "▯ is the number satisfying property ▯ (among ▯).";
+        assert_eq!(primary_arity(body).0, 3);
+        assert_eq!(primary_arity_outside_parentheses(body), 2);
+    }
+
+    #[test]
+    fn question_alternatives_do_not_add_placeholder_counts() {
+        assert_eq!(primary_arity("What does ▯ sound like? How does ▯ sound?").0, 1);
+        assert_eq!(primary_arity("What does ▯ taste like? How does ▯ taste?").0, 1);
+        assert_eq!(primary_arity("What does ▯ look like? How does ▯ look?").0, 1);
+        assert_eq!(primary_arity("What is ▯ like? What impressions does ▯ give off?").0, 1);
+    }
+
+    #[test]
+    fn semicolon_alternatives_do_not_add_placeholder_counts() {
+        assert_eq!(
+            primary_arity("▯ is beautifully sad; ▯ is both beautiful and sadness-inducing.").0,
+            1
+        );
+        assert_eq!(primary_arity("▯ is a beech mushroom. ▯ is Hypsizygus tessulatus.").0, 1);
+        assert_eq!(primary_arity("▯ is a knuckle; ▯ is a finger or toe joint.").0, 1);
+    }
+
+    #[test]
+    fn punctuation_segments_keep_the_largest_single_definition() {
+        assert_eq!(primary_arity("▯ expresses love towards ▯; ▯ is love.").0, 2);
+        assert_eq!(primary_arity("▯ and ▯ are in relation ▯ with the same things.").0, 3);
+        assert_eq!(primary_arity("▯ is a thing (i.e. a concept). ▯ is a something.").0, 1);
+    }
+
+    #[test]
+    fn abbreviations_do_not_split_a_definition() {
+        assert_eq!(primary_arity("▯ expresses love (i.e. love via longing) towards ▯.").0, 2);
+        assert_eq!(primary_arity("▯ is a fruit, etc. ▯ may be edible.").0, 2);
+        assert_eq!(primary_arity("▯ is e.g. a tree. ▯ is a plant.").0, 1);
+    }
+
+    #[test]
+    fn parenthetical_examples_and_abbreviations_keep_all_slots() {
+        assert_eq!(primary_arity("▯ is an L2 / non-native language of ▯.").0, 2);
+        assert_eq!(primary_arity("▯ observes statute/custom/holiday, etc. for ▯").0, 2);
+    }
+
+    #[test]
+    fn arity_validation_requires_every_present_field_to_match_the_body() {
+        assert!(arity_values_consistent(2, Some("c 1i"), Some("d n")));
+        assert!(!arity_values_consistent(2, Some("c"), Some("d n")));
+        assert!(!arity_values_consistent(2, Some("c 1i"), Some("d")));
+        assert!(!arity_values_consistent(2, Some("c"), Some("d")));
+        assert!(arity_values_consistent(2, Some("c 1i"), None));
+        assert!(arity_values_consistent(2, None, Some("d n")));
+        assert!(arity_values_consistent(2, None, None));
+    }
+
+    #[test]
+    fn raı_pronoun_is_retained_but_not_generalized() {
+        assert!(pronoun_annotation_valid("raı", "ráı"));
+        assert!(!pronoun_annotation_valid("other", "ráı"));
+        assert!(!VALID_PRONOUNS.contains(&"ráı"));
+    }
+
+    #[test]
+    fn pronoun_constraint_is_one_way() {
+        assert!(!metadata_constraints_compatible(&KnownMetadata {
+            pronoun: Some("hó"),
+            subject: Some("sE"),
+            ..KnownMetadata::default()
+        }));
+        assert!(!metadata_constraints_compatible(&KnownMetadata {
+            pronoun: Some("máq"),
+            subject: Some("sP"),
+            ..KnownMetadata::default()
+        }));
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            pronoun: Some("hó"),
+            subject: Some("sA"),
+            ..KnownMetadata::default()
+        }));
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            pronoun: Some("tá"),
+            subject: Some("sE"),
+            ..KnownMetadata::default()
+        }));
+        // sA/sI do not force either of the two specially constrained pronouns.
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            pronoun: Some("tá"),
+            subject: Some("sA"),
+            ..KnownMetadata::default()
+        }));
+    }
+
+    #[test]
+    fn frame_distribution_arity_is_validated_separately_from_slot_constraints() {
+        // The slot constraint cannot compare different slot positions. The
+        // strict body/frame/distribution arity validator handles this case.
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            frame: Some("c 1i"),
+            distribution: Some("n"),
+            ..KnownMetadata::default()
+        }));
+        assert!(!arity_values_consistent(2, Some("c 1i"), Some("n")));
+    }
+
+    #[test]
+    fn frame_distribution_constraint_is_one_way() {
+        assert!(!metadata_constraints_compatible(&KnownMetadata {
+            frame: Some("c 1i"),
+            distribution: Some("d n"),
+            ..KnownMetadata::default()
+        }));
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            frame: Some("c 1i"),
+            distribution: Some("d d"),
+            ..KnownMetadata::default()
+        }));
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            frame: Some("c"),
+            distribution: Some("n"),
+            ..KnownMetadata::default()
+        }));
+        assert!(metadata_constraints_compatible(&KnownMetadata {
+            frame: Some("c"),
+            distribution: Some("d"),
+            ..KnownMetadata::default()
+        }));
+    }
+
+    #[test]
+    fn frame_distribution_decoder_rejects_known_arity_mismatches() {
+        let scores = EntryScores {
+            frame: ClassScores::default(),
+            distribution: vec![ClassScores::default()],
+            pronoun: ClassScores::default(),
+            subject: ClassScores::default(),
+        };
+
+        assert!(decode_frame_distribution(&scores, Some("c c"), None, 1).is_err());
+        assert!(decode_frame_distribution(&scores, None, Some("d d"), 1).is_err());
+        assert!(decode_frame_distribution(&scores, Some("c"), Some("d d"), 1).is_err());
+    }
 }
