@@ -8629,7 +8629,7 @@ cıkınam [(c) (d) máq sI] @Laqme 2024-10-11 #DfU781nTq $en +1
 cıkınamkea @jiqci 2025-01-29 #okmWWK-N_ $en ±
 [t]predicate: ▯ is a toaster.
 
-cıko [(c c) (d d) tá sF] @official 2026-12-05 #ofwWPtCDJbH $en ± %⚠,ordinality
+cıko [(c c) (d n) tá sF] @official 2026-12-15 #SI_C-kvR- $en ± %⚠,ordinality
 [t]predicate: [g]‘sixth’; ▯ is sixth among ▯.
 
 cıko @jiqci 2023-07-31 #na32ztylIL $pl ± %⚠,ordinality
@@ -16246,7 +16246,7 @@ dıaıjue @fagri 2020-01-06 #h0oNtKf0s $en +1
 dıaıkata @akesi 2020-02-02 #BFFNAhYIv $en ±
 [t]predicate: [g]‘seven’; ▯ is a seven (cards)
 
-dıaıko [(c c) (d) tá sF] @official 2026-12-05 #Xmf_NDDaJkh $en ± %⚠,ordinality
+dıaıko [(c c) (d n) tá sF] @official 2026-12-15 #TWB8P47-gn $en ± %⚠,ordinality
 [t]predicate: [g]‘seventh’; ▯ is seventh among ▯.
 
 dıaıko @jiqci 2023-07-31 #-cgif_UvSb $pl ± %⚠,ordinality
@@ -20434,7 +20434,7 @@ fea [(c c) (d d) hó sA] @robintown 2024-09-07 #TWsvf5TYp $en +2
 [t]predicate: [g]‘endure’; ▯ endures/withstands ▯.
   robintown (2024-09-07): keywords: weathers, bears
 
-fea [(c c 1i) (d d) tá sI] @official 2026-12-05 #hb9gOuX7VWN $en ±
+fea [(c c 1i) (d d d) tá sI] @official 2026-12-15 #TC9sLw2iBX $en ±
 [t]predicate: [g]‘endure’; ▯ endures satisfying property ▯ keeping up property ▯.
 
 fea @jiqci 2023-07-31 #aP7qppMmX $pl ±
@@ -20701,7 +20701,7 @@ fejue @Xeizzen 2019-01-26 #wNxBm0gnF $en ±
 fekata @akesi 2020-02-02 #Xxxl_4rAs $en ±
 [t]predicate: [g]‘five’; ▯ is a five (cards)
 
-feko [(c c) (d d) tá sF] @official 2026-12-05 #EtzLUYnQEl2 $en ± %⚠,ordinality
+feko [(c c) (d n) tá sF] @official 2026-12-15 #cm-JYsYLWb $en ± %⚠,ordinality
 [t]predicate: [g]‘fifth’; ▯ is fifth among ▯.
 
 feko @el 2022-07-10 #mmLEIgFjA $tok ± %⚠,ordinality
@@ -23704,7 +23704,7 @@ geneamerıoq @Ilmen 2025-02-14 #YpXLuqrhM $en ±
 genearıoq @Ilmen 2025-02-14 #99leO_JhL $en ±
 [t]predicate: ▯ is an allele of gene ▯.
 
-geneutom @Snow 2023-05-22 #vu5qsV_ob $en ±
+geneutom [(c) (d) máq sI] @Snow 2023-05-22 #vu5qsV_ob $en ±
 [t]predicate: [g]‘neutrino’; ▯is a neutrino.
 
 geno @uakci 2022-04-15 #t57SYzh9k $en ±
@@ -26437,7 +26437,7 @@ guanuekao @jiqci 2023-07-13 #Qk7Bc-8wb $en ±
   jiqci (2023-07-13): **guanuekao** **soıcıa** - peace/non-agression treaty
   jiqci (2023-07-13): *to satisfy RELATION ▯
 
-guao [(c) (d d) máq sI] @official 2026-12-05 #yV3X9q_ZaRt $en ±
+guao [(c) (d) máq sI] @official 2026-12-15 #oV1LSogFrr $en ±
 [t]predicate: [g]‘furcation’; ▯ is a furcation/fork/intersection/junction.
 
 guao @jiqci 2023-07-31 #wBHA1LgSOm $pl ±
@@ -27165,7 +27165,7 @@ gukata @akesi 2020-02-02 #cPCqS0Xxq $en ±
 gukıkoe @Laqme 2024-04-26 #f6TGcFanY $en ±
 [t]predicate: [g]‘double-click’; ▯ (agent) double-clicks / double-taps ▯.
 
-guko [(c c) (d d) tá sF] @official 2026-12-05 #CWKHUUBptrA $en ± %⚠,ordinality
+guko [(c c) (d n) tá sF] @official 2026-12-15 #ZaQivVlx5V $en ± %⚠,ordinality
 [t]predicate: [g]‘second’; ▯ is second among ▯.
 
 guko @el 2022-07-10 #QqmUv7f4C $tok ± %⚠,ordinality
@@ -28469,7 +28469,7 @@ haq @SuperSpaceNiM 2024-08-11 #byVEt1Go2 $ru ±
 haq @uakci 2019-04-15 #0WSyH_1EW $toa -1
 = #tıao #chuq
 
-haqbaı [(c c) (d) hó sA] @official 2026-12-05 #0jX3heK0v9v $en ± %action
+haqbaı [(c c) (d d) hó sA] @official 2026-12-15 #I3liMBaglT $en ± %action
 [t]predicate: [g]‘prepare.food’; ▯ prepares food / cooks ▯.
 
 haqbaı @el 2022-07-10 #b2EnYVCuY $tok ± %action
@@ -29085,7 +29085,7 @@ heıjue @fagri 2020-01-06 #QY5rd8zCT $en +1
 heıkata @akesi 2020-02-02 #IGEl_yv-Z $en ±
 [t]predicate: [g]‘ten’; ▯ is a ten (cards)
 
-heıko [(c c) (d d) tá sF] @official 2026-12-05 #WdESMNvuL0m $en ± %⚠,ordinality
+heıko [(c c) (d n) tá sF] @official 2026-12-15 #6ZlHLcA4z9 $en ± %⚠,ordinality
 [t]predicate: [g]‘tenth’; ▯ is tenth among ▯.
 
 heıko @jiqci 2023-07-31 #H-ay2gfwpk $pl ± %⚠,ordinality
@@ -38133,7 +38133,7 @@ jokaqgı @Machy 2021-10-07 #8DppilMeW $en +1
 jokata @akesi 2020-02-02 #Srmx2DxS5 $en ±
 [t]predicate: [g]‘four’; ▯ is a four (cards)
 
-joko [(c c) (d) tá sF] @official 2026-12-05 #93unKdgqeb $en ± %⚠,ordinality
+joko [(c c) (d n) tá sF] @official 2026-12-15 #0NXL5Jr2od $en ± %⚠,ordinality
 [t]predicate: [g]‘fourth’; ▯ is fourth among ▯.
 
 joko @el 2022-07-10 #vWGBYwI0o $tok ± %⚠,ordinality
@@ -48682,7 +48682,7 @@ lıq'aı @seaqtaq 2020-01-31 #z1R3wlChc $en -1
 [t]predicate: ▯ is feminine.
   seaqtaq (2021-07-25): /presents femme
 
-lıq'ocha [(c) (d d) hó sI] @official 2026-12-05 #nfbd6H7Bkrf $en ±
+lıq'ocha [(c) (d) hó sI] @official 2026-12-15 #r99dxxr42Y $en ±
 [t]predicate: [g]‘woman’; ▯ is a female human; ▯ is a woman.
 
 lıq'ocha @jiqci 2023-07-31 #rimVqX4Ef_ $pl ±
@@ -50862,7 +50862,7 @@ lumuoıhapoıjıaıhoa @Ilmen 2019-10-07 #7pxBNk9Do $en -1
 lunha @uakci 2022-04-28 #2wBvbCZDI $en ±
 [t]predicate: [g]‘vow’; ▯ promises/assures/threatens/vows/swears that ▯ shall be the case.
 
-luo [(c) (d d) hóq sI] @official 2026-12-05 #IjwiQVfMMMe $en ± %sociology
+luo [(c) (d) hóq sI] @official 2026-12-15 #3Iue3xCRQq $en ± %sociology
 [t]predicate: [g]‘family’; ▯ is a family.
 
 luo @jiqci 2023-07-31 #5j5R2QXcZ $pl ± %sociology
@@ -58495,7 +58495,7 @@ neıjue @fagri 2020-01-06 #QJX0stgBk $en +1
 neıkata @akesi 2020-02-02 #COP8SSwNa $en ±
 [t]predicate: [g]‘nine’; ▯ is a nine (cards)
 
-neıko [(c c) (d) tá sF] @official 2026-12-05 #1dWbs9o2Wjz $en ± %⚠,ordinality
+neıko [(c c) (d n) tá sF] @official 2026-12-15 #CLL4UMC3hV $en ± %⚠,ordinality
 [t]predicate: [g]‘ninth’; ▯ is ninth among ▯.
 
 neıko @jiqci 2023-07-31 #Orhgdnrxxi $pl ± %⚠,ordinality
@@ -58891,7 +58891,7 @@ netuq @uakci 2023-05-30 #zO5jRRNWD $en ±
 netuqbo @seaqtaq 2024-07-11 #Aoc8BNYNw $en ±
 [t]predicate: ▯ (possibly multiple events/propositions/etc.) has/have net/sum(mary) outcome ▯
 
-neu @Ilmen 2019-01-16 #ZFDSK8r9e $en ± %mathematics,arithmetics
+neu [(c c c) (d d d) hóq sI] @Ilmen 2019-01-16 #ZFDSK8r9e $en ± %mathematics,arithmetics
 [t]predicate: [g]‘plus’; ▯ = ▯ + ▯.
   Ilmen (2019-01-16): neu go…  ➤  ▯ = ▯ − ▯.
   fagri (2019-01-24): (To make searching easier: plus, addition, sum, minus, subtraction, difference)
@@ -58915,7 +58915,7 @@ neuceme @Laqme 2025-01-14 #9CCZvxmYb $en ±
 neugıq [(c c) (d d) hóq sI] @Laqme 2025-03-31 #VP6Ijj-K5 $en +1
 [t]predicate: [g]‘additive inverse’; ▯ is the additive inverse / negative of ▯.
 
-neugo @Laqme 2024-01-02 #AWEXfLfLT $en ±
+neugo [(c c c) (d d d) hóq sI] @Laqme 2024-01-02 #AWEXfLfLT $en ±
 [t]predicate: [g]‘minus’; ▯ equals ▯ minus ▯.
   Laqme (2024-01-02): subtract, subtraction
 
@@ -58929,7 +58929,7 @@ neume @fagri 2019-12-20 #xpAYF-D9f $en ±
 [t]predicate: [g]‘sum’; ▯ is the sum of all of ▯
   fagri (2019-12-20): (To make searching easier: plus, addition, sum, minus, subtraction, difference)
 
-neupeq @Laqme 2023-10-19 #ngKb11vG- $en ±
+neupeq [(c) (d) máq sI] @Laqme 2023-10-19 #ngKb11vG- $en ±
 [t]predicate: [g]‘invoice’; ▯ is an invoice / bill.
   Laqme (2023-10-19): Etymologically: a summation/itemization of costs (like "l'addition" in French).
 
@@ -58941,7 +58941,7 @@ néuq @Laqme 2024-01-08 #pIqCw4ITl $en +2
 neusıeme @seaqtaq 2024-07-23 #N_p_PTRyG $en ±
 [t]predicate: [g]‘arithmetic sequence’; ▯ is an arithmetic sequence/progression with first term ▯ and common difference ▯
 
-neutom @Snow 2023-05-22 #qkq-fT9cv $en ±
+neutom [(c) (d) máq sI] @Snow 2023-05-22 #qkq-fT9cv $en ±
 [t]predicate: [g]‘neutron’; ▯is a neutron
 
 nezı @jiqci 2025-11-14 #l5lr8v2QT $en ±
@@ -70375,7 +70375,7 @@ rıaoshıe [(c) (d) hó sI] @Dembim 2026-07-23 #tvONhDzDN $en ±
 rıapuq [(c c) (d d) hó sI] @jiqci 2023-08-06 #NSVRQ450I $en +4
 [t]predicate: [g]‘clueless’; ▯ is clueless; has no idea about the purpose of ▯ and what to do with it.
 
-rıaq [(c 0) (d d) máq sI] @official 2026-12-05 #ZNuxFYZKcPY $en ±
+rıaq [(c) (d) máq sI] @official 2026-12-15 #LXT7KOXlVj $en ±
 [t]predicate: [g]‘place’; ▯ is a place/site.
 
 rıaq @el 2022-07-10 #C6uNpstiy $tok ±
@@ -71230,7 +71230,7 @@ roaıjue @fagri 2020-01-06 #N6ZvZtFzn $en +1
 roaıkata @akesi 2020-02-02 #QTEfMB1YF $en ±
 [t]predicate: [g]‘eight’; ▯ is an eight (cards)
 
-roaıko [(c c) (d) tá sF] @official 2026-12-05 #qbGne64A2MY $en ± %⚠,ordinality
+roaıko [(c c) (d n) tá sF] @official 2026-12-15 #uvu9vZYbpY $en ± %⚠,ordinality
 [t]predicate: [g]‘eighth’; ▯ is eighth among ▯.
 
 roaıko @jiqci 2023-07-31 #u-YXr2KWGI $pl ± %⚠,ordinality
@@ -73768,7 +73768,7 @@ saqkata @akesi 2020-02-02 #GuQh-mKqo $en ±
 Saqkıtamzu [(c) (d) hóq sI] @jiqci 2023-05-19 #B5oWsXxDV $en ±
 [t]predicate: [g]‘Sanskrit language’; ▯ is the Sanskrit language.
 
-saqko [(c c) (d) tá sF] @official 2026-12-05 #6XkYknKHzuq $en ± %⚠,ordinality
+saqko [(c c) (d n) tá sF] @official 2026-12-15 #eXXfqkkTgv $en ± %⚠,ordinality
 [t]predicate: [g]‘third’; ▯ is third among ▯.
 
 saqko @el 2022-07-10 #wFM_S9fPA $tok ± %⚠,ordinality
@@ -81638,7 +81638,7 @@ shua [(c) (d) máq sI] @robintown 2024-09-11 #Ep5zGd5sB $en +3
   Hoemai (2025-03-07): Hmm, and then maybe also **nêofa** for specifically "onto"; and also **chûoq**/**dôka**.
   robintown (2025-03-07): I would go for **chûoq**
 
-shua [(c c) (d d d) tá sI] @official 2026-12-05 #w7cbxFrWi2z $en ±
+shua [(c c) (d d) tá sI] @official 2026-12-15 #nsCQZJtaYq $en ±
 [t]predicate: [g]‘fall’; ▯ falls to ▯.
 
 shua @uakci 2019-01-26 #Rh3DZMa0I $toa ±
@@ -90697,7 +90697,7 @@ zıulaı @uakci 2024-01-03 #mwVP_eGCO $en ±
 [t]predicate: [g]‘digit’; ▯ is a digit.
   uakci (2024-01-03): not necessarily a graphical representation of one: **laı** is meant as ‘token’ here
 
-zıulaıneu @uakci 2024-01-03 #Po0nUPPER $en ±
+zıulaıneu [(c c) (d d) hóq sI] @uakci 2024-01-03 #Po0nUPPER $en ±
 [t]predicate: [g]‘digit sum’; ▯ is the digit sum of ▯.
   uakci (2024-01-03): Hamming weight, population count
 
@@ -96947,7 +96947,7 @@ There are many cars on this road.
 Neo sá shıapoaqse puı ní koıtıeq da. @examples 2026-12-05 #FuCU3CMhH2m $en ±
 Many pieces of broken glass are on this walking way.
 
-neu go @Ilmen 2019-01-16 #RXtSgiOya $en ±
+neu go [(c c c) (d d d) hóq sI] @Ilmen 2019-01-16 #RXtSgiOya $en -1
 [t]predicate: [g]‘minus’; ▯ = ▯ − ▯.
   fagri (2019-01-24): fagri: (To make searching easier: plus, addition, sum, minus, subtraction, difference)
   uakci (2019-01-24): -> #neu
