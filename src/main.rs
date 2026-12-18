@@ -84,6 +84,14 @@ pub fn main() {
         .unwrap();
 
     fs::write("data/readable.txt", dict.iter().map(ToString::to_string).join("\n\n")).unwrap();
+    fs::write(
+        "data/readable_good.txt",
+        dict.iter()
+            .filter(|t| !t.warn && t.score >= 0 && (!t.head.contains(' ') || t.head.contains("- ")))
+            .map(ToString::to_string)
+            .join("\n\n"),
+    )
+    .unwrap();
     let toadua = from_str::<toadua::Toadua>(&toadua_text).unwrap().results;
     fs::write(
         "data/toadua_types.txt",

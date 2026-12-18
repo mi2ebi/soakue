@@ -1654,9 +1654,6 @@ Arabızu [(c) (d) hóq sI] @mimiaoganhaqpy 2022-08-28 #7eqkfmGPp $en ±
 araı [(c) (d) máq sI] @robintown 2023-01-11 #4qlPR5wR8 $en ±
 [t]predicate: [g]‘physical object’; ▯ is a physical object.
 
-arakı @evie 2026-12-18 #02W-bEzzf $en ±
-▯ is Arrakis
-
 aramoshı [(c) (d) hó sI] @fagri 2021-09-25 #iXA8s7nXM $en +2
 [t]predicate: [g]‘orgasms’; ▯ orgasms
   fagri (2021-09-25): Etymology: a priori, based on a suggestion by awkwords
@@ -2572,7 +2569,7 @@ baqmea @Ilmen 2024-09-25 #Bw9mjPeAG $toa ±
 baqmı @Laqme 2025-02-17 #ImjS_okSQ $en ±
 [t]predicate: ▯ is a bánh mì.
 
-baqraı @Ilmen 2019-12-30 #Nx6cT-ULI $en ± %logic,⚠
+baqraı [(c) (d) máq sI] @Ilmen 2019-12-30 #Nx6cT-ULI $en ± %logic,⚠
 [t]predicate: [g]‘generic instance’; ▯ is a generic instance; ▯ is a kind; ▯ is a myopic singular.
 
 ⚠ baqraq [(c) (d) tá sF] @Laqme 2022-07-21 #O4EcX8lQd $en ±
@@ -40471,9 +40468,6 @@ kala [(c) (d) tá sF] @eednb 2022-10-30 #1mmeYkB6N $en +3
   uakci (2022-10-30): cringy/cringey; uncool, embarrassing, awkward, nerdy/geeky/dorky/kooky/quirky/offbeat, shameful, uncanny
   mimiaoganhaqpy (2023-05-21): +1, how did i not see this word before
 
-kaladaq @evie 2026-12-18 #BhMfmVfMP $en ±
-▯ is Caladan
-
 kalaı @TheAndSys 2024-07-23 #lyWnIKFNA $en ±
 [t]predicate: ▯ marks (leaves a mark on) ▯
 
@@ -41945,7 +41939,7 @@ keho'aı @seaqtaq 2024-08-11 #rGyca2CHE $en ±
 [t]predicate: ▯ is hellish
 
 kehomeaı @seaqtaq 2024-07-09 #5Oopt9gsL $en ±
-[t]predicate: [g]‘celestial body Pluto’; ▯ is the celestial body Pluto
+[t]predicate: [g]‘Pluto’; ▯ is the celestial body Pluto
 
 kehoruaımeaı [(c) (d) máq sI] @mimiaoganhaqpy 2023-02-06 #uHRN0dN1M $en ±
 [t]predicate: [g]‘Pluto’; ▯ is the (dwarf) planet Pluto.
@@ -42366,13 +42360,13 @@ keto @Ilmen 2018-10-09 #EfYLowlNO $en ± %lifeform,animal,vertebrate,mammal
 [t]predicate: [g]‘cetacean’; ▯ is a cetacean.
   Ilmen (2018-10-09): Ancient Greek κῆτος/kêtos.
 
-ketojuku @jiqci 2023-07-19 #9jYTiJk2y $en ±
+ketojuku [(c) (d) hó sI] @jiqci 2023-07-19 #9jYTiJk2y $en ±
 [t]predicate: [g]‘orca’; ▯ is an orca / killer whale.
 
 ketopaku @jiqci 2025-10-20 #aKGXJhJ4r $en ±
 [t]predicate: ▯ is spermaceti.
 
-ketoselaq @jiqci 2023-08-23 #By1Bo4ISZ $en ±
+ketoselaq [(c) (d) hó sI] @jiqci 2023-08-23 #By1Bo4ISZ $en ±
 [t]predicate: [g]‘whale shark’; ▯ is a whale shark (Rhincodon typus).
   jiqci (2023-08-23): fun fact: the c in the genus name is a typographic error
 
@@ -42691,7 +42685,7 @@ kıaqme @Ilmen 2019-04-01 #O2hz7k3I9 $en ± %body_part
 kıaqmıa @robintown 2025-05-07 #D5zBD9_UN $en ±
 [t]predicate: [g]‘hairy’; ▯ is hairy.
 
-kıaqnıoq @jiqci 2023-08-02 #NPeTYixEP $en ±
+kıaqnıoq [(c) (d) hó sI] @jiqci 2023-08-02 #NPeTYixEP $en ±
 [t]predicate: [g]‘baleen’; ▯ is a baleen/whalebone.
 
 kıaqnıu @Ilmen 2018-09-24 #vHdyowpJA $en -1
@@ -47681,7 +47675,7 @@ leoqbosıu [(c) (d) máq sI] @mimiaoganhaqpy 2022-10-22 #kA1mjG1Tc $en ±
 [t]predicate: [g]‘house centipede’; ▯ is a house centipede (family Scutigeridae)
   mimiaoganhaqpy (2022-10-22): Etymology: calque of Scutigera (shield bearing) + **sıu**
 
-leoqchao @jiqci 2023-02-13 #zS4-2cDQO $en ±
+leoqchao [(c) (d) máq sI] @jiqci 2023-02-13 #zS4-2cDQO $en ±
 [t]predicate: [g]‘tank’; ▯ is a tank/armored vehicle
 
 leoqche [(c) (d) hó sI] @robintown 2023-06-06 #LgXzStLcO $en ±
@@ -50160,7 +50154,7 @@ luaojıaı @seaqtaq 2022-02-02 #JJ_AHuRld $en ±
 luaokıaq @Ilmen 2019-04-01 #P_7ONm2Ui $en ± %body_part
 [t]predicate: [g]‘mustache’; ▯ is a mustache.
 
-luaokıaqketea @Ilmen 2019-04-01 #UYdGsoQiH $en ± %lifeform,animal,vertebrate,mammal
+luaokıaqketea [(c) (d) hó sI] @Ilmen 2019-04-01 #UYdGsoQiH $en ± %lifeform,animal,vertebrate,mammal
 [t]predicate: [g]‘baleen whale’; ▯ is a baleen whale.
 
 luaolaq @Ilmen 2019-09-17 #Cx7wfD2yBz2 $en ± %linguistics,phonetics,sounds
@@ -53690,7 +53684,7 @@ mıerıje @seaqtaq 2024-11-19 #b8cVg69Dh $en ±
 mıerıo [(c) (d) máq sI] @Ilmen 2019-04-23 #C4OXAHqCd $en +2 %substance
 [t]predicate: [g]‘dioxygen’; ▯ is dioxygen.
 
-mıerıoq @mimiaoganhaqpy 2023-01-11 #bb5hxj-a6 $en +1
+mıerıoq [(c c) (d d) hóq sI] @mimiaoganhaqpy 2023-01-11 #bb5hxj-a6 $en +1
 [t]predicate: [g]‘species’; ▯ is the species of ▯.
   Dembim (2026-02-10): Frame: c c
   Dembim (2026-02-10): Pronominal_class: hoq
@@ -53935,7 +53929,7 @@ dỏa míoı míoı súq - ▯ gives property ▯ to you
 mıojo @Laqme 2025-03-10 #l9M98gXPU $en ±
 [t]predicate: ▯ is a minor seventh (m7) chord.
 
-mıoketo @jiqci 2023-08-02 #JqqcLdKbf $en ±
+mıoketo [(c) (d) hó sI] @jiqci 2023-08-02 #JqqcLdKbf $en ±
 [t]predicate: [g]‘blue whale’; ▯ is a blue whale.
 
 mıokuq @jiqci 2023-10-17 #xuYV7gt8m $en ±
@@ -57008,7 +57002,7 @@ mụshoe [(c 0) (d d) hó sA] @Laqme 2024-05-15 #KOHgkUyoN $en +1
 mushuo @TheAndSys 2023-10-18 #CkhKYbgyE $en ±
 [t]predicate: [g]‘save’; ▯ stores/saves▯
 
-mute [(c) (d) máq sI] @Hoemai 2020-02-25 #v5dwm-AsQ $en +1
+mute [(c) (d) máq sI] @Hoemai 2020-02-25 #v5dwm-AsQ $en +2
 [t]predicate: [g]‘garbage’; ▯ is garbage/trash/junk/rubbish/filth/waste.
   Hoemai (2020-02-25): a priori, apparently
 
@@ -60033,7 +60027,7 @@ nıoqjıaı @Laqme 2022-05-09 #el_HgxMtC $en ±
 nıoqketea [(c) (d) hó sI] @Hoemai 2019-04-01 #Yo00kx9jE $en ± %lifeform,animal,vertebrate,mammal
 [t]predicate: [g]‘toothed whale’; ▯ is a toothed whale.
 
-nıoqketo @Ilmen 2018-10-20 #gRjNG5uln $en ± %lifeform,animal,vertebrate,mammal
+nıoqketo [(c) (d) hó sI] @Ilmen 2018-10-20 #gRjNG5uln $en ± %lifeform,animal,vertebrate,mammal
 [t]predicate: [g]‘toothed whale’; ▯ is a toothed whale.
 
 nıoqkoı @Ilmen 2019-04-01 #BAgISzNiY $en ± %lifeform,animal,vertebrate,mammal
@@ -64567,7 +64561,7 @@ paku [(c) (d) máq sI] @Ilmen 2020-02-15 #USzeVXJEZ $en +2 %substance
 [t]predicate: [g]‘wax’; ▯ is wax.
   Ilmen (2020-02-15): A priori. I was sleeping when that word came to my mind.
 
-pakuketo @jiqci 2023-08-22 #HFZzdfe8I $en ±
+pakuketo [(c) (d) hó sI] @jiqci 2023-08-22 #HFZzdfe8I $en ±
 [t]predicate: [g]‘cachalot’; ▯ is a cachalot / sperm whale.
 
 pakureo @Laqme 2024-10-25 #decP10Ckb $en ±
@@ -90535,7 +90529,7 @@ zıqjıam @Laqme 2025-01-22 #xH3ktzHzR $en ±
 zıqjıaq @Laqme 2024-10-11 #EYHqq8AwA $en ±
 [t]predicate: ▯ is an online/digital world / cyberspace.
 
-zıqjıo @uakci 2022-01-02 #JcT0hpohM $en +1
+zıqjıo [(c) (d) hóq sI] @uakci 2022-01-02 #JcT0hpohM $en +1
 [t]predicate: [g]‘server’; ▯ is a server (somewhere centralized where multiple people spend their time online, presumably doing lots of different things, as opposed to a single room or interface within such).
 
 zıqjom @Laqme 2023-12-17 #4lqHX7Rdm $en ±
