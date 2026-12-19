@@ -1,6 +1,6 @@
 === 10-FOLD CV ===
-base candidates: 21954
-eligible training entries: 21954
+base candidates: 21956
+eligible training entries: 21956
 complete constraint-compatible CV examples: 7293
 entries with body/frame/distribution arity inconsistencies: 6 (reported, never rewritten)
   frame/body arity mismatches: 4
@@ -198,8 +198,8 @@ frame:
                1.30     7 _RAKU_LAST_ma
   2ii          2.72    12 itself
                2.52    22 _RAKU_LAST_taq
-               1.80     2 _BOUND_BEFORE_3_itself
                1.80     2 _BOUND_BEFORE_ANYDIST_itself
+               1.80     2 _BOUND_BEFORE_3_itself
                1.78    12 related
                1.75     3 _BOUND_BEFORE_BI_by_property
                1.72    47 _BOUND_BEFORE_4_to
@@ -230,8 +230,8 @@ frame:
                1.59    52 _BOUND_BEFORE_ANYDIST_relation
                1.37    13 _BOUND_BEFORE_ANYDIST_be
                1.30    60 relation
-               1.22     5 _BOUND_AFTER_ANYDIST_ed
                1.22     5 _BOUND_AFTER_1_ed
+               1.22     5 _BOUND_AFTER_ANYDIST_ed
                1.22     7 ed
                1.21    92 be
                1.14     3 _GLOSS_able
@@ -265,33 +265,33 @@ frame:
                1.60    34 _BOUND_AFTER_3_case
                1.49     3 happen
                1.39     2 _GLOSS_increase
-               1.38     1 increases
                1.38     1 _BOUND_AFTER_1_increases
+               1.38     1 increases
                1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.37    38 it
   1x           3.13    16 property
-               1.98     5 _BOUND_BEFORE_1_property
                1.98     5 _BOUND_BEFORE_ANYDIST_property
+               1.98     5 _BOUND_BEFORE_1_property
                1.63    12 _RAKU_FIRST_ıq
                1.44     1 _BOUND_AFTER_2_tedious
                1.44     1 _RAKU_LAST2_cha_so
-               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.44     1 _BOUND_AFTER_ANYDIST_tedious
+               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.44     1 tedious
                1.38     8 _C3_aso
-  2xx          1.81     1 _BOUND_BEFORE_ANYDIST_relation
+  2xx          1.81     1 _RAKU_LAST2_toeq_jeq
                1.81     1 _BOUND_AFTER_2_transitive
-               1.81     1 _RAKU_LAST2_toeq_jeq
-               1.81     1 _BOUND_AFTER_ANYDIST_transitive
-               1.81     1 _BOUND_AFTER_BI_is_transitive
                1.81     1 transitive
+               1.81     1 _BOUND_AFTER_ANYDIST_transitive
+               1.81     1 _BOUND_BEFORE_ANYDIST_relation
                1.81     1 _BOUND_BEFORE_1_relation
+               1.81     1 _BOUND_AFTER_BI_is_transitive
                1.81     5 relation
                1.61     4 _RAKU_LAST_jeq
                1.54    28 _C3_jeq
   c            0.40  5263 ▯
-               0.39  5263 _BIAS
                0.39  5263 _ARITY_1
+               0.39  5263 _BIAS
                0.21   490 _CAPS
                0.18     1 precedent
                0.17   774 _C2_aı
@@ -404,7 +404,7 @@ frame:
                0.66    25 _C2_ue
                0.61    17 _C2_ta
                0.59    12 _C3_tao
-               0.56     5 _BOUND_AFTER_ANYDIST_1
+               0.56     5 _BOUND_AFTER_1_1
   1j           0.65     8 do
                0.61    50 _BOUND_BEFORE_ANYDIST_satisfy
                0.59   330 ▯
@@ -425,8 +425,8 @@ frame:
                0.73   129 _BOUND_BEFORE_ANYDIST_property
                0.64     6 than
                0.63    63 in
-  2ij          1.41    23 _BOUND_BEFORE_1_relation
-               1.41    23 _BOUND_BEFORE_ANYDIST_relation
+  2ij          1.41    23 _BOUND_BEFORE_ANYDIST_relation
+               1.41    23 _BOUND_BEFORE_1_relation
                1.36    25 relation
                0.69   115 to
                0.67     6 _C2_ot
@@ -443,8 +443,8 @@ frame:
                0.70    52 _BOUND_BEFORE_ANYDIST_in
                0.69     5 _RAKU_FIRST_jeq
                0.67    12 _TAG_logic
-               0.65    23 _BOUND_BEFORE_1_relation
                0.65    23 _BOUND_BEFORE_ANYDIST_relation
+               0.65    23 _BOUND_BEFORE_1_relation
   c            0.78   330 ▯
                0.73   250 _BOUND_BEFORE_ANYDIST_▯
                0.59    78 _BOUND_BEFORE_2_▯
@@ -5018,6 +5018,12 @@ cuaqko #DnNMGb7Xs 2020-04-11 priority=1.01 ->
   pronoun = hó (71%, oov 4%)
   subject = sA (71%, oov 4%)
   ▯ fills in the ▯-th argument in proposition ▯.
+leqtıalaq #zqpp5lykE 2026-12-19 priority=1.01 ->
+  frame = c (98%, oov 17%)
+  distribution = d (98%, oov 17%)
+  pronoun = hóq (41%, oov 16%)
+  subject = sI (61%, oov 16%)
+  ▯ is a dorsal (i.e. palatal or velar or uvular) consonant
 mıudo #iha8sG5i4 2023-11-20 priority=1.01 ->
   frame = c c 1j (61%, oov 19%)
   distribution = d d d (98%, oov 10%)
@@ -31013,6 +31019,12 @@ mamoq #lOJe6A4Xs 2018-11-20 priority=0.62 ->
   pronoun = hóq (74%, oov 0%)
   subject = sI (68%, oov 0%)
   ▯ is a ‘ma… moq’ (yes–no) question.
+hezokıkoe #AYKpx91qy 2026-12-19 priority=0.62 ->
+  frame = c c (97%, oov 26%)
+  distribution = d d (98%, oov 14%)
+  pronoun = hó (88%, oov 4%)
+  subject = sA (55%, oov 4%)
+  ▯ secondary-clicks ▯
 haqtıao #_DrW_Yt2m 2019-11-07 priority=0.62 ->
   frame = c c (97%, oov 14%)
   distribution = d d (98%, oov 14%)
@@ -88528,9 +88540,9 @@ tıaıchaotue #cpXIFgp1M 2024-05-08 priority=0.09 ->
 
 === ENTRIES BLOCKED FROM GUESSING ===
 
-entries needing metadata: 14653
+entries needing metadata: 14655
 entries blocked: 0
-  frame missing: 14641
-  distribution missing: 14653
-  pronoun missing: 14645
-  subject missing: 14653
+  frame missing: 14643
+  distribution missing: 14655
+  pronoun missing: 14647
+  subject missing: 14655

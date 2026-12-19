@@ -5288,6 +5288,7 @@ boqsucha @seaqtaq 2020-06-28 #imvDMaRlT $en -1
 boqsulaq [(c) (d) hóq sF] @seaqtaq 2019-09-17 #Qxp6j3OPGVA $en ± %linguistics,phonetics,sounds
 [type]predicate: [gloss]‘plosive’; ▯ is a plosive
   Ilmen (2026-07-21): sememe: neyiza
+  evie (2026-12-19): where does the -su- come from?
 
 boqtao [(c 0) (d d) hó sA] @fagri 2020-06-16 #sDBVxMSKP $en ±
 [type]predicate: [gloss]‘prevent’; ▯ (agent) prevents ▯ from being the case
@@ -6700,7 +6701,7 @@ buqshaıca @fagri 2020-01-02 #8XeQLovXP $en ±
 buqtıabıu @Ilmen 2019-01-01 #BNWdacErT $en ± %body_part,inner_organ
 [type]predicate: [gloss]‘pharynx’; ▯ is a pharynx.
 
-buqtıetı @seaqtaq 2020-06-28 #s_B9CKDlf $en ±
+buqtıetı @seaqtaq 2020-06-28 #s_B9CKDlf $en -1
 [type]predicate: [gloss]‘velar’; ▯ is velar/articulated at the soft palate/velum
 
 buqtuaq @Ilmen 2019-12-19 #PCfxlBNZu $en ± %body_part
@@ -29773,6 +29774,10 @@ hezo @el 2022-09-25 #5GI_rDl3a $en -1
 hezo @el 2022-09-25 #WcblfJ6j4 $toa -1
 Suku [ja aqnhy] [ja bunhy], ru bı ıq áqnhy ru búnhy [ja shıja]
 
+hezokıkoe @evie 2026-12-19 #AYKpx91qy $en ±
+▯ secondary-clicks ▯
+  evie (2026-12-19): = right-clicks but with less right-hand-default-ism
+
 hı- @evie 2024-10-08 #iL9Au1Ve6 $en +1
 [type]prefix: [gloss]‘of:WH’; incorporate **hí raı** object
 
@@ -47867,6 +47872,9 @@ leqshaqcha @seaqtaq 2019-09-17 #3QCZLfj-Pd $en ±
 
 leqshaqlaq @evie 2026-07-21 #ZhHK0rgRr $en ±
 [type]predicate: ▯ is a coronal (i.e. apical or laminal) consonant
+
+leqtıalaq @evie 2026-12-19 #zqpp5lykE $en ±
+▯ is a dorsal (i.e. palatal or velar or uvular) consonant
 
 leqtoqcha @seaqtaq 2019-09-17 #-XGSCFZwob $en ±
 [type]predicate: [gloss]‘laminal’; ▯ is laminal (phonetics)
@@ -75244,7 +75252,7 @@ sıaqgao @Laqme 2024-09-18 #EGTeFW-No $en ±
 sıaqguq @Laqme 2024-09-18 #klkU90pMm $en ±
 [type]predicate: ▯ is to the bottom-right of ▯.
 
-sıaqkıkoe @jiqci 2024-12-19 #eaRvj1a-u $en ±
+sıaqkıkoe @jiqci 2024-12-19 #eaRvj1a-u $en -1
 [type]predicate: ▯ (agent) right-clicks ▯.
 
 sıaqma @Laqme 2024-11-10 #uXujQh8de $en ±
@@ -85191,7 +85199,7 @@ tıesemuo @Laqme 2023-11-07 #oZOj7sxI8 $en ±
 [type]predicate: [gloss]‘surjective’; ▯ is surjective.
   Laqme (2023-11-07): keywords: onto, epic, epimorphism
 
-tıeshaqtı @seaqtaq 2020-06-28 #uKniHFbek $en ±
+tıeshaqtı @seaqtaq 2020-06-28 #uKniHFbek $en -1
 [type]predicate: [gloss]‘pre-velar’; ▯ is pre-velar/articulated between the soft palate/velum and the hard palate
 
 tıete @seaqtaq 2019-09-17 #F9MBOIpjGnP $en ±
