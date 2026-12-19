@@ -78,6 +78,7 @@ pub fn main() {
     );
 
     println!("writing");
+    fs::write("data/toakue.json", &dict_str).unwrap();
     fs::write("data/toakue.js", format!("const dict = {dict_str};")).unwrap();
 
     fs::write("data/all.txt", dict.iter().map(|toa| toa.head.clone()).collect_vec().join("\n"))

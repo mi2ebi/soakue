@@ -312,13 +312,12 @@
         <p><small>*must be deliberate</small></p>
       </details>
     </details>
-    <script src="data/toakue.js"></script>
     <script src="helper.js"></script>
     <script src="events.js"></script>
     <script>
      $`search`.removeAttribute("disabled");
      $`search`.setAttribute("placeholder", "joaıteoq");
-     worker = new Worker("worker.js");
+     worker = new Worker("worker.js", {type: "module"});
      worker.addEventListener("message", function (e) {
        res = e.data;
        if (res.err) {

@@ -1,8 +1,6 @@
-"use strict";
-
-const {
+import {
     SINGLE_INITIALS, DIGRAPH_INITIALS, INITIALS, VOWELS, DIPHTHONGS, GRAVE, UNDERDOT, TONE_MARKS, normalize
-} = phonology;
+} from "./phonology.js";
 
 // tables (how each thing in phonology.js is pronounced)
 

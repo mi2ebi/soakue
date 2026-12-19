@@ -304,8 +304,8 @@ impl Display for Toa {
                 _ => score.to_string(),
             },
             tags.map_or_else(String::new, |t| format!(" %{}", t.replace(' ', ","))),
-            typ.map_or_else(String::new, |typ| format!("[t]{typ}: ")),
-            gloss.map_or_else(String::new, |gloss| format!("[g]‘{gloss}’; ")),
+            typ.map_or_else(String::new, |typ| format!("[type]{typ}: ")),
+            gloss.map_or_else(String::new, |gloss| format!("[gloss]‘{gloss}’; ")),
             if self.notes.is_empty() {
                 String::new()
             } else {
