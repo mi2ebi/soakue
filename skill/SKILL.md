@@ -35,6 +35,7 @@ Each result is a header line followed by the definition:
 - Next line: `[type]…: [gloss]‘…’; definition`. `▯` marks an argument slot. With `--notes`, notes are indented underneath.
 - `score` is the net community vote. No author is authoritative, `@official` included: people often write better versions of official words, and nobody needs to stick to official vocabulary. Weigh score, date and notes instead.
 - Toadua is community-edited, so entries are proposals, not rulings. Several entries for one head are normal (different senses, competing versions, and different definition languages; `$scope` is the definition's language). When entries disagree, show the main candidates with their scores and any relevant notes, and don't favor an entry just for being `@official`.
+- Toadua has been slightly broken since February 2026, where every once in a while it will re-fetch the official (`@official` or `@examples` or `@countries`) words from its sources for those and create new entries for them. Don't trust the dates on these.
 - A leading `⚠` means the entry is flagged, unless it is marked "textspeak" in its definition or a note. Flags:
   - invalid phonotactics or syllables
   - letters that aren't Toaq letters

@@ -1,6 +1,6 @@
 === 10-FOLD CV ===
-base candidates: 21956
-eligible training entries: 21956
+base candidates: 21974
+eligible training entries: 21974
 complete constraint-compatible CV examples: 7293
 entries with body/frame/distribution arity inconsistencies: 6 (reported, never rewritten)
   frame/body arity mismatches: 4
@@ -80,8 +80,8 @@ frame: constrained  95.0% (6927/7293); independent  95.0%
     0 -> c: 49
     c 1x -> c 1i: 25
     c c 1i -> c c 1j: 20
-    c c -> c 0: 12
     c c 1j -> c c c: 12
+    c c -> c 0: 12
     c -> 0: 11
 
 distribution: constrained  97.4% (7106/7293); independent  97.4%
@@ -265,27 +265,27 @@ frame:
                1.60    34 _BOUND_AFTER_3_case
                1.49     3 happen
                1.39     2 _GLOSS_increase
+               1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.38     1 _BOUND_AFTER_1_increases
                1.38     1 increases
-               1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.37    38 it
   1x           3.13    16 property
                1.98     5 _BOUND_BEFORE_ANYDIST_property
                1.98     5 _BOUND_BEFORE_1_property
                1.63    12 _RAKU_FIRST_ıq
-               1.44     1 _BOUND_AFTER_2_tedious
-               1.44     1 _RAKU_LAST2_cha_so
                1.44     1 _BOUND_AFTER_ANYDIST_tedious
-               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.44     1 tedious
+               1.44     1 _BOUND_AFTER_BI_is_tedious
+               1.44     1 _RAKU_LAST2_cha_so
+               1.44     1 _BOUND_AFTER_2_tedious
                1.38     8 _C3_aso
-  2xx          1.81     1 _RAKU_LAST2_toeq_jeq
-               1.81     1 _BOUND_AFTER_2_transitive
-               1.81     1 transitive
-               1.81     1 _BOUND_AFTER_ANYDIST_transitive
-               1.81     1 _BOUND_BEFORE_ANYDIST_relation
-               1.81     1 _BOUND_BEFORE_1_relation
+  2xx          1.81     1 _BOUND_BEFORE_1_relation
                1.81     1 _BOUND_AFTER_BI_is_transitive
+               1.81     1 _BOUND_AFTER_2_transitive
+               1.81     1 _BOUND_AFTER_ANYDIST_transitive
+               1.81     1 transitive
+               1.81     1 _BOUND_BEFORE_ANYDIST_relation
+               1.81     1 _RAKU_LAST2_toeq_jeq
                1.81     5 relation
                1.61     4 _RAKU_LAST_jeq
                1.54    28 _C3_jeq
@@ -336,8 +336,8 @@ frame:
                1.49     9 _RAKU_LAST_taq
                1.16    13 _C3_taq
                1.04     1 _GLOSS_self
-               1.04     2 _BOUND_BEFORE_3_itself
                1.04     2 _BOUND_BEFORE_ANYDIST_itself
+               1.04     2 _BOUND_BEFORE_3_itself
                1.03     3 _BOUND_BEFORE_BI_by_property
                1.03     6 related
                0.99    90 _C2_ta
@@ -356,8 +356,8 @@ frame:
                1.41    28 _BOUND_BEFORE_ANYDIST_relation
                1.25    30 relation
                1.10    11 _BOUND_BEFORE_ANYDIST_be
-               1.04     5 _BOUND_AFTER_ANYDIST_ed
                1.04     5 _BOUND_AFTER_1_ed
+               1.04     5 _BOUND_AFTER_ANYDIST_ed
                1.04     6 ed
                0.99    54 be
                0.99     3 _GLOSS_able
@@ -393,8 +393,8 @@ frame:
                0.70    10 _BOUND_BEFORE_1_that
                0.68    16 _BOUND_AFTER_2_the
                0.64    33 that
-               0.62     2 _RAKU_FIRST_dua
                0.62     2 _C3_dua
+               0.62     2 _RAKU_FIRST_dua
   1i           1.66   138 property
                0.98   129 _BOUND_BEFORE_ANYDIST_property
                0.91   127 _BOUND_BEFORE_1_property
@@ -404,7 +404,7 @@ frame:
                0.66    25 _C2_ue
                0.61    17 _C2_ta
                0.59    12 _C3_tao
-               0.56     5 _BOUND_AFTER_1_1
+               0.56     5 _BOUND_AFTER_ANYDIST_1
   1j           0.65     8 do
                0.61    50 _BOUND_BEFORE_ANYDIST_satisfy
                0.59   330 ▯
@@ -425,8 +425,8 @@ frame:
                0.73   129 _BOUND_BEFORE_ANYDIST_property
                0.64     6 than
                0.63    63 in
-  2ij          1.41    23 _BOUND_BEFORE_ANYDIST_relation
-               1.41    23 _BOUND_BEFORE_1_relation
+  2ij          1.41    23 _BOUND_BEFORE_1_relation
+               1.41    23 _BOUND_BEFORE_ANYDIST_relation
                1.36    25 relation
                0.69   115 to
                0.67     6 _C2_ot
@@ -443,8 +443,8 @@ frame:
                0.70    52 _BOUND_BEFORE_ANYDIST_in
                0.69     5 _RAKU_FIRST_jeq
                0.67    12 _TAG_logic
-               0.65    23 _BOUND_BEFORE_ANYDIST_relation
                0.65    23 _BOUND_BEFORE_1_relation
+               0.65    23 _BOUND_BEFORE_ANYDIST_relation
   c            0.78   330 ▯
                0.73   250 _BOUND_BEFORE_ANYDIST_▯
                0.59    78 _BOUND_BEFORE_2_▯
@@ -4520,6 +4520,12 @@ kaqge #zFimF5E6W 2020-03-10 priority=1.04 ->
   pronoun = hó (53%, oov 12%)
   subject = sI (48%, oov 12%)
   ▯ has appearance/view ▯.
+leqtıacha #_v7UD-JGW 2026-12-19 priority=1.04 ->
+  frame = c (98%, oov 17%)
+  distribution = d (98%, oov 17%)
+  pronoun = máq (32%, oov 16%)
+  subject = sI (68%, oov 16%)
+  ▯ is a dorsal (i.e. palatal or velar or uvular) consonant
 lıqnaq #4AjLSeLWl 2021-08-17 priority=1.04 ->
   frame = c (98%, oov 18%)
   distribution = d (61%, oov 18%)
@@ -4544,6 +4550,12 @@ namısoq #IbgTgNjfP 2022-05-27 priority=1.04 ->
   pronoun = tá (59%, oov 8%)
   subject = sS (42%, oov 8%)
   ▯ is the south pole of ▯.
+luaonıoqtı #PWGQMR05E 2026-12-19 priority=1.03 ->
+  frame = c (98%, oov 17%)
+  distribution = d (98%, oov 16%)
+  pronoun = tá (55%, oov 8%)
+  subject = sF (45%, oov 8%)
+  ▯ is labiodental
 feazıam #h8LVokm_p 2024-10-14 priority=1.03 ->
   frame = c 1i (98%, oov 14%)
   distribution = d d (98%, oov 16%)
@@ -5018,12 +5030,6 @@ cuaqko #DnNMGb7Xs 2020-04-11 priority=1.01 ->
   pronoun = hó (71%, oov 4%)
   subject = sA (71%, oov 4%)
   ▯ fills in the ▯-th argument in proposition ▯.
-leqtıalaq #zqpp5lykE 2026-12-19 priority=1.01 ->
-  frame = c (98%, oov 17%)
-  distribution = d (98%, oov 17%)
-  pronoun = hóq (41%, oov 16%)
-  subject = sI (61%, oov 16%)
-  ▯ is a dorsal (i.e. palatal or velar or uvular) consonant
 mıudo #iha8sG5i4 2023-11-20 priority=1.01 ->
   frame = c c 1j (61%, oov 19%)
   distribution = d d d (98%, oov 10%)
@@ -11845,6 +11851,12 @@ muaqmajı #BtiU67mMV 2023-11-26 priority=0.85 ->
   pronoun = hó (74%, oov 9%)
   subject = sI (45%, oov 9%)
   ▯ does/performs necromancy
+leq'akacha #cVVOkVSMp 2026-12-19 priority=0.85 ->
+  frame = c (98%, oov 24%)
+  distribution = d (98%, oov 23%)
+  pronoun = hó (41%, oov 16%)
+  subject = sI (78%, oov 16%)
+  ▯ is radical (phonetics; i.e. pharyngeal/epiglottal/glottal)
 jeqme #dKKlxTvmg 2019-09-08 priority=0.85 ->
   frame = c (98%, oov 25%)
   distribution = d (98%, oov 16%)
@@ -14185,6 +14197,12 @@ muoqfıu #iad_WkPlK 2019-02-28 priority=0.81 ->
   pronoun = tá (41%, oov 5%)
   subject = sI (82%, oov 5%)
   ▯ is sparse.
+zuaılaq #Obsm0k8qm 2026-12-19 priority=0.81 ->
+  frame = c (98%, oov 10%)
+  distribution = d (98%, oov 6%)
+  pronoun = máq (32%, oov 5%)
+  subject = sI (91%, oov 5%)
+  ▯ is a flap (phonetics)
 zıqjıaq #EYHqq8AwA 2024-10-11 priority=0.81 ->
   frame = c (98%, oov 6%)
   distribution = d (98%, oov 6%)
@@ -18744,6 +18762,12 @@ kaqjeqda'eı #7UCPyBvmN 2026-02-05 priority=0.74 ->
   pronoun = hó (62%, oov 6%)
   subject = sI (67%, oov 6%)
   ▯ presents as social gender ▯ in culture [ôı].
+paruqtı #z6MLAH3vM 2026-12-19 priority=0.74 ->
+  frame = c (98%, oov 22%)
+  distribution = d (98%, oov 21%)
+  pronoun = tá (43%, oov 10%)
+  subject = sI (87%, oov 10%)
+  ▯ is pharyngeal (phonetics)
 shıgeoshoı #nGPRrZy5J 2022-04-15 priority=0.74 ->
   frame = c (98%, oov 30%)
   distribution = d (98%, oov 24%)
@@ -19823,12 +19847,12 @@ cheuhunoa #Gc2ZUfyH1 2025-07-07 priority=0.72 ->
   pronoun = tá (68%, oov 10%)
   subject = sI (64%, oov 10%)
   ▯ (proposition) is deceptively difficult to bring about; ▯ is ultimately difficult even if it seems fairly easy
-leqshaqlaq #ZhHK0rgRr 2026-07-21 priority=0.72 ->
-  frame = c (98%, oov 15%)
-  distribution = d (98%, oov 14%)
-  pronoun = hó (39%, oov 12%)
-  subject = sI (93%, oov 12%)
-  ▯ is a coronal (i.e. apical or laminal) consonant
+laruqtı #B-xxmSbLM 2026-12-19 priority=0.72 ->
+  frame = c (98%, oov 30%)
+  distribution = d (98%, oov 29%)
+  pronoun = máq (39%, oov 14%)
+  subject = sI (93%, oov 14%)
+  ▯ is glottal/laryngeal (phonetics)
 kaqpuao #WkL_ZlGmg 2022-11-28 priority=0.72 ->
   frame = c (98%, oov 35%)
   distribution = d (98%, oov 22%)
@@ -21407,6 +21431,12 @@ tuaıgeonhe #Xhm--jfaK 2024-07-28 priority=0.70 ->
   pronoun = hó (79%, oov 4%)
   subject = sI (55%, oov 4%)
   ▯ has biological age ▯
+goaılaq #ASPQPJ53u 2026-12-19 priority=0.70 ->
+  frame = c (98%, oov 0%)
+  distribution = d (98%, oov 0%)
+  pronoun = hóq (44%, oov 0%)
+  subject = sI (89%, oov 0%)
+  ▯ is a fricative
 lıajıurıoq #YPiBeGWT5 2025-08-18 priority=0.70 ->
   frame = c (98%, oov 17%)
   distribution = d (98%, oov 16%)
@@ -23579,6 +23609,12 @@ cıejuku #QsYL3SHNA 2020-02-05 priority=0.68 ->
   pronoun = máq (43%, oov 0%)
   subject = sI (93%, oov 0%)
   ▯ is fishing.
+luaotı #QZNKTwuCg 2026-12-19 priority=0.68 ->
+  frame = c (98%, oov 24%)
+  distribution = d (98%, oov 23%)
+  pronoun = tá (85%, oov 11%)
+  subject = sI (50%, oov 11%)
+  ▯ is labial (phonetics)
 desaıbo #dd_AX03l4 2022-07-21 priority=0.68 ->
   frame = c (98%, oov 23%)
   distribution = d (98%, oov 12%)
@@ -24101,6 +24137,12 @@ nıepoa #VT1NhxyqG 2026-01-18 priority=0.68 ->
   pronoun = hóq (43%, oov 11%)
   subject = sI (93%, oov 11%)
   ▯ is an closed container, having an closed opening disallowing access to its interior.
+nıtıbeqtı #GZDXbjEuf 2026-12-19 priority=0.68 ->
+  frame = c (98%, oov 18%)
+  distribution = d (98%, oov 17%)
+  pronoun = tá (88%, oov 9%)
+  subject = sI (48%, oov 9%)
+  ▯ is alveolar
 shaka #Pzc87hMCn 2021-08-15 priority=0.68 ->
   frame = c c (95%, oov 41%)
   distribution = d d (98%, oov 29%)
@@ -26279,6 +26321,12 @@ nuıhaq po díochu #ug_RE6e77 2019-03-01 priority=0.66 ->
   pronoun = hóq (45%, oov 20%)
   subject = sI (93%, oov 20%)
   (fork of #-h3KNqJ6s) ▯ is an afternoon/evening snack
+guluaotı #ZcrFm6jP7 2026-12-19 priority=0.66 ->
+  frame = c (98%, oov 19%)
+  distribution = d (98%, oov 19%)
+  pronoun = tá (93%, oov 10%)
+  subject = sF (45%, oov 10%)
+  ▯ is bilabial
 noqfuı #vzzvOu96S 2025-02-19 priority=0.66 ->
   frame = c (98%, oov 7%)
   distribution = d (98%, oov 7%)
@@ -31025,6 +31073,12 @@ hezokıkoe #AYKpx91qy 2026-12-19 priority=0.62 ->
   pronoun = hó (88%, oov 4%)
   subject = sA (55%, oov 4%)
   ▯ secondary-clicks ▯
+furılaq #Xiqhenwxx 2026-12-19 priority=0.62 ->
+  frame = c (98%, oov 14%)
+  distribution = d (98%, oov 14%)
+  pronoun = máq (50%, oov 10%)
+  subject = sI (93%, oov 10%)
+  ▯ is a trill
 haqtıao #_DrW_Yt2m 2019-11-07 priority=0.62 ->
   frame = c c (97%, oov 14%)
   distribution = d d (98%, oov 14%)
@@ -32974,6 +33028,12 @@ sıame #X2746yXLb 2022-03-07 priority=0.60 ->
   pronoun = tá (51%, oov 0%)
   subject = sI (93%, oov 0%)
   ▯ is an empty aggregate.
+hunala #jYuYBUccI 2026-12-19 priority=0.60 ->
+  frame = c (98%, oov 21%)
+  distribution = d (98%, oov 20%)
+  pronoun = máq (51%, oov 20%)
+  subject = sI (93%, oov 20%)
+  ▯ is a velum / soft palate
 cuelıo #ZEYGwdM4V 2023-07-06 priority=0.60 ->
   frame = c (98%, oov 6%)
   distribution = d (98%, oov 3%)
@@ -33592,6 +33652,12 @@ guaqbueche #dUPosNIql 2022-05-14 priority=0.59 ->
   pronoun = hó (94%, oov 10%)
   subject = sI (93%, oov 10%)
   ▯ is aboriginal of / native to ▯.
+nıtıbeq #VEGOciO64 2026-12-19 priority=0.59 ->
+  frame = c (98%, oov 23%)
+  distribution = d (98%, oov 23%)
+  pronoun = máq (52%, oov 14%)
+  subject = sI (92%, oov 14%)
+  ▯ is an alveolar ridge
 juaosoı #kPQ1Gg63a 2020-03-01 priority=0.59 ->
   frame = c c 2ij (56%, oov 9%)
   distribution = d d d (98%, oov 6%)
@@ -41218,6 +41284,12 @@ casaı'aı #exfofXwdQ 2021-07-28 priority=0.52 ->
   pronoun = tá (88%, oov 17%)
   subject = sF (64%, oov 17%)
   ▯ is nutritious/stuffy/hearty.
+ubulate #ykI6hHDZG 2026-12-19 priority=0.52 ->
+  frame = c (98%, oov 21%)
+  distribution = d (98%, oov 20%)
+  pronoun = máq (59%, oov 11%)
+  subject = sI (93%, oov 11%)
+  ▯ is uvularized
 ısıkuıpoq #WOM2bCxg1 2024-05-13 priority=0.52 ->
   frame = c (98%, oov 25%)
   distribution = d (98%, oov 24%)
@@ -43318,6 +43390,12 @@ joanhuo #YrXPgVsuM 2022-10-02 priority=0.50 ->
   pronoun = hóq (67%, oov 13%)
   subject = sI (87%, oov 13%)
   ▯ is a weekly timetable.
+tapalaq #vkMmkRCao 2026-12-19 priority=0.50 ->
+  frame = c (98%, oov 13%)
+  distribution = d (98%, oov 13%)
+  pronoun = máq (62%, oov 5%)
+  subject = sI (92%, oov 5%)
+  ▯ is a tap (phonetics)
 choıbeqlaı #q8eOUnBg- 2022-06-20 priority=0.50 ->
   frame = c (98%, oov 13%)
   distribution = d (98%, oov 12%)
@@ -44890,6 +44968,12 @@ loeshuao #av7bxOmMU 2019-05-18 priority=0.49 ->
   pronoun = máq (62%, oov 9%)
   subject = sI (93%, oov 9%)
   ▯ is a phoenix.
+hunalate #DC-xZb4cf 2026-12-19 priority=0.49 ->
+  frame = c (98%, oov 23%)
+  distribution = d (98%, oov 22%)
+  pronoun = máq (62%, oov 14%)
+  subject = sI (93%, oov 14%)
+  ▯ is velarized
 noqrue #yKgNBSg57 2019-03-17 priority=0.49 ->
   frame = c (98%, oov 0%)
   distribution = d (98%, oov 0%)
@@ -45322,6 +45406,12 @@ fuce #d9Yl__aYB 2024-11-04 priority=0.48 ->
   pronoun = máq (65%, oov 12%)
   subject = sI (93%, oov 12%)
   ▯ is a child node to ▯
+leqshaqtı #nEfleknEa 2026-12-19 priority=0.48 ->
+  frame = c (98%, oov 15%)
+  distribution = d (98%, oov 15%)
+  pronoun = máq (63%, oov 13%)
+  subject = sI (93%, oov 13%)
+  ▯ is a coronal (i.e. apical or laminal) consonant
 gıaqshuaq #Swcd9rgOv 2022-02-19 priority=0.48 ->
   frame = c c (98%, oov 19%)
   distribution = d d (98%, oov 10%)
@@ -58478,6 +58568,12 @@ mıqdanoaı #pHxAwSHr9 2024-09-09 priority=0.38 ->
   pronoun = máq (74%, oov 8%)
   subject = sI (93%, oov 8%)
   ▯ is almond milk.
+hunalatı #YRzMhKrIO 2026-12-19 priority=0.38 ->
+  frame = c (98%, oov 23%)
+  distribution = d (98%, oov 22%)
+  pronoun = máq (74%, oov 14%)
+  subject = sI (93%, oov 14%)
+  ▯ is velar
 beotue #_r8bTPm4E 2022-09-25 priority=0.38 ->
   frame = c (98%, oov 12%)
   distribution = d (98%, oov 6%)
@@ -63864,6 +63960,12 @@ chıacıa #WhAWWj9W- 2025-12-13 priority=0.31 ->
   pronoun = tá (89%, oov 4%)
   subject = sF (85%, oov 4%)
   ▯ is content/in need of nothing/"good"/"fine"
+dealaq #ql04bs2A5 2026-12-19 priority=0.31 ->
+  frame = c (98%, oov 20%)
+  distribution = d (98%, oov 19%)
+  pronoun = máq (80%, oov 14%)
+  subject = sI (93%, oov 14%)
+  ▯ is a vibrant (trill/tap/flap)
 chıaqja #n5A4FWsCj 2023-11-23 priority=0.31 ->
   frame = c c c (89%, oov 18%)
   distribution = d d d (98%, oov 6%)
@@ -64218,6 +64320,12 @@ kasıno #1Cr8RsaLT 2025-05-20 priority=0.30 ->
   pronoun = máq (81%, oov 16%)
   subject = sI (92%, oov 16%)
   ▯ is a casino.
+shımalaq #gEtlRzhj- 2026-12-19 priority=0.30 ->
+  frame = c (98%, oov 3%)
+  distribution = d (98%, oov 3%)
+  pronoun = máq (81%, oov 4%)
+  subject = sI (93%, oov 4%)
+  ▯ is a nasal (consonant)
 buaqfeı #jxCIJt-rp 2023-09-06 priority=0.30 ->
   frame = c (98%, oov 24%)
   distribution = d (98%, oov 19%)
@@ -88540,9 +88648,9 @@ tıaıchaotue #cpXIFgp1M 2024-05-08 priority=0.09 ->
 
 === ENTRIES BLOCKED FROM GUESSING ===
 
-entries needing metadata: 14655
+entries needing metadata: 14673
 entries blocked: 0
-  frame missing: 14643
-  distribution missing: 14655
-  pronoun missing: 14647
-  subject missing: 14655
+  frame missing: 14661
+  distribution missing: 14673
+  pronoun missing: 14665
+  subject missing: 14673
