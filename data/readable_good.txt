@@ -5783,6 +5783,9 @@ buıtua @evie 2025-11-18 #4WZmeasVw $en ±
 buıtuaıfuom @seaqtaq 2024-10-24 #j8vYtYd7W $en ±
 [type]predicate: ▯ is a (corporeal) exoskeleton
 
+buıtualaq @evie 2026-12-19 #7jrz-ins9 $en ±
+▯ is an ejective
+
 buızu [(c) (d) hóq sI] @Hoemai 2023-09-16 #XvUIQM5Z0 $en ±
 [type]predicate: [gloss]‘foreign language’; ▯ is a foreign language.
 
@@ -6611,6 +6614,9 @@ caılaı @uakci 2020-03-01 #05OmWYr8H $en +1
 
 caılaq @seaqtaq 2020-06-28 #IRz86wrr2 $en ±
 [type]predicate: [gloss]‘affricate or plosive’; ▯ is an affricate or plosive/a consonant lower than continuants on the sonority hierarchy
+
+caılaq @evie 2026-12-19 #nqhS2BGEr $en ±
+▯ is an obstruent
 
 caıle [(c) (d) hóq sF] @Laqme 2024-04-29 #lQXflilQm $en +3
 [type]predicate: [gloss]‘surely’; ▯ must surely be the case.
@@ -7596,6 +7602,9 @@ ceradıaq @evie 2024-07-02 #_EmZsIUhP $en ±
 cesa [(c) (d) tá sI] @robintown 2021-12-30 #tEa2CsLFY $en ±
 [type]predicate: [gloss]‘sizzle’; ▯ sizzles/fizzes/bubbles/hisses.
 
+cesabulaq @evie 2026-12-19 #DXoslpRJ7 $en ±
+▯ is a non-sibilant
+
 cesafeı @jiqci 2023-11-13 #bh2JplPpF $en ±
 [type]predicate: [gloss]‘seethe’; ▯ seethes / is furious.
 
@@ -8045,6 +8054,9 @@ cıoqtoq @fagri 2021-07-31 #lHookv3Ni $en ±
 
 cıpıq [(c) (d) hó sA] @Laqme 2023-11-15 #ZMIUFGiY8 $en +1
 [type]predicate: [gloss]‘snap’; ▯ snaps / clicks their fingers.
+
+cıpıqlaq @evie 2026-12-19 #dLhs32hyn $en ±
+▯ is a click (consonant)
 
 cıpue [(c) (d) hó sI] @Hoemai 2019-03-10 #HYwZ2jZQV $en ±
 [type]predicate: [gloss]‘hexapod’; ▯ is a member of subphylum Hexapoda (the six legged arthropods).
@@ -12770,6 +12782,9 @@ chunınhuoı @seaqtaq 2024-12-02 #_dkl4IEpW $en ±
 
 chunua @evie 2025-02-24 #Mi4tqqCGi $en ±
 [type]predicate: [gloss]‘core’; ▯ cores (removes the middle of) ▯
+
+chụnheoı @evie 2026-12-19 #GNFg_Es3R $en ±
+▯ is half-long (IPA [◌ˑ])
 
 chuo [(c 1i) (d d) máq sI] @official 2026-12-16 #CjDJkU_ccnT $en ±
 [type]predicate: [gloss]‘tool’; ▯ is a tool/utensil/resource/instrument for satisfying property ▯.
@@ -20835,6 +20850,10 @@ gaopaq [(c c) (d d) tá sI] @official 2026-12-16 #HqKwaFtguQ_L $en ± %direction
 gaopaq @jiqci 2023-07-31 #z7C0H4uiyc $pl ± %directional_part
 [type]predicate: ▯ to czubek/wierzchołek ▯.
 
+gaoparuqtı @evie 2026-12-19 #XgHYVp7EW $en ±
+▯ is upper pharyngeal
+  evie (2026-12-19): like extipa [ꞯ 𝼂] and ipa [ʜ ʢ]
+
 gaopeo @xorxes 2020-06-06 #a34UfKUVG $en ±
 [type]predicate: [gloss]‘pass over’; ▯ passes over to the other side of ▯.
 
@@ -25395,6 +25414,10 @@ gushochueq @jiqci 2025-01-03 #DEbVnkDSL $en ±
 
 gusholıao [(c) (d) máq sI] @jiqci 2023-11-12 #qSuUSB6MH $en ±
 [type]predicate: [gloss]‘amanita mushroom’; ▯ is an amanita mushroom.
+
+gushopue @jiqci 2026-12-19 #ruGdrwPUs $en ±
+▯ is a pilcrow / paragraph mark (¶).
+  jiqci (2026-12-19): Etymology: calqued from French pied-de-mouche
 
 Gutaq @Gratuitous 2020-02-22 #o2kknKnzi $en ±
 [type]predicate: [gloss]‘Gothic’; ▯ is Gothic / pertains to Gothic people, languages, and cultures.
@@ -34348,7 +34371,7 @@ joekea [(c) (d) máq sI] @fagri 2021-07-27 #tnQVWUPg3 $en +1
 [type]predicate: [gloss]‘smart device’; ▯ is a smart device
   salarua (2021-07-27): dang, this machine has skills
 
-joemıa @Laqme 2022-10-15 #N34HlWUgG $en ±
+joemıa [(c) (d) hó sI] @Laqme 2022-10-15 #N34HlWUgG $en ±
 [type]predicate: [gloss]‘skilled at many things’; ▯ is skilled at many things.
   Laqme (2022-10-15): keywords: polymath, jack-of-all-trades
 
@@ -43356,6 +43379,9 @@ leq'akacha @evie 2026-12-19 #cVVOkVSMp $en ±
 leqbuja [(c c) (d d) hó sA] @evie 2024-01-14 #t69QWg6pv $en +2
 [type]predicate: [gloss]‘make out’; ▯ makes out with ▯
 
+leqchulaq @evie 2026-12-19 #62vHtGthG $en ±
+▯ is median/central (not lateral)
+
 leqfuo [(c c) (d d) hó sA] @Hoemai 2019-04-08 #sjzTGMupn $en +1
 [type]predicate: [gloss]‘lick’; ▯ licks ▯.
   uakci (2019-04-12): +1
@@ -43389,14 +43415,14 @@ leqlıalaq @Ilmen 2026-07-21 #mn0B_WUt- $en ± %linguistics,phonetics,sounds
 [type]predicate: ▯ is a lateral consonant sound.
   Ilmen (2026-07-21): sememe: labiho
 
+leqluaotı @evie 2026-12-19 #ULkExNzDD $en ±
+▯ is linguolabial
+
 leqparuqfeqnhoq @jiqci 2025-08-29 #qi6t0aJdJ $en ±
 [type]predicate: ▯ is a glossopharyngeal nerve (CN IX).
 
 leqshaqcha @seaqtaq 2019-09-17 #3QCZLfj-Pd $en ±
 [type]predicate: [gloss]‘coronal consonant’; ▯ is a coronal consonant
-
-leqshaqtı @evie 2026-12-19 #nEfleknEa $en ±
-▯ is a coronal (i.e. apical or laminal) consonant
 
 leqtıacha @evie 2026-12-19 #_v7UD-JGW $en ±
 ▯ is a dorsal (i.e. palatal or velar or uvular) consonant
@@ -45524,6 +45550,9 @@ luao [(c) (d) máq sI] @official 2026-12-16 #23vILodSlMNc $en ± %body_part
 luao @jiqci 2023-07-31 #1H-_pC1JHa $pl ± %body_part
 [type]predicate: ▯ to wystająca krawędź/obręcz.
 
+luaocha @evie 2026-12-19 #I2M_XL3Aj $en ±
+▯ is labial (phonetics)
+
 luaofuo @fagri 2020-06-24 #3qlHAJcJs $en ±
 [type]predicate: [gloss]‘kiss’; ▯ kisses ▯
   fagri (2020-06-24): (forked from a spreadsheet entry)
@@ -45551,9 +45580,6 @@ luaonıoqtı @evie 2026-12-19 #PWGQMR05E $en ±
 
 luaosaı @fagri 2021-09-09 #nlp8-5CV8 $en ±
 [type]predicate: [gloss]‘lipstick’; ▯ is lipstick
-
-luaotı @evie 2026-12-19 #QZNKTwuCg $en ±
-▯ is labial (phonetics)
 
 luaotoı @xorxes 2020-06-24 #v0ssZU62M $en ±
 [type]predicate: [gloss]‘kiss’; ▯ kisses ▯.
@@ -49670,6 +49696,9 @@ moemmoe [(c) (d) hó sI] @Laqme 2025-02-13 #ow4vaTYKM $en +1
 
 moemoaq @seaqtaq 2022-08-18 #vVTJKTe75 $en ±
 [type]predicate: [gloss]‘reminded by emotion’; ▯ is reminded of something personally significant due to experiencing a particular emotional state associated with the memory
+
+moemte @evie 2026-12-19 #5vBIRa_HI $en ±
+▯ is rounded (phonetics)
 
 moenoa @seaqtaq 2024-08-09 #EYWWnWLfO $en ±
 [type]predicate: ▯ is being cold/apathetic
@@ -54111,6 +54140,9 @@ nıetua @evie 2025-02-21 #aqoBnuv4G $en ±
 nıetuaıfuom @seaqtaq 2024-10-24 #tQwuoAcdZ $en ±
 [type]predicate: ▯ is a (corporeal) endoskeleton
 
+nıetualaq @evie 2026-12-19 #k6lf_6uBX $en ±
+▯ is an implosive (consonant)
+
 nıezobo @Laqme 2022-03-18 #xusvhLUgc $en ±
 [type]predicate: [gloss]‘underpants’; ▯ are underpants.
 
@@ -54765,6 +54797,12 @@ nıtıbeq @evie 2026-12-19 #VEGOciO64 $en ±
 
 nıtıbeqtı @evie 2026-12-19 #GZDXbjEuf $en ±
 ▯ is alveolar
+
+nıtıbeqtıapalatı @evie 2026-12-19 #P1CVny-Ho $en ±
+▯ is postalveopalatal (IPA "postalveolar", like [ʃ])
+
+nıtıbeqtıatı @evie 2026-12-19 #7pYs1Esn8 $en ±
+▯ is postalveolar (IPA "retroflex", like [ʂ])
 
 nıtıcuq @Dembim 2026-05-31 #g0GNA6Tr3 $en ±
 [type]predicate: ▯ departs this place.
@@ -58611,6 +58649,9 @@ palaq [(c) (d) máq sI] @Ilmen 2019-05-17 #wLvYrRXKl $en ± %body_part
 [type]predicate: [gloss]‘palm’; ▯ is a hand palm / foot sole.
   Ilmen (2019-05-17): From PIE *palam- (or some similar form) and also Proto-Austronesian *pálag (both meaning "palm of the hand" and being coincidentally similar in sound).
 
+palashaqtı @evie 2026-12-19 #5Djtveajj $en ±
+▯ is prepalatal (IPA "alveopalatal", like [ɕ])
+
 palataq [(c) (d) máq sI] @jiqci 2023-10-13 #zotQXrcWF $en ±
 [type]predicate: [gloss]‘planetree’; ▯ is a planetree / sycamore (genus Platanus).
 
@@ -59063,7 +59104,8 @@ paruqlaq @Ilmen 2019-09-17 #Eur1lUKi9Zv $en ± %linguistics,phonetics,sounds
 [type]predicate: [gloss]‘pharyngeal consonant’; ▯ is a pharyngeal consonant.
 
 paruqtı @evie 2026-12-19 #z6MLAH3vM $en ±
-▯ is pharyngeal (phonetics)
+▯ is (lower) pharyngeal
+  evie (2026-12-19): like ipa [ʡ ħ ʕ]
 
 Pasaka [(c) (d) hóq sI] @Laqme 2023-10-01 #S8D8p9IcT $en +1
 [type]predicate: [gloss]‘Easter’; ▯ is Easter / Passover / Pesach.
@@ -81032,6 +81074,7 @@ uzıu [(c) (d) hóq sI] @Laqme 2023-12-29 #NFFzaKlGm $en +1
 ꝡebı [(c) (d) hó sA] @salarua 2026-12-19 #o9TAVO5Gc $en ±
 [type]predicate: [gloss]‘whine’; ▯ whines/whimpers.
   salarua (2026-12-19): cf. **ꝡomu**
+  salarua (2026-12-19): Does *not* mean whine as in "complain"; this is specifically a high-pitched vocalization of distress.
 
 ꝡefa @xenon 2022-12-29 #GHCZxXqhH $en ±
 [type]predicate: [gloss]‘troublemaker’; ▯causes mischief; ▯ is a troublemaker.
