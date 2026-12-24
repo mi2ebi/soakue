@@ -78,6 +78,7 @@ pub fn main() {
     );
 
     println!("writing");
+    fs::create_dir_all("data").unwrap();
     fs::write("data/toakue.json", &dict_str).unwrap();
     fs::write("data/toakue.js", format!("const dict = {dict_str};")).unwrap();
 

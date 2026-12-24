@@ -17,6 +17,7 @@ use std::{
     time::Instant,
 };
 
+use itertools::Itertools as _;
 use rayon::prelude::*;
 use regex::Regex;
 
@@ -1887,16 +1888,20 @@ pub fn run(dict: &[Toa]) -> io::Result<()> {
     )?;
     writeln!(out, "feature_flags: {:?}", features())?;
     writeln!(out)?;
-    writeln!(out, "=== ANNOTATION ISSUES ===")?;
-    for toa in dict.iter().filter(|toa| {
-        !toa.warn
-            && toa.scope == "en"
-            && !toa.head.ends_with('-')
-            && (1 ..= 3).contains(&primary_arity(&toa.body).0)
-            && (!arity_metadata_consistent(toa)
-                || !annotation_values_valid(toa)
-                || !metadata_constraints_compatible_toa(toa))
-    }) {
+    let annotation_issues = dict
+        .iter()
+        .filter(|toa| {
+            !toa.warn
+                && toa.scope == "en"
+                && !toa.head.ends_with('-')
+                && (1 ..= 3).contains(&primary_arity(&toa.body).0)
+                && (!arity_metadata_consistent(toa)
+                    || !annotation_values_valid(toa)
+                    || !metadata_constraints_compatible_toa(toa))
+        })
+        .collect_vec();
+    writeln!(out, "=== ANNOTATION ISSUES ({}) ===", annotation_issues.len())?;
+    for toa in annotation_issues {
         writeln!(
             out,
             "{} #{}:\n    body_arity={} outside_parentheses={} frame_arity={:?} \

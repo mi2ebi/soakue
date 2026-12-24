@@ -2862,7 +2862,7 @@ beaıtuım @tcima 2026-10-20 #F2GrNPU2F $en ±
 beaızurunhoq @Ilmen 2024-07-09 #VUiXHySHJ $en ±
 [type]predicate: [gloss]‘power line’; ▯ is a power line.
 
-beaızurunhoqdunashuacaram @Ilmen 2024-07-09 #e7S1FdOYf $en ±
+beaızurunhoqdunashuacaram [(c c) (d d) máq sI] @Ilmen 2024-07-09 #e7S1FdOYf $en ±
 [type]predicate: [gloss]‘shell ammunition’; ▯ is a shell ammunition stuck in power line ▯.
 
 beajıoqkea [(c) (d) máq sI] @Ilmen 2020-03-06 #f2KUNXbzc $en +1 %artifact,machine
@@ -5594,7 +5594,7 @@ buadıba @seaqtaq 2025-03-22 #QEI7KwahR $en ±
 [type]predicate: ▯ colonizes ▯; ▯ invasively populates ▯ while aggressively displacing its native inhabitants
   seaqtaq (2025-03-22): Atelic. Implies agency and an intentionality on the part of the colonizer to displace the native inhabitants. Does not count for animal or plant populations that happen to displace others. Buadiba is reserved for people for the most part. For non-human populations, see **dıbajeaq**. For colonization of unpopulated land, see **buakeru**
 
-buaduna @jiqci 2024-03-22 #2pD46PwmX $en ±
+buaduna [(c) (d) hó sI] @jiqci 2024-03-22 #2pD46PwmX $en ±
 [type]predicate: [gloss]‘homestuck’; ▯ is homestuck.
 
 buafa [(c c) (d d) hó sA] @Laqme 2022-02-21 #KxIkrxBx0 $en +1
@@ -6092,8 +6092,8 @@ buhıam @Ilmen 2026-10-07 #-Jp9xiRmf $en ±
 buhuı @Machy 2022-04-15 #uH0CqCuFr $en ±
 [type]predicate: [gloss]‘nice’; ▯ is nice.
 
-buhuıkuı @Machy 2021-09-10 #s7SYNe5mn $en ±
-[type]predicate: [gloss]‘not bad for’; ▯ is not a bad person for satisfying ▯.
+buhuıkuı [(c 1i) (d d) hó sI] @Machy 2021-09-10 #s7SYNe5mn $en ±
+[type]predicate: [gloss]‘valid’; ▯ is not a bad person for satisfying ▯.
   Machy (2021-09-10): keywords: valid
   Machy (2021-09-10): reassures, reassurance, fine, legitimate
 
@@ -10827,7 +10827,7 @@ cheı @uakci 2022-02-11 #yLC0B1rQp $toa -1 %body_part
 lu he fe baq hoa mü paq sa shı muq ra pue pö baq ocha
   uakci (2022-02-11): jıoqhua
 
-cheıbea [(c) (d d) máq sI] @Ilmen 2019-02-04 #OnsYuVpxy $en +1 %body_part
+cheıbea [(c) (d) máq sI] @Ilmen 2019-02-04 #OnsYuVpxy $en +1 %body_part
 [type]predicate: [gloss]‘knuckle’; ▯ is a knuckle; ▯ is a finger or toe joint.
 
 cheıbıo [(c) (d) máq sI] @Ilmen 2019-04-16 #oXuJdZCba $en +1 %artifact
@@ -13906,8 +13906,8 @@ chuıtıao @uakci 2023-11-04 #0d-6k7YvK $en ±
 chujaomoa @jiqci 2023-11-11 #8jXHGkanw $en ±
 [type]predicate: [gloss]‘apocenter’; ▯ is a apocenter / apoapsis / point at ▯'s orbit furthest from the orbited object ▯.
 
-chuje @seaqtaq 2025-05-12 #XBv_A4Cqh $en ±
-[type]predicate: [gloss]‘sacrosanct name’; ▯ is sacrosanct in the way that names can be so; ▯ is such that it is seen as something private which, if known to one, grants one a (not necessarily literal) degree of influence or control over the one bearing it
+chuje [(c) (d) tá sF] @seaqtaq 2025-05-12 #XBv_A4Cqh $en ±
+[type]predicate: [gloss]‘sacrosanct’; ▯ is sacrosanct in the way that names can be so; ▯ is such that it is seen as something private which, if known to one, grants one a (not necessarily literal) degree of influence or control over the one bearing it
 
 chujefeao @seaqtaq 2025-05-12 #4BIzyzTQb $en ±
 [type]predicate: [gloss]‘feel discomforted’; ▯ feels discomforted / violated due to another (likely not in good graces with them) using their name given their perceived sanctity / inherent privacy of it
@@ -14673,8 +14673,9 @@ dalu @seaqtaq 2019-09-15 #wcz9vWk55 $en +1
 dam- @uakci 2023-03-26 #ja74N-c25 $en ±
 [type]prefix: [gloss]‘stage.PREF’; prefix form of **dam**
 
-dam @uakci 2023-03-26 #AIyg1J05J $en ±
+dam [(c c) (d d) máq sI] @uakci 2023-03-26 #AIyg1J05J $en ±
 [type]predicate: [gloss]‘spatio-temporal stage’; ▯ is a spatio-temporal stage/slice of ▯.
+  Ilmen (2026-12-24): sememe: nepina 21
 
 dama [(c 1i) (d d) tá sF] @fagri 2021-08-21 #cW7az4mE4 $en +1
 [type]predicate: [gloss]‘prone to’; ▯ is apt/prone/likely to satisfy property ▯
@@ -15365,6 +15366,7 @@ daqnuı @el 2022-07-10 #Jn1fsYENj $tok ± %time
 
 daqpaq [(c c) (d d) máq sI] @Ilmen 2019-02-10 #E9DdfqgD9 $en ± %time
 [type]predicate: [gloss]‘temporal slice’; ▯ is a temporal slice of ▯.
+  Ilmen (2026-12-24): sememe: nepina 21
 
 daqpoaq @kazoo 2026-01-17 #vLH5yHRc6 $en ±
 [type]predicate: ▯ is anachronic.
@@ -19018,9 +19020,10 @@ eıtua [(c c 1j) (d d d) hó sA] @seaqtaq 2023-04-02 #8FKFsow46 $en -1
 eja @uakci 2024-04-24 #phlGH3hM4 $en -1
 [type]predicate: ▯ is an event expressed by an **ë** clause.
 
-ejı @TheAndSys 2023-10-18 #nmnIMvtTu $en -1
+ejı [(c c 1i) (d n d) hó sI] @TheAndSys 2023-10-18 #nmnIMvtTu $en -1
 [type]predicate: [gloss]‘deem’; ▯ deems/judges/evaluates ▯ to have property ▯
   TheAndSys (2023-10-18): might already exist, had no idea how to look it up
+  evie (2026-12-24): functionally equivalent in serials to <@robintown =jıe>
 
 eju @Laqme 2021-10-03 #qjeK82HGr $en +2
 [type]interjection: [gloss]‘let's.see’; ‘let's see…’ (searching, remembering, calculating, deciding)
@@ -29952,7 +29955,7 @@ hıajaq [(c) (n) tá sF] @Laqme 2024-04-25 #bjpex4bEq $en ±
 [type]predicate: [gloss]‘what on earth’; What on earth is ▯ (doing)?
   Laqme (2024-04-25): "minced oath" for **hıafaq**
 
-hıala @uakci 2024-01-19 #7xEt304N8 $en +1
+hıala [(c c) (d d) tá sF] @uakci 2024-01-19 #7xEt304N8 $en +1
 [type]predicate: [gloss]‘how related?’; ▯ is in what relationship with ▯? ▯ and ▯ satisfy what relation?
 
 hıam [(c) (d) tá sF] @Laqme 2022-12-18 #5gY6B-Fjs $en +2
@@ -33265,11 +33268,6 @@ Ilakıshızu [(c) (d) hóq sF] @Avaxar 2024-05-13 #eyno3iwRm $en +1
   fagri (2021-09-30): opposite of **pua**
   Dembim (2026-02-04): Frame: c 1i
   Dembim (2026-02-04): Pronominal_class: ho
-
-⚠ ıloqmas @mimiaoganhaqpy 2024-05-10 #7F7GK4udk $en -1
-[type]predicate: [gloss]‘idiot’; ▯ is an idiot. (mildly rude)
-  mimiaoganhaqpy (2024-05-10): Etymology: Elon Musk
-  mimiaoganhaqpy (2024-05-10): ← **ıloqmys**
 
 ım @uakci 2023-04-19 #i7_nS8iXF $en +1
 [type]name verb: [gloss]‘named’; turns the following reduced relative clause into a verb: ▯ is named “[that clause]”.
@@ -40847,7 +40845,7 @@ kaome @lassc 2025-11-20 #fybA2bS4f $en ±
 [type]predicate: ▯ is a database.
   lassc (2025-11-20): cf. **daoshuo** (synonym)
 
-kaomıeq @Laqme 2022-03-18 #R5lGvRumF $en ±
+kaomıeq [(c 1x) (d d) hó sI] @Laqme 2022-03-18 #R5lGvRumF $en ±
 [type]predicate: [gloss]‘look up’; ▯ looks up what satisfies property ▯.
 
 kaomojı @evie 2025-06-11 #ZcDs2mS4P $en ±
@@ -41573,7 +41571,7 @@ katame @akesi 2020-04-02 #dRctcyw4b $en +1
 katana @Ilmen 2019-06-25 #GuN1A8nt1 $en ± %artifact,weapon
 [type]predicate: [gloss]‘katana’; ▯ is a katana.
 
-katao @lassc 2026-03-16 #_Ak_R-Gua $en +1
+katao @lassc 2026-03-16 #_Ak_R-Gua $en +2
 [type]predicate: [gloss]‘decide’; ▯ decides/chooses/opts/elects to satisfy property ▯.
   lassc (2026-03-16): **taokakoe** is too wordy for this imo
   Dembim (2026-03-17): decides to do
@@ -53820,7 +53818,7 @@ mıesho @Laqme 2024-06-24 #DdgeK7TpZ $en ±
 mıetao [(c) (d) hó sA] @Ilmen 2019-01-30 #wp7chLt0x $en +1 %action
 [type]predicate: [gloss]‘lives’; ▯ lives (activity); ▯ leads or lives their life.
 
-mıetaodam @salarua 2024-09-13 #tEtdcYoAU $en ±
+mıetaodam [(c) (d) hóq sI] @salarua 2024-09-13 #tEtdcYoAU $en ±
 [type]predicate: [gloss]‘slice-of-life’; ▯ is of the slice-of-life genre.
 
 mıetaodam @seaqtaq 2024-09-11 #ycOtF18Fv $en -1
@@ -54109,7 +54107,7 @@ mıqda @jiqci 2023-08-17 #JEHvyM-sw $en ±
 mıqdanoaı @Laqme 2024-09-09 #pHxAwSHr9 $en ±
 [type]predicate: ▯ is almond milk.
 
-⚠ mıqdoe @uakci 2018-12-08 #SCP1WFmJ1 $en ±
+⚠ mıqdoe [(c c) (d d) máq sI] @uakci 2018-12-08 #SCP1WFmJ1 $en ±
 [type]predicate: [gloss]‘stuck in loop’; ▯ executes ▯ perpetually; ▯ is stuck in infinite loop ▯; ▯ doesn’t halt.
 
 mıqdoe @uakci 2018-12-08 #ccKO4w7gf $en -1
@@ -57399,7 +57397,7 @@ najucı @evie 2025-05-08 #5lSfWEeFY $en ±
 [type]predicate: [gloss]‘overhead’; ▯ is overhead / required preparation for satisfying property ▯
   evie (2025-05-08): etym polish narzucić
 
-nako @TheAndSys 2023-10-18 #jFrXcagpo $en ±
+nako [(c c) (d d) tá sI] @TheAndSys 2023-10-18 #jFrXcagpo $en +1
 [type]predicate: [gloss]‘spare’; ▯ is spare, is extra, is a leftover from process ▯
 
 nạ́kuı @robintown 2024-06-28 #iNKXn_RUc $en ±
@@ -57849,6 +57847,7 @@ naomeaı @mimiaoganhaqpy 2023-02-06 #YOsAZmGND $en ±
 
 naomejıo @Laqme 2024-12-05 #67aYlf9FO $en ±
 [type]predicate: ▯ is a public aquarium.
+  jiqci (2026-12-23): oceanarium
 
 naomı [(c) (d) máq sI] @official 2026-12-16 #rjEmOUskao4D $en ±
 [type]predicate: [gloss]‘ocean’; ▯ is an ocean.
@@ -61998,7 +61997,7 @@ nuhao @Laqme 2025-05-12 #y3ws07bZ0 $en +3
 [type]predicate: [gloss]‘be.so’; nullary **hao**
   Laqme (2025-05-12): ≈ **hao báq hao** or **juna báq hao**. Translateable as ellipsis or "be so", like **Pu fı nuhao** = "It was about to (be so)."
 
-nuhı @Laqme 2025-01-13 #yZE5BH34_ $en ±
+nuhı @Laqme 2025-01-13 #yZE5BH34_ $en -1
 [gloss]‘what's happening’; What's happening? / What is the case?
   Laqme (2025-01-13): Nullary counterpart to **hıa** and **hıala**.
 
@@ -65075,7 +65074,7 @@ paqroı @uakci 2021-11-07 #raph9X9v6 $en ±
 paqroı @uakci 2021-11-07 #Ipiyx2W5I $toa ±
 [type]predicate: tu raı bı she pâq ráı ▯ cy pâq ráı ▯ ra ▯
 
-paqrueq @seaqtaq 2024-08-10 #s1fGkKlZZ $en ±
+paqrueq [(c c) (d d) máq sI] @seaqtaq 2024-08-10 #s1fGkKlZZ $en ±
 [type]predicate: [gloss]‘ingrained’; ▯ is tightly ingrained/incorporated within/stuck within▯
 
 paqsao @seaqtaq 2024-10-02 #1IgwY8w6J $en ±
@@ -70141,7 +70140,7 @@ reqchuq @Ilmen 2023-03-10 #GPeC-cOML $en ±
 reqdaku @uakci 2023-11-21 #0-K3H5OCP $en ±
 [type]predicate: [gloss]‘rendaku’; ▯ is rendaku or any similar voicedness sandhi.
 
-reqde @fagri 2021-08-15 #_hLOYWtNa $en +1
+reqde [(c) (d) hó sI] @fagri 2021-08-15 #_hLOYWtNa $en +2
 [type]predicate: [gloss]‘attractive’; ▯ is attractive/handsome/beautiful/hot
   Dembim (2026-02-10): Frame: c
   Dembim (2026-02-10): Pronominal_class: ho
@@ -78349,7 +78348,7 @@ suıha @Snow 2023-05-29 #btcbdAVaX $en ±
 suıjeo @seaqtaq 2019-02-07 #a_jELYGpv $en -1
 [type]predicate: (fork of #K1xPDYTKp) ▯ jeo’s ▯ at its (lower )limit; ▯ satisfies property ▯ as little as feasible.
 
-suıjuı @Ilmen 2019-02-23 #hdlTcK7pJ $en ± %amount
+suıjuı [(c 1i) (d d) tá sF] @Ilmen 2019-02-23 #hdlTcK7pJ $en ± %amount
 [type]predicate: [gloss]‘minutely’; ▯ has property ▯ to an extremely small extent.
 
 suıjuoq @uakci 2022-05-17 #m3ncyihVQ $en ±
@@ -80732,7 +80731,7 @@ shıo'ako @jiqci 2024-01-29 #lupk-dtvK $en ±
 shıocheı @kazoo 2025-10-01 #62capcCni $tr ±
 [type]predicate: ▯ bir arşındır.
 
-shıodıa @jiqci 2024-01-24 #BOT02r2ZW $en +1
+shıodıa [(c) (d) hó sA] @jiqci 2024-01-24 #BOT02r2ZW $en +1
 [type]predicate: [gloss]‘shrugs’; ▯ shrugs.
 
 shıoı @lassc 2025-03-25 #L1DgOD1aC $en ±
@@ -84292,7 +84291,7 @@ teoqleo @uakci 2023-11-01 #juWGMIPio $en ±
   uakci (2023-11-01): more specifically, could refer to: being examined / taking an exam / pop quiz / trivia quiz; being surveyed/polled / handed a questionnaire; being interviewed (as an employee; on the radio); being tried (as in witch trials), trialed (in court); questioned (by the police), put into doubt (wallslammed and forced to confess); bearing solicited witness/testimony; being rapid-fired icebreakers on a first date; so on so forth
   uakci (2023-11-01): interrogated, interrogation
 
-teoqlı @Ilmen 2020-02-12 #JKoG24czI $en ±
+teoqlı @Ilmen 2020-02-12 #JKoG24czI $en -1
 [type]predicate: [gloss]‘predicate asked’; ▯ is the predicate which question ▯ (quote) asks to fill in.
 
 teoqme @Laqme 2023-11-01 #0eb6YWjEW $en ±
@@ -85087,7 +85086,7 @@ tıdua @Laqme 2021-09-29 #7Sk3rNh_e $en ±
 ⚠ tıduafuı @uakci 2020-02-08 #yGqZzYfh6 $en -1
 [type]predicate: ▯ (plural) are ordered / orderly; It is easy to find out where ▯ (plural) are for ▯.
 
-tıduaı @uakci 2019-07-05 #p9PgXYLKw $en ±
+tıduaı [(c c) (d d) hó sI] @uakci 2019-07-05 #p9PgXYLKw $en ±
 [type]predicate: [gloss]‘stuck’; ▯ is forced to be at ▯; ▯ is stuck at ▯.
 
 ⚠ tıduanoa @uakci 2020-02-08 #EiCQaU--5 $en ±
@@ -86726,7 +86725,7 @@ toenıoqchuo @Ilmen 2020-03-01 #JobjWhdn0 $en ± %artifact
 toenua @seaqtaq 2024-10-30 #VjL4LV30O $en ±
 [type]predicate: [gloss]‘cut from’; ▯ cuts from ▯, ▯
 
-toepaq @Laqme 2020-01-03 #c-m4Zp4fB $en ±
+toepaq [(c c) (d d) máq sI] @Laqme 2020-01-03 #c-m4Zp4fB $en ±
 [type]predicate: [gloss]‘slice of’; ▯ is a slice of / a part cut out of ▯.
 
 ⚠ toeq @Ilmen 2024-11-10 #ppFm1FsPu $en ± %logic
@@ -86774,7 +86773,7 @@ toeqruaq @jiqci 2024-01-10 #LNUYzBah2 $en +1
 toeqtaq @uakci 2024-05-05 #FwEpI4duA $en ±
 [type]predicate: [gloss]‘recursive’; ▯ is recursive/self-referential/autotelic.
 
-toese @Ilmen 2019-05-14 #W0zMN_4Xh $en ±
+toese [(c c) (d d) máq sI] @Ilmen 2019-05-14 #W0zMN_4Xh $en ±
 [type]predicate: [gloss]‘slice’; ▯ is a slice / portion / part cut from ▯.
 
 toeshaı @Ilmen 2020-01-01 #1jMvDM7D6 $en +1
@@ -88661,7 +88660,7 @@ ualaq @uakci 2022-09-22 #tdnD6sYuH $en ±
 uam @Laqme 2024-05-11 #G_Ai-LEM0 $en +2
 [type]interjection: [gloss]‘aww’; 'awww, how cute!'
 
-uane @uakci 2022-02-08 #Z0YfrcdnC $en +1
+uane [(c c) (d d) tá sF] @uakci 2022-02-08 #Z0YfrcdnC $en +1
 [type]predicate: [gloss]‘is as much as’; ▯ is as much as ▯; ▯ is ▯, which is quite high.
   uakci (2022-02-08): **ua** + **ne**. ex. **ủane cỉ** ‘as much as six’, or as in ‘they ate *six* entire-ass slices?!’
 

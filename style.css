@@ -52,14 +52,7 @@ p:has(#search) {
   align-items: center;
 }
 #post {
-  display: flex /* contents */;
-  /*
-  apparently some browsers (*cough* safari)
-  don't do `display: contents` properly wrt a11y
-  */
-  flex-wrap: nowrap;
-  gap: 8px;
-  align-items: center;
+  display: contents;
 }
 #btns,
 #len,

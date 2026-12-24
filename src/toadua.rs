@@ -1,4 +1,4 @@
-use std::{cmp::Ordering, fmt::Display, sync::LazyLock};
+use std::{cmp::Ordering, fmt::Display, io::Write, sync::LazyLock};
 
 use itertools::Itertools as _;
 use jiff::fmt::rfc2822;
@@ -229,11 +229,11 @@ impl Toa {
         }
     }
 
-    pub fn check_for_multiword_gloss(&self) {
+    pub fn check_for_multiword_gloss<W: Write>(&self, out: &mut W) {
         if let Some(ref gloss) = self.gloss
             && gloss.contains(' ')
         {
-            println!("{} #{} has multiword gloss `{gloss}`", self.head, self.id);
+            writeln!(out, "{} #{} has multiword gloss `{gloss}`", self.head, self.id).unwrap();
         }
     }
 }
