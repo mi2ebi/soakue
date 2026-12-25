@@ -99,9 +99,9 @@ distribution: constrained  97.4% (7149/7339); independent  97.4%
     d n -> d d: 27
     d n d -> d d d: 18
     d d -> n d: 16
+    d -> n: 10
     d d d -> d n d: 10
     n n -> d d: 10
-    d -> n: 10
 
 pronoun: constrained  80.5% (5910/7339); independent  80.4%
   constraint effects: changed 34, corrected 17, worsened 10
@@ -188,8 +188,8 @@ frame:
                1.30    21 _TAG_amount
   2ii          2.74    12 itself
                2.53    22 _RAKU_LAST_taq
-               1.81     2 _BOUND_BEFORE_3_itself
                1.81     2 _BOUND_BEFORE_ANYDIST_itself
+               1.81     2 _BOUND_BEFORE_3_itself
                1.79    12 related
                1.76     3 _BOUND_BEFORE_BI_by_property
                1.73    47 _BOUND_BEFORE_4_to
@@ -256,26 +256,26 @@ frame:
                1.49     3 happen
                1.39     2 _GLOSS_increase
                1.38     1 increases
-               1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.38     1 _BOUND_AFTER_1_increases
+               1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.28    14 _BOUND_AFTER_ANYDIST_true
   1x           3.13    16 property
                1.98     5 _BOUND_BEFORE_1_property
                1.98     5 _BOUND_BEFORE_ANYDIST_property
                1.63    12 _RAKU_FIRST_ıq
-               1.44     1 _RAKU_LAST2_cha_so
                1.44     1 _BOUND_AFTER_ANYDIST_tedious
-               1.44     1 _BOUND_AFTER_BI_is_tedious
-               1.44     1 _BOUND_AFTER_2_tedious
                1.44     1 tedious
+               1.44     1 _BOUND_AFTER_2_tedious
+               1.44     1 _RAKU_LAST2_cha_so
+               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.38     8 _C3_aso
-  2xx          1.82     1 _BOUND_AFTER_BI_is_transitive
-               1.82     1 _BOUND_BEFORE_1_relation
-               1.82     1 _BOUND_BEFORE_ANYDIST_relation
+  2xx          1.82     1 _BOUND_BEFORE_ANYDIST_relation
                1.82     1 _RAKU_LAST2_toeq_jeq
                1.82     1 _BOUND_AFTER_ANYDIST_transitive
-               1.82     1 transitive
+               1.82     1 _BOUND_BEFORE_1_relation
                1.82     1 _BOUND_AFTER_2_transitive
+               1.82     1 transitive
+               1.82     1 _BOUND_AFTER_BI_is_transitive
                1.82     5 relation
                1.62     4 _RAKU_LAST_jeq
                1.55    28 _C3_jeq
@@ -362,8 +362,8 @@ frame:
                0.79    12 each
                0.78    62 by
                0.76     3 two
-  c            1.31  1741 _ARITY_2
-               1.31  1741 _BIAS
+  c            1.31  1741 _BIAS
+               1.31  1741 _ARITY_2
                0.57    85 _C2_uq
                0.50  1741 ▯
                0.49   394 of
@@ -383,8 +383,8 @@ frame:
                0.70    10 _BOUND_BEFORE_1_that
                0.68    16 _BOUND_AFTER_2_the
                0.64    34 that
-               0.63     2 _RAKU_FIRST_dua
                0.63     2 _C3_dua
+               0.63     2 _RAKU_FIRST_dua
   1i           1.60   142 property
                1.02   133 _BOUND_BEFORE_ANYDIST_property
                0.95   131 _BOUND_BEFORE_1_property

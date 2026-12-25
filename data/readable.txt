@@ -91079,6 +91079,7 @@ zua [(c 0) (n d) hó sA] @robintown 2021-11-06 #PgzfTcovE $en +4
 [type]predicate: [gloss]‘prevent’; ▯ (agent) prevents ▯ from being the case.
   Dembim (2026-02-04): Frame: c 0
   Dembim (2026-02-04): Pronominal_class: ho
+  evie (2026-12-25): agentive **boq**
 
 zua [(c 0) (n d) hó sA] @uakci 2021-10-16 #LK0wzVYXq $en +3
 [type]predicate: [gloss]‘make not’; ▯ makes ▯ not be the case.
