@@ -7594,8 +7594,8 @@ caqmıa @seaqtaq 2024-07-13 #0m3O2_vEB $en ±
 caqmuao @jiqci 2026-07-13 #vnzzJY53h $en ±
 [type]predicate: ▯ is a hierarchy / chain of command.
 
-caqmuse @uakci 2019-04-21 #l0Eh8A6t5 $en ±
-[type]predicate: [gloss]‘result of being conducted’; ▯ is the result of being conducted by ▯.
+caqmuse @uakci 2019-04-21 #l0Eh8A6t5 $en -1
+[type]predicate: ▯ is the result of being conducted by ▯.
 
 caqnhoq @robintown 2023-02-07 #YaBAfLqTW $en ±
 [type]predicate: [gloss]‘leash’; ▯ is a leash/lead.
@@ -9897,7 +9897,7 @@ bu dua dóshı câ hı ráı dûaı jeo dógu na na, na ru mıu dóshı dógu da
 cuoha @Laqme 2025-04-12 #X6Bhd_2JK $en ±
 [type]predicate: [gloss]‘presumably’; Presumably ▯ is the case.
 
-cuoı [(c c 2ij) (d d d) tá sF] @el 2022-07-10 #x3KU_gp9g $en +3 %logic
+cuoı [(c c 2ij) (d d d) tá sF] @el 2022-07-10 #x3KU_gp9g $en +2 %logic
 [type]predicate: [gloss]‘satisfy relation’; ▯ and ▯ satisfy relation ▯
   el (2022-07-10): = **gujeo**
 
@@ -15256,13 +15256,13 @@ daqko [(c c c) (d d d) tá sF] @fagri 2018-11-21 #hpnOBbz5D $en +1
 daqko [(c c 1x) (d d d) tá sF] @fagri 2018-11-21 #SCVEnTN_B $en ±
 [type]predicate: [gloss]‘nth in time’; ▯ is the ▯th among those satisfying property ▯, sorted by time
 
-daqleaq @uakci 2020-05-19 #Iq5Dfx29L $en ±
+daqleaq [(c c) (d d) hóq sE] @uakci 2020-05-19 #Iq5Dfx29L $en -1
 [type]predicate: [gloss]‘abut’; ▯ meets with ▯ in time; ▯ and ▯ happen adjacently / 'in quick succession'.
 
-daqleaqfıa @Ilmen 2022-10-27 #pCvSbZiaw $en ±
+daqleaqfıa @Ilmen 2022-10-27 #pCvSbZiaw $en -1
 [type]predicate: [gloss]‘immediately precede’; ▯ immediately precedes ▯ in the temporal sequence of what instantiates property ▯.
 
-daqleaqsıe @Ilmen 2022-10-27 #9AT3PCS6N $en ±
+daqleaqsıe @Ilmen 2022-10-27 #9AT3PCS6N $en -1
 [type]predicate: [gloss]‘next’; ▯ is next, immediately follows ▯ in the temporal sequence of what instantiates property ▯.
 
 daqleı [(0) (d) hóq sP] @Laqme 2024-05-04 #aCuNvslTZ $en ±
@@ -17239,7 +17239,7 @@ doehua @seaqtaq 2019-06-30 #AVO5-OVnK $en ±
 doehuı @seaqtaq 2024-09-03 #Bm37j2FDK $en ±
 [type]predicate: ▯ is ineffective/unfit at fulfilling function ▯ (property)
 
-doejeaq @seaqtaq 2022-01-07 #Kz0w68rl5 $en ±
+doejeaq @seaqtaq 2022-01-07 #Kz0w68rl5 $en -1
 [type]predicate: [gloss]‘enhance’; ▯ enhances ▯ in function ▯ (property)
 
 ⚠ doejuoq @Laqme 2022-11-01 #b69Pw1fO5 $en ±
@@ -18790,6 +18790,9 @@ eaı @jiqci 2026-02-04 #KdlbocnHg $en ±
 eaı'ıq @evie 2026-05-27 #4Mm45H13M $en ±
 [type]predicate: ▯ vibe-satisfies-property-▯; ▯ gets an AI to satisfy property ▯ for them
 
+eaıbaı @evie 2026-12-24 #vEc04tnwK $en ±
+▯ vibe(code)s ▯
+
 eajıaq @Ilmen 2022-11-05 #buZNwhbqM $en ±
 [type]predicate: [gloss]‘imaginary world’; ▯ is an imaginary world.
 
@@ -19849,7 +19852,7 @@ faıkua @fagri 2018-12-15 #ywYL7cHvn $en -1
 [type]predicate: ▯ is a living room
   fagri (2018-12-15): -1, see joqkūa
 
-faıkuoı @uakci 2022-08-04 #LI03ol7YA $en ±
+faıkuoı [(c 1i) (d d) tá sF] @uakci 2022-08-04 #LI03ol7YA $en ±
 [type]predicate: [gloss]‘below average’; ▯ satisfies property ▯ to a below-average extent.
 
 faıkuoı @seaqtaq 2025-04-19 #CP57-mOuZ $en ±
@@ -21389,7 +21392,7 @@ fıra @evie 2025-04-10 #49QGmrDTk $en ±
 [type]predicate: ▯ is a font
 
 fısa @Ilmen 2020-02-26 #Y-tjCYgLe $en ± %logic,quantification,binary_quantifier
-[type]predicate: [gloss]‘some of’; some thing(s) has/have property ▯ among the things having the property ▯.
+[type]predicate: some thing(s) has/have property ▯ among the things having the property ▯.
 
 fısıa @Ilmen 2020-02-26 #0A9HF-n5a $en ± %logic,quantification,binary_quantifier
 [type]predicate: [gloss]‘none of’; nothing has property ▯ among the things having property ▯.
@@ -23067,7 +23070,7 @@ gaqcıa [(c) (d) tá sI] @seaqtaq 2019-01-31 #thkbKTuiO $en +1
 gaqcıamoe @fagri 2021-10-02 #ropkcFcm2 $en ±
 [type]predicate: [gloss]‘feel lonely’; ▯ feels lonely
 
-gaqcheo @uakci 2019-03-09 #roRMTBPB_ $en ±
+gaqcheo [(c 1i) (d d) tá sF] @uakci 2019-03-09 #roRMTBPB_ $en ±
 [type]predicate: [gloss]‘do together’; ▯ do ▯ together.
 
 gaqdaka @salarua 2022-12-30 #DUXrcKorK $en ±
@@ -25106,9 +25109,6 @@ gıqtua @uakci 2018-12-26 #LxX5yEHYY $en ±
 [type]predicate: [gloss]‘undo’; ▯/c does ▯/0 after having done ▯/0 in order to revert ▯/0 to its previous state; ▯, by doing (making happen) ▯, undoes ▯, bringing back ▯.
   uakci (2018-12-26): +1
 
-Gıqzaıkabu @jiqci 2024-04-11 #ZKzv-tcga $en ±
-[type]predicate: [gloss]‘Cape of Good Hope’; ▯ is the Cape of Good Hope.
-
 gıqzıu @Ilmen 2022-07-31 #y8QM0AFsH $en ±
 [type]predicate: [gloss]‘negative’; ▯ = −▯. ▯ is the inverse of the number ▯.
 
@@ -25297,6 +25297,9 @@ gıꝡa @uakci 2022-12-29 #-s5InETfh $en ±
 
 gıza @Machy 2022-05-13 #ALA6Uy3hj $en -1
 [type]predicate: ▯ is approved of by the speaker.
+
+Gızaıkabu @jiqci 2026-12-24 #PHwdTTlQY $en ±
+▯ is the Cape of Good Hope.
 
 gızı @uakci 2022-07-29 #MErEQvJor $en ±
 [type]interjection: [gloss]‘quite the opposite’; quite the opposite
@@ -25740,7 +25743,7 @@ gofo @robintown 2023-12-02 #llokoHfnh $en ±
 gogu [(c) (d) hó sI] @Laqme 2023-09-22 #_ER75cK5K $en +1
 [type]predicate: [gloss]‘burp’; ▯ burps / belches.
 
-goha @Ilmen 2020-01-30 #wt7MpsMtu $toa ±
+goha @Ilmen 2020-01-30 #wt7MpsMtu $toa -1
 [type]predicate: gujeo ▯ há ▯.
 
 gohao @uakci 2022-08-30 #nAeusREmo $en -1
@@ -25748,12 +25751,12 @@ gohao @uakci 2022-08-30 #nAeusREmo $en -1
   uakci (2022-08-30): **shảo jí pó sa shảmu** = **shảo jí gôhao shảo ja sa shảmu**
   evie (2026-11-27): -1 what why
 
-gohı @Ilmen 2022-10-07 #d8jpU-R0R $en ± %logic
-[type]predicate: [gloss]‘given relation’; The proposition "what satisfies the predicate ▯" is such that ▯ is in relation ▯ with that proposition. More precisely: considering the predicate ▯, the thing ▯ and the relation ▯: for all X, the proposition that X is an argument structure which satisfies the predicate is true iff the thing is in that relation with the proposition.
-  Ilmen (2022-10-07): Example: «gỏhı dủa jí jîa lủaqtaı ja da» = «dủa jí jîa lủaqtaı hı da».
-
 gohı @Ilmen 2020-01-27 #u-UZ1CUmA $toa -1 %logic
 = ja jane ja raı ja guja bı tu sıeme bı jeo re lu gujeo ráı hóa gúja na mêjeo jáne síeme.
+
+gohı @Ilmen 2022-10-07 #d8jpU-R0R $en -1 %logic
+[type]predicate: [gloss]‘given relation’; The proposition "what satisfies the predicate ▯" is such that ▯ is in relation ▯ with that proposition. More precisely: considering the predicate ▯, the thing ▯ and the relation ▯: for all X, the proposition that X is an argument structure which satisfies the predicate is true iff the thing is in that relation with the proposition.
+  Ilmen (2022-10-07): Example: «gỏhı dủa jí jîa lủaqtaı ja da» = «dủa jí jîa lủaqtaı hı da».
 
 goho @Ilmen 2019-02-18 #2kVapmzpv $en ±
 [type]predicate: [gloss]‘do so to them’; ▯ is in relation ▯ with them/her/him.
@@ -25761,19 +25764,19 @@ goho @Ilmen 2019-02-18 #2kVapmzpv $en ±
   uakci (2019-02-18): +1
   uakci (2021-11-10): -1 – pronoun spaghetti (please replace with just “it” or “them”)
 
-goho @Ilmen 2020-01-30 #YQCaErTp- $toa ±
+goho @Ilmen 2020-01-30 #YQCaErTp- $toa -1
 [type]predicate: gujeo ▯ hó ▯.
 
 goho @Ilmen 2021-11-10 #BTBAeFJ9c $en -1
 [type]predicate: ▯ is in relation ▯ with them.
 
-gohoa @Ilmen 2020-01-30 #srMapzTVU $toa ±
+gohoa @Ilmen 2020-01-30 #srMapzTVU $toa -1
 [type]predicate: gujeo ▯ hóa ▯.
 
-gohoq @Ilmen 2020-01-30 #r14nkoV-V $toa ±
+gohoq @Ilmen 2020-01-30 #r14nkoV-V $toa -1
 [type]predicate: gujeo ▯ hóq ▯.
 
-gohoshao @Machy 2021-10-31 #jZQnlwzPO $en ±
+gohoshao @Machy 2021-10-31 #jZQnlwzPO $en -1
 [type]predicate: [gloss]‘propose’; ▯ propositions ▯ to be in relation ▯ with them(the former).
   Machy (2021-10-31): keywords: "asks, requests, proposes"
 
@@ -25933,7 +25936,7 @@ goıtoıtaq @uakci 2022-07-03 #5Q2_VDce4 $en ±
 gojeı @Ilmen 2021-09-02 #3mdxzDC5e $en ±
 [type]predicate: [gloss]‘second argument’; ▯ is the referent of the most recent argument slot that is the second of its predicate (go-slot).
 
-gojı [(c 1i) (d d) tá sF] @Ilmen 2019-02-18 #FLWJuBXfI $en +1 %deixis,discourse_participants
+gojı [(c 1i) (d d) tá sF] @Ilmen 2019-02-18 #FLWJuBXfI $en ± %deixis,discourse_participants
 [type]predicate: [gloss]‘relate to 1S by’; ▯ is in relation ▯ with me.
   Laqme (2019-02-18): +1
   uakci (2019-02-18): +1
@@ -26114,7 +26117,7 @@ goqzıa @seaqtaq 2024-11-13 #mWFvRaOfj $en ±
 gorılaı @Ilmen 2018-10-20 #nneDth8bv $en ± %lifeform,animal,vertebrate,mammal
 [type]predicate: [gloss]‘gorilla’; ▯ is a gorilla.
 
-gosa @Ilmen 2020-02-17 #bgLEIcvCL $en ±
+gosa @Ilmen 2020-02-17 #bgLEIcvCL $en -1
 [type]predicate: [gloss]‘relate to something’; ▯ is in relation ▯ with something.
 
 goso [(c) (d) hó sI] @official 2026-12-16 #lJCGzzLkWNBW $en ±
@@ -26150,15 +26153,15 @@ gososhoaınueq @salarua 2022-11-13 #Tkham1pSa $en ±
 gosoze @robintown 2023-11-28 #Ktg8UYyrO $en ±
 [type]predicate: [gloss]‘chicken broth’; ▯ is chicken broth/stock.
 
-gosuq [(c 1i) (d d) tá sF] @Ilmen 2019-02-18 #ROPj1HuiA $en +1 %deixis,discourse_participants
+gosuq [(c 1i) (d d) tá sF] @Ilmen 2019-02-18 #ROPj1HuiA $en ± %deixis,discourse_participants
 [type]predicate: [gloss]‘relate to 2S by’; ▯ is in relation ▯ with you.
   Laqme (2019-02-18): +1
   uakci (2019-02-18): +1
 
-gosuq @Ilmen 2020-01-30 #Dsr5FjG_B $toa ± %deixis,discourse_participants
+gosuq @Ilmen 2020-01-30 #Dsr5FjG_B $toa -1 %deixis,discourse_participants
 [type]predicate: gujeo ▯ súq ▯.
 
-goshe @Ilmen 2021-10-07 #J0iFN2pzB $en ±
+goshe @Ilmen 2021-10-07 #J0iFN2pzB $en -1
 [type]predicate: [gloss]‘if then relation’; If the proposition ▯ is the case then ▯ is in relation ▯ with that proposition.
 
 gotıko @robintown 2023-09-18 #6Iqx4NmAA $en ±
@@ -26172,7 +26175,7 @@ gotıko @robintown 2023-09-18 #6Iqx4NmAA $en ±
 ⚠ goucheo @uakci 2021-09-06 #C4a2kNzwu $en ±
 [type]predicate: [gloss]‘multilateral deal’; ▯ are all acts that are part of a multilateral deal.
 
-⚠ goutıao @uakci 2021-11-04 #LvQlXbUrn $en ±
+⚠ goutıao @uakci 2021-11-04 #LvQlXbUrn $en -1
 [type]predicate: [gloss]‘collude’; ▯ and ▯ collude/compromise by establishing relation ▯.
 
 gu- @seaqtaq 2024-10-30 #IYM0jF4sQ $en ±
@@ -29312,7 +29315,7 @@ heo @zearen 2023-03-07 #u7YMEo97A $jbo ± %logic
 heo'aq @akesi 2020-04-20 #4DWQfZXAe $en -1
 [type]predicate: ▯ is hypocritical, ▯ is a hypocrite
 
-heobuaq @uakci 2023-03-23 #cvKbkWurD $en ±
+heobuaq [(c c 2xx) (d d d) tá sF] @uakci 2023-03-23 #cvKbkWurD $en ±
 [type]predicate: [gloss]‘conflated’; ▯ is conflated with ▯ in property ▯; ▯ and ▯ have drifted such that they no longer differ in property ▯.
 
 heocıaoloı @Ilmen 2020-02-08 #mo2DEHAnv $en ± %emotion
@@ -33658,12 +33661,6 @@ Iqdonesıazu [(c) (d) hóq sI] @eednb 2024-01-01 #xLf2Y28Jj $en ±
 ıqjı @Ilmen 2022-08-19 #9IZZYGS0L $en ±
 [type]predicate: [gloss]‘I satisfy’; I satisfy property ▯.
   Ilmen (2025-11-01): discriminator: 1
-
-ıqjı @uakci 2022-08-19 #7_4wIG7mi $en -1
-[type]predicate: I am with ▯ in relation ▯.
-  uakci (2022-08-19): spinoff of **jıpa**/**fıjı**/etc. with new **ıq** and a new frame ((c 2) instead of (1)) that is Legal to have now
-  uakci (2022-08-19): **ıqsuq**, **ıqnhao**, **ıqha**, etc.
-  uakci (2022-08-19): i also do like the sound of this,,,, a lot
 
 ıqjuı [(c 1i) (d d) tá sF] @official 2026-12-16 #-OUx_cX7EqB $en ±
 [type]predicate: [gloss]‘almost’; ▯ almost satisfies property ▯.
@@ -43559,9 +43556,6 @@ kıu @jiqci 2023-07-31 #-Ucq3Z8uL- $pl ± %evidentiality
 kıu @Dembim 2026-07-23 #fo7PelSpv $toa ± %evidentiality
 [type]predicate: lá já nha cù jeı ▯, nä já nha rù jeı ▯, nä daı cuoı báq raı nha cú nha rú
 
-kıu @uakci 2019-04-15 #RjdTcEMOf $toa -1 %evidentiality
-deq sa ráı lî gujeo ja dó dóshı dógu da
-
 kıu @Ilmen 2020-01-30 #9Wm-cHcG4 $toa -1 %evidentiality
 [type]predicate: = daı gujeo há ▯ ▯.
 
@@ -48353,7 +48347,7 @@ lıeı [(c c) (d d) tá sF] @Laqme 2024-05-18 #nfJuIXszk $en +4
   Dembim (2026-02-04): Pronominal_class: ta
   lassc (2026-03-15): "congruent/congruence", "in line with", "in the character of", "in agreement with" (only in some senses)
 
-lıeı'ıq @uakci 2025-03-07 #_cBuH6UN_ $en ±
+lıeı'ıq [(c c 1i) (d d d) tá sF] @uakci 2025-03-07 #_cBuH6UN_ $en -1
 [type]predicate: [gloss]‘obey’; ▯ obeys/is in accordance with ▯ by satisfying property ▯.
 
 lıeıcua @uakci 2025-03-07 #s2XQcitqI $en ±
@@ -58604,7 +58598,7 @@ neıko [(c c) (d n) tá sF] @official 2026-12-16 #WP4H4AjLnYiK $en ± %⚠,ordin
 neıko @jiqci 2023-07-31 #Orhgdnrxxi $pl ± %⚠,ordinality
 [type]predicate: ▯ jest dziewiąty spośród ▯.
 
-nejeq @Ilmen 2020-01-30 #539bvbO0Z $en +1 %amount,comparison
+nejeq [(c 0) (d d) hóq sP] @Ilmen 2020-01-30 #539bvbO0Z $en +1 %amount,comparison
 [type]predicate: [gloss]‘just as much’; ▯ and ▯ are the case to the same degree or extent.
 
 nejeq @Ilmen 2019-03-05 #MtenWNJEi $en ± %amount,comparison
@@ -58810,11 +58804,8 @@ neqcıtoq [(c) (d) máq sI] @Ilmen 2019-02-16 #gEtKC4c3r $en +2 %artifact
 neqcha @uakci 2023-08-29 #czEsgu-oQ $en ±
 [type]predicate: [gloss]‘by luck’; ▯ happens in a luck-determined way.
 
-neqdo @Ilmen 2025-05-09 #MOTje39L4 $en +1
+neqdo @Ilmen 2025-05-09 #MOTje39L4 $en ±
 [type]predicate: [gloss]‘wish’; ▯ wishes to person ▯ that ▯ happens.
-
-neqdo @Ilmen 2025-05-09 #Cd_MOdU6O $en -1
-[type]predicate: ▯ wishes to person ▯ to have property ▯.
 
 neqdoa @uakci 2019-01-01 #djQK6B0hf $en -1
 [type]predicate: ▯ wishes (to person) ▯ that ▯ happens.
@@ -60366,11 +60357,11 @@ nıqnıaqchaq @robintown 2022-12-04 #ape0a46kS $en ±
 nıqnıaqlaochaq @robintown 2022-12-04 #DDDjNgZtf $en ±
 [type]predicate: [gloss]‘New Year's Eve’; ▯ is New Year's Eve.
 
-nıqnoaıhe @jiqci 2024-04-12 #KOaMWzCQd $en ±
-[type]predicate: [gloss]‘ruminant’; ▯ is a ruminant (suborder Ruminantia).
-
 nıqnuoı @jiqci 2024-04-12 #yAJYb6OwZ $en ±
 [type]predicate: [gloss]‘chew cud’; ▯ chews cud / ruminates.
+
+nıqnuoıhe @jiqci 2026-12-24 #kk8s-NHmc $en ±
+▯ is a ruminant (suborder Ruminantia).
 
 nıqpaq @uakci 2018-11-29 #wGWt8NFrm $en ±
 [type]predicate: [gloss]‘addition’; ▯ is an addition to ▯.
@@ -69729,7 +69720,7 @@ reı @jiqci 2023-07-31 #Fn3BZQnpMu $pl ± %space,spatial_position
 reı @uakci 2019-04-15 #jqnWFiuxp $toa -1 %space,spatial_position
 feotı go tu féo cu dógu sa lú mea hóa dóshı na
 
-reıcoe @fagri 2019-12-27 #95JjtZf4G $en ±
+reıcoe [(c c) (d d) máq sI] @fagri 2019-12-27 #95JjtZf4G $en ±
 [type]predicate: [gloss]‘wrapped around’; ▯ is wrapped around ▯
 
 reıdıam @salarua 2022-12-30 #5pn-iqzp1 $en ±
@@ -73295,7 +73286,7 @@ unspecified what happens to original material
 saıtoaı [(c) (d) máq sI] @Ilmen 2019-02-03 #AT4w4OC7a $en +1 %chemistry
 [type]predicate: [gloss]‘molecule’; ▯ is a molecule.
 
-saja @Ilmen 2022-02-18 #khUPWnq7q $en +1 %logic
+saja [(c) (d) hóq sP] @Ilmen 2022-02-18 #khUPWnq7q $en +1 %logic
 [type]predicate: [gloss]‘pred/prop’; ▯ is a predicate or a proposition.
   fagri (2023-01-11): Why "predicate or proposition"? Does "proposition" here mean a nullary predicate?
   uakci (2023-01-11): yes
@@ -73727,12 +73718,13 @@ saoshıa @Laqme 2024-09-27 #r3x2ya958 $en ±
 saoshuo @seaqtaq 2024-10-08 #nofFeNBj- $en ±
 [type]predicate: ▯ is a large amount of ▯
 
-saoteq @uakci 2019-01-01 #12zX3444m $en ±
-[type]predicate: [gloss]‘buy in bulk’; ▯ buys ▯ in bulk from ▯.
-
 saoteq @seaqtaq 2019-01-01 #KkKxg-ytl $en -1
 [type]predicate: ▯ is commerce
   uakci (2019-01-01): -1 aaaaah
+
+saoteq @uakci 2019-01-01 #12zX3444m $en -1
+[type]predicate: [gloss]‘buy in bulk’; ▯ buys ▯ in bulk from ▯.
+  evie (2026-12-24): ought to be **puıjea**
 
 saotı @uakci 2023-12-10 #Oi2ro-OXF $en +1
 [type]predicate: [gloss]‘thrive in’; ▯ occupies (territory) ▯ numerously; ▯ thrives in ▯.
@@ -78321,7 +78313,7 @@ suı'aqsaqpaı @Aburn 2026-07-04 #x-FVZCoSK $en ±
   Aburn (2026-07-04): Based on a mix mandarin and Toaq
   Aburn (2026-07-04): tudaqrıqpaı is another option…
 
-suıboı @uakci 2022-08-07 #T-fS2ulPB $en ±
+suıboı [(c c) (d d) hóq sE] @uakci 2022-08-07 #T-fS2ulPB $en ±
 [type]predicate: [gloss]‘since at latest’; ▯ has been happening since not any later than ▯.
 
 suıchoe @uakci 2022-08-07 #ilVlqUBNY $en ±
@@ -78655,7 +78647,7 @@ suoq [(c c) (d d) tá sF] @evie 2025-12-15 #RL9s7Tobg $en +1
   evie (2026-02-22): not necessarily i think
   evie (2026-03-19): ▯ is enticing/... to ▯
 
-suoq @Machy 2022-02-07 #GI1xELz5Q $en ±
+suoq [(c c) (d d) hó sI] @Machy 2022-02-07 #GI1xELz5Q $en ±
 [type]predicate: [gloss]‘child of’; ▯ is a child of ▯. (not necessarily biological)
   evie (2025-04-01): -1 <@Laqme fu> exists and i kinda want <@robintown suoqja> to be a shiraku
 
@@ -83657,7 +83649,7 @@ tea @uakci 2019-04-14 #mzdqcCwXa $toa -1 %emotion
 moı dóshı sa lú ca go sa pó hóa kûaı bu sho muaq dóshı da
 
 tea'aobı @salarua 2022-10-11 #oaWKQdJnb $en ±
-[type]predicate: [gloss]‘of horror genre’; ▯ is of the horror genre
+[type]predicate: [gloss]‘horror’; ▯ is of the horror genre
 
 ⚠ tea'eka @jiqci 2023-06-13 #F8g63mKz4 $en ±
 [type]predicate: [gloss]‘jumpscare’; ▯ is a jumpscare; ▯ jumpscares ▯.
@@ -84292,7 +84284,7 @@ teoqleo @uakci 2023-11-01 #juWGMIPio $en ±
   uakci (2023-11-01): interrogated, interrogation
 
 teoqlı @Ilmen 2020-02-12 #JKoG24czI $en -1
-[type]predicate: [gloss]‘predicate asked’; ▯ is the predicate which question ▯ (quote) asks to fill in.
+[type]predicate: ▯ is the predicate which question ▯ (quote) asks to fill in.
 
 teoqme @Laqme 2023-11-01 #0eb6YWjEW $en ±
 [type]predicate: [gloss]‘questionnaire’; ▯ is a questionnaire.

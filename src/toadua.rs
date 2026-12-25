@@ -233,7 +233,7 @@ impl Toa {
         if let Some(ref gloss) = self.gloss
             && gloss.contains(' ')
         {
-            writeln!(out, "{} #{} has multiword gloss `{gloss}`", self.head, self.id).unwrap();
+            writeln!(out, "{}\t#{}\t`{gloss}`", self.head, self.id).unwrap();
         }
     }
 }

@@ -25,8 +25,12 @@ impl EntryKey {
 }
 
 pub fn dictify(the: &str) -> Vec<Toa> {
-    let log_file =
-        File::options().create(true).append(true).open("data/multiword_gloss.txt").unwrap();
+    let log_file = File::options()
+        .create(true)
+        .write(true)
+        .truncate(true)
+        .open("data/multiword_gloss.tsv")
+        .unwrap();
     let mut log_writer = BufWriter::new(log_file);
     let entries: Vec<Toa> = from_str::<Toadua>(the)
         .unwrap_or_else(|_| panic!("toadua should be json, but its actual content is:\n{the}"))
