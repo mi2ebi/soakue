@@ -42743,6 +42743,9 @@ laruqbeq @Ilmen 2019-09-17 #jHg_LpBV_pE $en ± %body_part
 laruqboqlaq @jiqci 2023-08-18 #bYmEzmLRk $en ±
 [type]predicate: [gloss]‘glottal stop’; ▯ is a glottal stop.
 
+laruqgoıcua @awnmp 2026-12-25 #cXgP6ew7s $en ±
+[type]predicate: [gloss]‘has.laryngitis’; ▯ suffers from laryngitis
+
 laruqtı @evie 2026-12-19 #B-xxmSbLM $en ±
 ▯ is glottal/laryngeal (phonetics)
 
@@ -49073,6 +49076,9 @@ mıqzudıu [(c) (d) hóq sI] @jiqci 2024-06-23 #5mkJGFZUa $en ±
 
 mıqzugua [(c) (d) hóq sI] @jiqci 2024-06-23 #sXgeFsyX6 $en ±
 [type]predicate: [gloss]‘nation state’; ▯ is a nation state / ethnostate.
+
+mırasaı @Laqme 2026-12-25 #c_lfQYKeW $en ±
+▯ is myrrh.
 
 mıru [(c) (d) tá sI] @official 2026-12-16 #nLnlvAUUNIwc $en ±
 [type]name verb: [gloss]‘Mx.’; turns following word X into verb: ▯ is a Mr./Ms./Mrs./Mx. X.
