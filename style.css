@@ -1,12 +1,14 @@
 * {
   box-sizing: border-box;
-  transition:
-    background-color 0.2s,
-    border-color 0.2s;
+  transition: background-color 0.2s, border-color 0.2s;
 }
 :root {
   --font:
-    "Noto Sans", "iosevie", "Noto Sans CJK JP", system-ui, -apple-system,
+    "Noto Sans",
+    "iosevie",
+    "Noto Sans CJK JP",
+    system-ui,
+    -apple-system,
     sans-serif;
   --mono: "iosevie", ui-monospace, monospace;
   --bg: light-dark(#f5f3ff, #0f0e1a);
@@ -161,7 +163,7 @@ a {
     position: absolute;
     left: 50%;
     top: 0.125rem;
-    font-size: calc(1em * 10/12);
+    font-size: calc(1em * 10 / 12);
     min-width: 12ch;
     text-align: center;
     transform: translateX(-50%);
@@ -235,10 +237,14 @@ dd {
 }
 .toa {
   color: var(--pink);
-  dt & { font-weight: 700; }
-  dd & { font-weight: 600; }
+  dt & {
+    font-weight: 700;
+  }
+  dd & {
+    font-weight: 600;
+  }
   a& {
-      text-underline-offset: calc(25% + 1px);
+    text-underline-offset: calc(25% + 1px);
   }
 }
 .adv {

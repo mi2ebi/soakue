@@ -1,7 +1,7 @@
 var worker = { postMessage() {} };
 var page,
   res = [];
-window.addEventListener("scroll", function (e) {
+window.addEventListener("scroll", function(e) {
   if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 100) {
     page++;
     load(res, page);
@@ -18,8 +18,7 @@ function clearRes() {
   [`res`, `len`, `bottom`].forEach((x) => ($(x).innerHTML = ""));
 }
 
-let URLfromQuery = (q) =>
-  window.location.href.split("?")[0] + (q ? "?q=" + encodeURIComponent(q) : "");
+let URLfromQuery = (q) => window.location.href.split("?")[0] + (q ? "?q=" + encodeURIComponent(q) : "");
 
 function navigate(q, push_state = true, is_search = false) {
   clearRes();
@@ -38,7 +37,7 @@ function navigate(q, push_state = true, is_search = false) {
   worker.postMessage({ q });
 }
 let timer;
-$`search`.addEventListener("input", function () {
+$`search`.addEventListener("input", function() {
   clearTimeout(timer);
   clearRes();
   $`bottom`.innerHTML = "chum lao jí pó jóaıse";
@@ -46,7 +45,7 @@ $`search`.addEventListener("input", function () {
     navigate(this.value.trim(), false, true);
   }, 200);
 });
-$`clear`.addEventListener("click", function () {
+$`clear`.addEventListener("click", function() {
   $`search`.focus();
   navigate("", false);
 });

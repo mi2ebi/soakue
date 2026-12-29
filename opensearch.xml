@@ -3,6 +3,14 @@
   <ShortName>Soakue</ShortName>
   <Description>Toaq dictionary</Description>
   <InputEncoding>UTF-8</InputEncoding>
-  <Image width="16" height="16" type="image/png">https://mi2ebi.github.io/nuifuaq.png</Image>
-  <Url type="text/html" method="get" template="https://mi2ebi.github.io/soakue/?q={searchTerms}"/>
+  <Image
+    width="16"
+    height="16"
+    type="image/png"
+  >https://mi2ebi.github.io/nuifuaq.png</Image>
+  <Url
+    type="text/html"
+    method="get"
+    template="https://mi2ebi.github.io/soakue/?q={searchTerms}"
+  />
 </OpenSearchDescription>

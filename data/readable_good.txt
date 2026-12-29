@@ -47318,7 +47318,7 @@ mazıbeaq @uakci 2022-07-21 #g6zCLnGP5 $en ±
 mazıboe @uakci 2022-07-21 #wr3f1e1Tp $en ±
 [type]predicate: [gloss]‘potato chips’; ▯ are potato chips / crisps.
 
-mazıcheı [(c) (d) máq sI] @uakci 2022-07-21 #Xx9oOsK0S $en +1
+mazıcheı [(c) (d) máq sI] @uakci 2022-07-21 #Xx9oOsK0S $en +2
 [type]predicate: [gloss]‘french fries’; ▯ are french fries / chips.
 
 mazıkochom @jiqci 2025-01-24 #6npxImLW4 $en ±
@@ -48055,6 +48055,9 @@ merıeqda @seaqtaq 2019-03-01 #-h3KNqJ6s $en ±
 
 mero @fagri 2021-10-01 #Ps17HZXgp $en ±
 [type]conjunction: [gloss]‘create aggregate’; creates a **me** construct (aggregate) whose constituent parts are the connectands
+
+merueq @jiqci 2026-12-29 #wyKdzLHOc $en ±
+▯ is compact (topological sense).
 
 mesekao @Laqme 2025-07-13 #YyUmIXhU1 $en ±
 [type]predicate: ▯ is mezcal / mescal.
@@ -64782,6 +64785,9 @@ roem [(c 1i) (d d) tá sF] @seaqtaq 2024-09-30 #mKXdRVQNx $en +2
 roemoı @fagri 2021-11-05 #ytdlWizpQ $en ±
 [type]predicate: [gloss]‘mental workout’; ▯ exercises their mind
   fagri (2021-11-05): Parallel to **roeduo** (or wherever that gets moved now that **duo** is for specifying duration)
+
+roempeosaı @jiqci 2026-12-28 #JTQOw4G3I $en ±
+▯ is a semiconductor.
 
 roesıq @Laqme 2025-07-27 #Qa-835cX5 $en ±
 [type]predicate: ▯ is hygienic.
@@ -82234,6 +82240,11 @@ zıqreum @Laqme 2023-07-20 #zdnFHt22n $en ±
 
 zıqrıaq @uakci 2022-01-02 #-iAff4WIL $en ±
 [type]predicate: [gloss]‘online venue’; ▯ is an online venue (such as a chatroom, a Discord server, etc.).
+
+zıqsım @evie 2026-12-28 #S0ii7Nllc $en ±
+▯ is ginseng (a plant from genus Panax).
+  evie (2026-12-28): fork of #WgkYiJkqy
+  evie (2026-12-28): this one's closer to the hokkien pronunciation (which is where english 'ginseng' comes from)
 
 zıqsopekea @seaqtaq 2024-07-03 #DGYw6meZF $en ±
 [type]predicate: [gloss]‘electronic relay’; ▯ is an electronic relay

@@ -36,21 +36,29 @@ let htmlify = (json) =>
       json.warn ? mkel("span", {}, "⚠\ufe0f ") : null,
       makeLink(json.head, json.head.replace(/'/g, "’"), { className: "toa" }),
       " ",
-      json.frame !== undefined ? mkel("span", { className: "adv nobr" }, [
-        "(",
-        makeLink("frame:" + json.frame.replace(/ /g, ""), [json.frame]),
-        ")"
-      ]) : null,
+      json.frame !== undefined
+        ? mkel("span", { className: "adv nobr" }, [
+          "(",
+          makeLink("frame:" + json.frame.replace(/ /g, ""), [json.frame]),
+          ")",
+        ])
+        : null,
       " ",
-      json.distribution !== undefined ? mkel("span", { className: "adv nobr" }, [
-        "(",
-        makeLink("dist:" + json.distribution.replace(/ /g, ""), json.distribution),
-        ")"
-      ]) : null,
+      json.distribution !== undefined
+        ? mkel("span", { className: "adv nobr" }, [
+          "(",
+          makeLink("dist:" + json.distribution.replace(/ /g, ""), json.distribution),
+          ")",
+        ])
+        : null,
       " ",
-      json.pronoun !== undefined ? mkel("span", { className: "adv" }, [makeLink("pron:" + json.pronoun, json.pronoun)]) : null,
+      json.pronoun !== undefined
+        ? mkel("span", { className: "adv" }, [makeLink("pron:" + json.pronoun, json.pronoun)])
+        : null,
       " ",
-      json.subject !== undefined ? mkel("span", { className: "adv" }, [makeLink("subj:" + json.subject[1], json.subject)]) : null,
+      json.subject !== undefined
+        ? mkel("span", { className: "adv" }, [makeLink("subj:" + json.subject[1], json.subject)])
+        : null,
       " ",
       // mkel("br", {}, []),
       mkel("span", { className: "gray meta nobr" }, [
@@ -70,28 +78,35 @@ let htmlify = (json) =>
         mkel(
           "a",
           {
-            href:
-              "https://toadua.uakci.space/#" +
-              encodeURIComponent("#" + json.id),
+            href: "https://toadua.uakci.space/#"
+              + encodeURIComponent("#" + json.id),
             target: "_blank",
           },
           ["↗"],
         ),
       ]),
     ]),
-    mkel("dd", { dir: "ltr" }, [
-        json.type ? [
+    mkel(
+      "dd",
+      { dir: "ltr" },
+      [
+        json.type
+          ? [
             makeLink("type:" + json.type.replace(/ /g, ""), json.type, { className: "type" }),
-            mkel("span", { className: "type" }, [": "])
-        ] : null,
+            mkel("span", { className: "type" }, [": "]),
+          ]
+          : null,
         json.gloss ? [mkel("span", { className: "gloss" }, ["‘" + json.gloss + "’"]), " "] : null,
-      ...replaceLinks(json.body),
-    ].flat(Infinity)),
-    json.tags ? mkel("div", { className: "tags meta" },
-      json.tags.split(" ").flatMap((tag, i) =>
-        [i > 0 ? ", " : null, makeLink("%" + tag, tag)]
+        ...replaceLinks(json.body),
+      ].flat(Infinity),
+    ),
+    json.tags
+      ? mkel(
+        "div",
+        { className: "tags meta" },
+        json.tags.split(" ").flatMap((tag, i) => [i > 0 ? ", " : null, makeLink("%" + tag, tag)]),
       )
-    ) : null,
+      : null,
     mkel(
       "div",
       { className: "notes indent" },
@@ -110,13 +125,12 @@ let htmlify = (json) =>
 
 function replaceLinks(str) {
   // ugh why isn't /u a default regex flag
-  let parts =
-    str
-      .replace(/\*\*/g, "📦")
-      .replace(/(https?:\/\/[a-z0-9./#%?=&_:'-]+)/giu, "🌐$1🌐")
-      .replace(/(?<!🌐[^ ]*)(#[a-z0-9_-]{9,})(?=[^a-z0-9_-]|$)/giu, "🆔$1🆔")
-      .replace(/<((?![/ ])[^>]+(?<! ))>(?!.+<\/\1>)/giu, "📎$1📎")
-      .match(/([📦🆔🌐📎])[^📦🆔🌐📎]*?\1|[^📦🆔🌐📎]+/gu) || [];
+  let parts = str
+    .replace(/\*\*/g, "📦")
+    .replace(/(https?:\/\/[a-z0-9./#%?=&_:'-]+)/giu, "🌐$1🌐")
+    .replace(/(?<!🌐[^ ]*)(#[a-z0-9_-]{9,})(?=[^a-z0-9_-]|$)/giu, "🆔$1🆔")
+    .replace(/<((?![/ ])[^>]+(?<! ))>(?!.+<\/\1>)/giu, "📎$1📎")
+    .match(/([📦🆔🌐📎])[^📦🆔🌐📎]*?\1|[^📦🆔🌐📎]+/gu) || [];
   return parts.map((part) => {
     part = [...part];
     let head = part[0],
@@ -126,7 +140,7 @@ function replaceLinks(str) {
       return mkel("a", { href: body }, [body.replace(/^https?:\/\//, "")]);
     }
     let search = head === "📦" ? "=" + body.replace(/ /g, "|") : body;
-    return makeLink(search, body, head === "📦" ? {className:"toa"} : {});
+    return makeLink(search, body, head === "📦" ? { className: "toa" } : {});
   });
 }
 

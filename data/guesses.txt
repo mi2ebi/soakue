@@ -1,6 +1,6 @@
 === 10-FOLD CV ===
-base candidates: 21993
-eligible training entries: 21993
+base candidates: 21996
+eligible training entries: 21996
 complete constraint-compatible CV examples: 7384
 entries with body/frame/distribution arity inconsistencies: 4 (reported, never rewritten)
   frame/body arity mismatches: 4
@@ -70,8 +70,8 @@ frame: constrained  94.9% (7011/7384); independent  94.9%
     0 -> c: 49
     c 1x -> c 1i: 24
     c c 1i -> c c 1j: 22
-    c c 1j -> c c 1i: 13
     c c 1j -> c c c: 13
+    c c 1j -> c c 1i: 13
     c -> 0: 11
 
 distribution: constrained  97.4% (7192/7384); independent  97.4%
@@ -99,9 +99,9 @@ distribution: constrained  97.4% (7192/7384); independent  97.4%
     d n -> d d: 26
     d n d -> d d d: 18
     d d -> n d: 12
-    n n -> d d: 11
     d -> n: 11
-    d d d -> d n d: 9
+    n n -> d d: 11
+    n n d -> d d d: 9
 
 pronoun: constrained  80.5% (5941/7384); independent  80.5%
   constraint effects: changed 31, corrected 11, worsened 11
@@ -263,19 +263,19 @@ frame:
                1.99     5 _BOUND_BEFORE_1_property
                1.99     5 _BOUND_BEFORE_ANYDIST_property
                1.63    12 _RAKU_FIRST_ıq
-               1.44     1 tedious
-               1.44     1 _RAKU_LAST2_cha_so
-               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.44     1 _BOUND_AFTER_2_tedious
+               1.44     1 _BOUND_AFTER_BI_is_tedious
+               1.44     1 tedious
                1.44     1 _BOUND_AFTER_ANYDIST_tedious
+               1.44     1 _RAKU_LAST2_cha_so
                1.38     8 _C3_aso
-  2xx          1.82     1 _BOUND_AFTER_ANYDIST_transitive
-               1.82     1 _RAKU_LAST2_toeq_jeq
-               1.82     1 _BOUND_AFTER_2_transitive
+  2xx          1.82     1 _BOUND_AFTER_2_transitive
                1.82     1 _BOUND_BEFORE_ANYDIST_relation
+               1.82     1 _BOUND_AFTER_ANYDIST_transitive
+               1.82     1 _RAKU_LAST2_toeq_jeq
+               1.82     1 transitive
                1.82     1 _BOUND_AFTER_BI_is_transitive
                1.82     1 _BOUND_BEFORE_1_relation
-               1.82     1 transitive
                1.82     5 relation
                1.62     5 _RAKU_LAST_jeq
                1.55     7 _C3_eqj
@@ -326,8 +326,8 @@ frame:
                1.49     9 _RAKU_LAST_taq
                1.15    13 _C3_taq
                1.04     1 _GLOSS_self
-               1.04     2 _BOUND_BEFORE_ANYDIST_itself
                1.04     2 _BOUND_BEFORE_3_itself
+               1.04     2 _BOUND_BEFORE_ANYDIST_itself
                1.04     3 _BOUND_BEFORE_BI_by_property
                1.03     6 related
                0.99    90 _C2_ta
@@ -351,7 +351,7 @@ frame:
                1.05     6 ed
                1.00    56 be
                1.00     3 _GLOSS_able
-               0.99     3 _RAKU_LAST_kıu
+               0.99     3 _C3_kıu
   2xx          1.99    31 relation
                1.55    38 are
                1.26    27 _BOUND_BEFORE_1_relation
@@ -362,8 +362,8 @@ frame:
                0.79    12 each
                0.78    62 by
                0.76     3 two
-  c            1.30  1745 _BIAS
-               1.30  1745 _ARITY_2
+  c            1.30  1745 _ARITY_2
+               1.30  1745 _BIAS
                0.57    85 _C2_uq
                0.50  1745 ▯
                0.49   395 of
@@ -33082,6 +33082,12 @@ shıuleo #of1QoZXoV 2018-10-08 priority=0.57 ->
   pronoun = hó (94%, oov 3%)
   subject = sA (93%, oov 3%)
   ▯ tries to do ▯ in order to achieve the further goal ▯.
+merueq #wyKdzLHOc 2026-12-29 priority=0.57 ->
+  frame = c (98%, oov 29%)
+  distribution = d (98%, oov 28%)
+  pronoun = máq (54%, oov 16%)
+  subject = sI (93%, oov 16%)
+  ▯ is compact (topological sense).
 fıhı'ı #Lg8A1gooJ 2020-03-04 priority=0.57 ->
   frame = c 1x (98%, oov 16%)
   distribution = d d (58%, oov 10%)
@@ -40804,6 +40810,12 @@ zaıcıa #r_Z8HjL9C 2025-11-02 priority=0.50 ->
   pronoun = hó (94%, oov 4%)
   subject = sI (59%, oov 4%)
   ▯ feels despair, being devoid of hope for ▯ being the case.
+zıqsım #S0ii7Nllc 2026-12-28 priority=0.50 ->
+  frame = c (98%, oov 19%)
+  distribution = d (98%, oov 19%)
+  pronoun = máq (61%, oov 14%)
+  subject = sI (93%, oov 14%)
+  ▯ is ginseng (a plant from genus Panax).
 laqrue #ZH0clQoRr 2023-07-27 priority=0.50 ->
   frame = c (98%, oov 10%)
   distribution = d (98%, oov 10%)
@@ -86619,6 +86631,12 @@ roaqdoaq #0oYlmvBgn 2024-08-11 priority=0.17 ->
   pronoun = máq (94%, oov 12%)
   subject = sI (93%, oov 12%)
   ▯ is a metropolis; ▯ is a large, densely populated industrial or commercial city
+roempeosaı #JTQOw4G3I 2026-12-28 priority=0.17 ->
+  frame = c (98%, oov 18%)
+  distribution = d (98%, oov 15%)
+  pronoun = máq (94%, oov 12%)
+  subject = sI (93%, oov 12%)
+  ▯ is a semiconductor.
 roımetoa #WaGt13Aen 2023-10-23 priority=0.17 ->
   frame = c (98%, oov 21%)
   distribution = d (98%, oov 20%)
@@ -88222,9 +88240,9 @@ tıaıchaotue #cpXIFgp1M 2024-05-08 priority=0.09 ->
 
 === ENTRIES BLOCKED FROM GUESSING ===
 
-entries needing metadata: 14603
+entries needing metadata: 14606
 entries blocked: 0
-  frame missing: 14592
-  distribution missing: 14602
-  pronoun missing: 14596
-  subject missing: 14603
+  frame missing: 14595
+  distribution missing: 14605
+  pronoun missing: 14599
+  subject missing: 14606

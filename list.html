@@ -19,10 +19,12 @@
       let URLfromQuery = q =>
         window.location.href.split("?")[0].replace("list", "index")
         + (q ? "?q=" + encodeURIComponent(q) : "");
-      for (const entry of dict)
-      $`res`.append(htmlify(entry));
-      for (a of document.querySelectorAll("a"))
-      a.onclick = null;
+      for (const entry of dict) {
+        $`res`.append(htmlify(entry));
+      }
+      for (a of document.querySelectorAll("a")) {
+        a.onclick = null;
+      }
       $`loading`.innerHTML = "";
     </script>
   </body>

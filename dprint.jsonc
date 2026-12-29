@@ -1,0 +1,4 @@
+{
+  "extends": "/home/evie/.config/dprint/dprint.jsonc",
+  "excludes": ["data/**"],
+}
