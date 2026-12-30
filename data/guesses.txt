@@ -70,8 +70,8 @@ frame: constrained  94.9% (7011/7384); independent  94.9%
     0 -> c: 49
     c 1x -> c 1i: 24
     c c 1i -> c c 1j: 22
-    c c 1j -> c c c: 13
     c c 1j -> c c 1i: 13
+    c c 1j -> c c c: 13
     c -> 0: 11
 
 distribution: constrained  97.4% (7192/7384); independent  97.4%
@@ -99,9 +99,9 @@ distribution: constrained  97.4% (7192/7384); independent  97.4%
     d n -> d d: 26
     d n d -> d d d: 18
     d d -> n d: 12
-    d -> n: 11
     n n -> d d: 11
-    n n d -> d d d: 9
+    d -> n: 11
+    d d d -> d n d: 9
 
 pronoun: constrained  80.5% (5941/7384); independent  80.5%
   constraint effects: changed 31, corrected 11, worsened 11
@@ -188,8 +188,8 @@ frame:
                1.30    21 _TAG_amount
   2ii          2.75    12 itself
                2.54    22 _RAKU_LAST_taq
-               1.82     2 _BOUND_BEFORE_3_itself
                1.82     2 _BOUND_BEFORE_ANYDIST_itself
+               1.82     2 _BOUND_BEFORE_3_itself
                1.80    12 related
                1.77     3 _BOUND_BEFORE_BI_by_property
                1.74    47 _BOUND_BEFORE_4_to
@@ -220,8 +220,8 @@ frame:
                1.59    52 _BOUND_BEFORE_ANYDIST_relation
                1.38    13 _BOUND_BEFORE_ANYDIST_be
                1.30    61 relation
-               1.22     5 _BOUND_AFTER_ANYDIST_ed
                1.22     5 _BOUND_AFTER_1_ed
+               1.22     5 _BOUND_AFTER_ANYDIST_ed
                1.22     7 ed
                1.22    95 be
                1.15     3 _GLOSS_able
@@ -255,33 +255,33 @@ frame:
                1.61    34 _BOUND_AFTER_3_case
                1.49     3 happen
                1.39     2 _GLOSS_increase
-               1.38     1 _BOUND_AFTER_1_increases
                1.38     1 _BOUND_AFTER_ANYDIST_increases
                1.38     1 increases
+               1.38     1 _BOUND_AFTER_1_increases
                1.28    14 _BOUND_AFTER_ANYDIST_true
   1x           3.13    16 property
                1.99     5 _BOUND_BEFORE_1_property
                1.99     5 _BOUND_BEFORE_ANYDIST_property
                1.63    12 _RAKU_FIRST_ıq
                1.44     1 _BOUND_AFTER_2_tedious
-               1.44     1 _BOUND_AFTER_BI_is_tedious
-               1.44     1 tedious
                1.44     1 _BOUND_AFTER_ANYDIST_tedious
+               1.44     1 tedious
                1.44     1 _RAKU_LAST2_cha_so
+               1.44     1 _BOUND_AFTER_BI_is_tedious
                1.38     8 _C3_aso
   2xx          1.82     1 _BOUND_AFTER_2_transitive
-               1.82     1 _BOUND_BEFORE_ANYDIST_relation
                1.82     1 _BOUND_AFTER_ANYDIST_transitive
-               1.82     1 _RAKU_LAST2_toeq_jeq
-               1.82     1 transitive
                1.82     1 _BOUND_AFTER_BI_is_transitive
                1.82     1 _BOUND_BEFORE_1_relation
+               1.82     1 transitive
+               1.82     1 _BOUND_BEFORE_ANYDIST_relation
+               1.82     1 _RAKU_LAST2_toeq_jeq
                1.82     5 relation
                1.62     5 _RAKU_LAST_jeq
                1.55     7 _C3_eqj
   c            0.40  5317 ▯
-               0.39  5317 _BIAS
                0.39  5317 _ARITY_1
+               0.39  5317 _BIAS
                0.21   490 _CAPS
                0.18     1 precedent
                0.17   788 _C2_aı
@@ -326,8 +326,8 @@ frame:
                1.49     9 _RAKU_LAST_taq
                1.15    13 _C3_taq
                1.04     1 _GLOSS_self
-               1.04     2 _BOUND_BEFORE_3_itself
                1.04     2 _BOUND_BEFORE_ANYDIST_itself
+               1.04     2 _BOUND_BEFORE_3_itself
                1.04     3 _BOUND_BEFORE_BI_by_property
                1.03     6 related
                0.99    90 _C2_ta
@@ -383,8 +383,8 @@ frame:
                0.70    10 _BOUND_BEFORE_1_that
                0.68    16 _BOUND_AFTER_2_the
                0.64    34 that
-               0.63     2 _RAKU_FIRST_dua
                0.63     2 _C3_dua
+               0.63     2 _RAKU_FIRST_dua
   1i           1.60   142 property
                1.02   133 _BOUND_BEFORE_ANYDIST_property
                0.95   131 _BOUND_BEFORE_1_property
@@ -393,8 +393,8 @@ frame:
                0.68    18 _C2_ta
                0.66     7 _C2_es
                0.62    25 _C2_ue
-               0.56     5 _BOUND_AFTER_ANYDIST_1
                0.56     5 _BOUND_AFTER_1_1
+               0.56     5 _BOUND_AFTER_ANYDIST_1
   1j           0.65     8 do
                0.65    50 _BOUND_BEFORE_ANYDIST_satisfy
                0.58   335 ▯
@@ -415,8 +415,8 @@ frame:
                0.74   133 _BOUND_BEFORE_ANYDIST_property
                0.66     6 than
                0.62    17 _C2_ru
-  2ij          1.42    23 _BOUND_BEFORE_1_relation
-               1.42    23 _BOUND_BEFORE_ANYDIST_relation
+  2ij          1.42    23 _BOUND_BEFORE_ANYDIST_relation
+               1.42    23 _BOUND_BEFORE_1_relation
                1.37    25 relation
                0.69   117 to
                0.67     6 _C2_ot
@@ -432,8 +432,8 @@ frame:
                0.73     9 _TAG_mathematics
                0.69    53 _BOUND_BEFORE_ANYDIST_in
                0.69     5 _RAKU_FIRST_jeq
-               0.64    23 _BOUND_BEFORE_1_relation
                0.64    23 _BOUND_BEFORE_ANYDIST_relation
+               0.64    23 _BOUND_BEFORE_1_relation
                0.64    12 _TAG_logic
   c            0.77   335 ▯
                0.76   254 _BOUND_BEFORE_ANYDIST_▯
