@@ -15674,7 +15674,7 @@ deaqlaı @jiqci 2023-06-25 #wKFm_Q0hf $en ±
 deaqme @uakci 2019-01-11 #n9L4ZJVhM $en ±
 [type]predicate: [gloss]‘stairs’; ▯ are stairs.
 
-deaqnhuo @uakci 2021-11-07 #oR_XrL3_w $en ±
+deaqnhuo [(c) (n) máq sI] @uakci 2021-11-07 #oR_XrL3_w $en ±
 [type]predicate: [gloss]‘stairs’; ▯ are stairs.
 
 deaqsoı @Saqani 2025-05-08 #K7VkVZqjf $en ±
@@ -18439,7 +18439,7 @@ duıqsao @Laqme 2025-11-04 #U8KKQHMdk $en ±
 [type]predicate: ▯ is colossal / gigantic.
   Laqme (2025-11-04): As in "a mile across" or "a mile tall"; often used to describe mythical entities.
 
-duıreum @jiqci 2024-05-11 #5AqZ1LXsP $en ±
+duıreum [(c 1i) (d d) hó sA] @jiqci 2024-05-11 #5AqZ1LXsP $en ±
 [type]predicate: [gloss]‘histrionically’; ▯ satisfies property ▯ in an overly dramatic / exaggerated / histrionic way.
 
 duıruq [(c) (d) máq sI] @Ilmen 2022-10-26 #8h7jsWsep $en ±
@@ -30790,8 +30790,9 @@ hısısı @Machy 2022-08-14 #PTKwfi7w3 $en +1
 [type]onomatopoeia: [gloss]‘hiss’; 'snake hissing'
 
 hısue @Laqme 2023-02-27 #nTerIRMGj $en ±
-[type]predicate: [gloss]‘ask what’; ▯ asks ▯ what the latter is in relation ▯ with.
+[type]predicate: ▯ asks ▯ what the latter is in relation ▯ with.
   Laqme (2023-02-27): for example **hısue cho** = ask what someone likes, **Hısue cho mí Joq mí Merı** = John asks Mary what she likes.
+  evie (2026-12-30): frame: c c 2ix
 
 hısuım @Laqme 2023-07-19 #0GKT7lFqa $en ±
 [type]predicate: [gloss]‘group by’; ▯ groups ▯ by what they are in relation ▯ with.
@@ -36857,8 +36858,8 @@ jıjeı @uakci 2022-10-19 #rc9jyh2E0 $en ±
 jíjenı @uakci 2022-10-21 #g0e_w5beH $en +1
 [type]anaphoric pronoun: [gloss]‘what I said’; my most recently uttered sentence
 
-jıjeo @uakci 2022-07-04 #MQZIYzMy1 $en ±
-[type]predicate: [gloss]‘referents of jı’; ▯ are some plausible referents of **jı**.
+jıjeo @uakci 2022-07-04 #MQZIYzMy1 $en -1
+[type]predicate: ▯ are some plausible referents of **jı**.
 
 jıjeo @uakci 2022-07-04 #r_HatNQds $toa -1
 [type]predicate: sa lo shú jí èa sâ kuq jí zé bı muı ▯ zé
@@ -63355,7 +63356,7 @@ nheoıma @seaqtaq 2024-07-25 #qNAzhOccB $en ±
 [type]predicate: ▯ is an eon/age/epoch/period (indefinitely long period of time)
   seaqtaq (2024-07-25): The strict scientific meanings of each of the keywords in this definition may be derived with bạ-Number
 
-nheoınuo @uakci 2023-01-15 #8vyFugTAX $en ±
+nheoınuo [(c) (d) hó sI] @uakci 2023-01-15 #8vyFugTAX $en ±
 [type]predicate: [gloss]‘sleep’; ▯ sleeps (rather than naps).
 
 nheoıroa @seaqtaq 2024-10-16 #RRf1cnNXP $en ±
@@ -84820,7 +84821,7 @@ tıaocha @uakci 2022-02-10 #QrOssmTqd $en ±
 tıaocho @uakci 2021-11-04 #w87YIn4yX $en ±
 [type]predicate: [gloss]‘prefer’; ▯ consciously prefers/values ▯ as the thing to satisfy relation ▯ with; ▯ likes it when it is ▯ that they ▯.
 
-tıaodaı @seaqtaq 2019-03-22 #O4xQnu_F1 $en ±
+tıaodaı [(c 1i) (d d) tá sF] @seaqtaq 2019-03-22 #O4xQnu_F1 $en ±
 [type]predicate: [gloss]‘candidate’; ▯ is a candidate for satisfying property ▯
 
 tıaodao @uakci 2021-08-22 #aN926xgxA $en ±
