@@ -16861,7 +16861,7 @@ duoısıa @Ilmen 2019-12-31 #ZQAhqqJyr $en ± %time
 duoıshe @uakci 2021-09-07 #msiqAtqMu $en ±
 [type]predicate: [gloss]‘as long as’; ▯ is/(will be) the case if ▯ keeps being the case.
 
-duoızu @evie 2026-12-31 #d5g1cdyKN $en +1
+duoızu @evie 2026-12-31 #d5g1cdyKN $en +2
 ▯ is a sign language
 
 duokea [(c) (d) máq sI] @Ilmen 2019-04-21 #k6bXXrW3_ $en ± %artifact,artifact_component
@@ -44800,7 +44800,7 @@ loemeıpıo [(c) (d) máq sI] @robintown 2021-10-20 #LvVsaPfOk $en ±
 loemeıruq @Ilmen 2022-01-26 #oqRku25wC $en ±
 [type]predicate: [gloss]‘volcano bomb’; ▯ is a volcano bomb, a lava bomb.
 
-loemeıruqshua @Ilmen 2022-01-26 #6J62L9u7E $en ±
+loemeıruqshua [(c) (d) máq sI] @Ilmen 2022-01-26 #6J62L9u7E $en ±
 [type]predicate: [gloss]‘lava bombs’; Volcano bombs, lava bombs ▯ are showering down.
 
 loemuıq @jiqci 2024-07-03 #nTdsbjSfd $en ±
@@ -51626,9 +51626,6 @@ muqtua @Laqme 2024-04-29 #N2Oi7qVP1 $en ±
 
 muqzıa @Laqme 2024-12-25 #N4eBaJc4Y $en ±
 [type]predicate: ▯ scatters / sprinkles / strews / sows ▯.
-
-muqzu [(c) (d) hóq sI] @Machy 2021-09-18 #H-vD_yYbL $en ±
-[type]predicate: [gloss]‘sign language’; ▯ is a sign language.
 
 mura @Ilmen 2020-02-01 #VlMVpM3cV $en ± %logic
 [type]predicate: [gloss]‘either way related’; ▯ and ▯ are either in relation ▯ or are such that the latter is in that relation with the former.
@@ -80321,7 +80318,7 @@ ua @official 2026-12-31 #CfwEXMUOaTG $en ±
 ua @el 2022-07-10 #OXQ31fCCB $tok ±
 = wa
 
-uage @uakci 2021-11-07 #TcY9BbnjY $en +1
+uage [(c) (d) tá sF] @uakci 2021-11-07 #TcY9BbnjY $en +1
 [type]predicate: [gloss]‘amazing’; ▯ is amazing/bombastic/jaw-dropping.
 
 uaıloı [(c 1i) (d d) hó sI] @seaqtaq 2024-07-26 #5UnZwz-Y3 $en ±
@@ -82252,7 +82249,7 @@ zıqrıaq @uakci 2022-01-02 #-iAff4WIL $en ±
 [type]predicate: [gloss]‘online venue’; ▯ is an online venue (such as a chatroom, a Discord server, etc.).
 
 zıqsım @evie 2026-12-28 #S0ii7Nllc $en ±
-[type]predicate: ▯ is ginseng (a plant from genus Panax).
+[type]predicate: ▯ is a member of genus Panax (ginseng)
   evie (2026-12-28): fork of #WgkYiJkqy
   evie (2026-12-28): this one's closer to the hokkien pronunciation (which is where english 'ginseng' comes from)
 
